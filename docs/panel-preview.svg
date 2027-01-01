@@ -1,65 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
-  <rect width="960" height="540" fill="#f3f4f6"/>
-  <!-- sidebar -->
-  <rect width="220" height="540" fill="#111318"/>
-  <image href="../public/assets/img/logo-white.png" x="20" y="18" width="180" height="40"/>
-  <g font-family="sans-serif" font-size="13" fill="#ffffff">
-    <text x="24" y="95">Dashboard</text>
-    <text x="24" y="125">Members</text>
-    <text x="24" y="155">Categories</text>
-    <text x="24" y="185">Cards</text>
-    <text x="24" y="215">NFC</text>
-    <text x="24" y="245">Offers</text>
-    <text x="24" y="275">Redemptions</text>
-    <text x="24" y="305">Import</text>
-    <text x="24" y="335">Verification Logs</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#f3f4f6"/>
+  <!-- top nav -->
+  <rect width="1280" height="56" fill="#ffffff" stroke="#e5e7eb"/>
+  <image href="../../public/assets/img/logo-white.png" x="24" y="10" width="170" height="36"/>
+  <g font-family="sans-serif" font-size="13" fill="#374151">
+    <text x="230" y="39">হোম</text>
+    <text x="270" y="39">সার্ভিসেস</text>
+    <text x="335" y="39">হóstিং / ভিপিএস</text>
+    <text x="440" y="39">ডোমেইন</text>
+    <text x="500" y="39">ক্লায়েন্ট পোর্টাল</text>
+    <text x="600" y="39">অ্যাডমিন প্যানেল</text>
+    <text x="695" y="39">লগইন</text>
   </g>
-  <!-- main -->
-  <rect x="220" y="0" width="740" height="56" fill="#ffffff"/>
-  <text x="240" y="34" font-family="sans-serif" font-size="18" font-weight="700" fill="#111318">Membership Dashboard</text>
-  <text x="240" y="52" font-family="sans-serif" font-size="12" fill="#6b7280">FoxitiMember · organization #1</text>
+  <!-- Landing hero -->
+  <rect x="24" y="74" width="580" height="200" fill="#111318" rx="8"/>
+  <g font-family="sans-serif" fill="#ffffff">
+    <text x="44" y="108" font-size="24" font-weight="700">FoxitiPortal</text>
+    <text x="44" y="136" font-size="13">বিলিং, হóstিং, ভিপিএস, ডোমেইন, ডিএনএস, পিবিএক্স, এসএমএস ও ফক্সিতিমেম্বার — একটি পোর্টালে।</text>
+    <rect x="44" y="156" width="150" height="34" rx="6" fill="#E31E24"/>
+    <text x="64" y="178" font-size="13" font-weight="700">ক্লায়েন্ট ড্যাশবোর্ড</text>
+    <rect x="204" y="156" width="150" height="34" rx="6" fill="#111318"/>
+    <text x="224" y="178" font-size="13" font-weight="700">অ্যাডমিন প্যানেল</text>
+  </g>
+  <g font-family="sans-serif" font-size="11" fill="#6b7280">
+    <text x="44" y="220">● ক্লায়েন্ট পোর্টাল — অর্ডার, ইনভয়িস, পেমেন্ট, সাবস্ক্রিপশন</text>
+    <text x="44" y="238">● হóstিং / ভিপিএস / ডোমেইন / ডিএনএস — প্ল্যান, রেকর্ড, রেজিস্ট্রার</text>
+    <text x="44" y="256">● ফক্সিতিমেম্বার — মেম্বারশপ কার্ড, কিউআর ভেরিফিকেশন, এনএফসি, আমপোর্ট</text>
+    <text x="44" y="274">● পিবিএক্স, এসএমএস, টিকিট, কেওয়াইসি, রিসেলার</text>
+  </g>
+  <!-- Client portal preview -->
+  <rect x="624" y="74" width="632" height="200" fill="#ffffff" stroke="#e5e7eb" rx="8"/>
+  <rect x="624" y="74" width="632" height="40" fill="#f9fafb" rx="8 8 0 0"/>
+  <text x="644" y="100" font-family="sans-serif" font-size="14" font-weight="700" fill="#111318">ক্লায়েন্ট পোর্টাল</text>
+  <g font-family="sans-serif" font-size="12" fill="#374151">
+    <text x="644" y="135">ড্যাশবোর্ড · প্রোফাইল · অর্ডার · ইনভয়িস · পেমেন্ট · সাবস্ক্রিপশন</text>
+    <text x="644" y="158">হóstিং / ভিপিএস / ডোমেইন / ডিএনএস সেবা ব্যবস্থাপনা</text>
+    <text x="644" y="181">টিকিট সাপোর্ট · কেওয়াইসি · পিবিএক্স এক্সটেনশন</text>
+  </g>
+  <rect x="644" y="200" width="120" height="50" rx="6" fill="#f3f4f6" stroke="#e5e7eb"/>
+  <text x="654" y="220" font-family="sans-serif" font-size="11" fill="#6b7280">সক্রিয় সাবস্ক্রিপশন</text>
+  <text x="654" y="240" font-family="sans-serif" font-size="16" font-weight="700" fill="#E31E24">4</text>
+  <rect x="774" y="200" width="120" height="50" rx="6" fill="#f3f4f6" stroke="#e5e7eb"/>
+  <text x="784" y="220" font-family="sans-serif" font-size="11" fill="#6b7280">পেন্ডিং ইনভয়িস</text>
+  <text x="784" y="240" font-family="sans-serif" font-size="16" font-weight="700" fill="#92400e">2</text>
+  <rect x="904" y="200" width="120" height="50" rx="6" fill="#f3f4f6" stroke="#e5e7eb"/>
+  <text x="914" y="220" font-family="sans-serif" font-size="11" fill="#6b7280">মোট বকেয়া</text>
+  <text x="914" y="240" font-family="sans-serif" font-size="16" font-weight="700" fill="#111318">$120.00</text>
+  <!-- Admin panel shell -->
+  <rect x="24" y="294" width="1232" height="402" fill="#ffffff" stroke="#e5e7eb" rx="8"/>
+  <rect x="24" y="294" width="220" height="402" fill="#111318" rx="8 0 0 8"/>
+  <image href="../../public/assets/img/logo-white.png" x="44" y="308" width="180" height="36"/>
+  <g font-family="sans-serif" font-size="12" fill="#9ca3af">
+    <text x="44" y="362">ড্যাশবোর্ড</text>
+    <text x="44" y="382">উৎপাদ ও অর্ডার</text>
+    <text x="44" y="402">হóstিং / ভিপিএস</text>
+    <text x="44" y="422">ডোমেইন / ডিএনএস</text>
+    <text x="44" y="442" fill="#ffffff" font-weight="700">ফক্সিতিমেম্বার</text>
+    <text x="44" y="462">পিবিএক্স</text>
+    <text x="44" y="482">এসএমএস</text>
+    <text x="44" y="502">রিপোর্ট / অডিট লগ</text>
+    <text x="44" y="522">সেটিংস</text>
+  </g>
+  <text x="260" y="322" font-family="sans-serif" font-size="18" font-weight="700" fill="#111318">অ্যাডমিন প্যানেল — ফক্সিতিমেম্বার ড্যাশবোর্ড</text>
+  <text x="260" y="342" font-family="sans-serif" font-size="12" fill="#6b7280">সংস্থা #1 · সকল মডিউল একত্রে</text>
   <!-- stat cards -->
-  <g>
-    <rect x="240" y="70" width="160" height="80" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
-    <text x="256" y="92" font-family="sans-serif" font-size="12" fill="#6b7280">Total Members</text>
-    <text x="256" y="128" font-family="sans-serif" font-size="26" font-weight="700" fill="#E31E24">1,284</text>
-    <rect x="410" y="70" width="160" height="80" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
-    <text x="426" y="92" font-family="sans-serif" font-size="12" fill="#6b7280">Active Cards</text>
-    <text x="426" y="128" font-family="sans-serif" font-size="26" font-weight="700" fill="#166534">1,102</text>
-    <rect x="580" y="70" width="160" height="80" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
-    <text x="596" y="92" font-family="sans-serif" font-size="12" fill="#6b7280">Expired</text>
-    <text x="596" y="128" font-family="sans-serif" font-size="26" font-weight="700" fill="#92400e">142</text>
-    <rect x="750" y="70" width="190" height="80" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
-    <text x="766" y="92" font-family="sans-serif" font-size="12" fill="#6b7280">Verifications (24h)</text>
-    <text x="766" y="128" font-family="sans-serif" font-size="26" font-weight="700" fill="#111318">3,419</text>
+  <rect x="260" y="356" width="180" height="76" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="276" y="376" font-family="sans-serif" font-size="12" fill="#6b7280">মোট সদস্য</text>
+  <text x="276" y="412" font-family="sans-serif" font-size="24" font-weight="700" fill="#E31E24">1,284</text>
+  <rect x="450" y="356" width="180" height="76" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="466" y="376" font-family="sans-serif" font-size="12" fill="#6b7280">সক্রিয় কার্ড</text>
+  <text x="466" y="412" font-family="sans-serif" font-size="24" font-weight="700" fill="#166534">1,102</text>
+  <rect x="640" y="356" width="180" height="76" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="656" y="376" font-family="sans-serif" font-size="12" fill="#6b7280">মেয়াদোত্তীর্ণ</text>
+  <text x="656" y="412" font-family="sans-serif" font-size="24" font-weight="700" fill="#92400e">142</text>
+  <rect x="830" y="356" width="200" height="76" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="846" y="376" font-family="sans-serif" font-size="12" fill="#6b7280">২৪ ঘণ্টায় ভেরিফিকেশন</text>
+  <text x="846" y="412" font-family="sans-serif" font-size="24" font-weight="700" fill="#111318">3,419</text>
+  <!-- recent members table -->
+  <rect x="260" y="448" width="770" height="230" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="276" y="472" font-family="sans-serif" font-size="14" font-weight="700" fill="#111318">সাম্প্রতিক সদস্য</text>
+  <rect x="260" y="484" width="770" height="26" fill="#f9fafb"/>
+  <g font-family="sans-serif" font-size="11" font-weight="600" fill="#374151">
+    <text x="276" y="501">মেম্বার আইডি</text>
+    <text x="400" y="501">নাম</text>
+    <text x="560" y="501">ক্যাটাগরি</text>
+    <text x="670" y="501">স্ট্যাটাস</text>
+    <text x="770" y="501">মেয়াদ</text>
+    <text x="890" y="501">অ্যাকশন</text>
   </g>
-  <!-- table -->
-  <rect x="240" y="165" width="700" height="355" rx="8" fill="#ffffff" stroke="#e5e7eb"/>
-  <text x="256" y="192" font-family="sans-serif" font-size="14" font-weight="700" fill="#111318">Recent Members</text>
-  <rect x="240" y="205" width="700" height="28" fill="#f9fafb"/>
-  <g font-family="sans-serif" font-size="12" font-weight="600" fill="#374151">
-    <text x="256" y="223">Member ID</text>
-    <text x="360" y="223">Name</text>
-    <text x="500" y="223">Category</text>
-    <text x="620" y="223">Status</text>
-    <text x="720" y="223">Valid Until</text>
-    <text x="820" y="223">Actions</text>
+  <g font-family="sans-serif" font-size="11" fill="#111318">
+    <text x="276" y="528">FM-2027-0001</text><text x="400" y="528">A. Rahman</text><text x="560" y="528">Gold</text><text x="670" y="528" fill="#166534">সক্রিয়</text><text x="770" y="528">2027-12-31</text><text x="890" y="528">দেখুন · পিডিএফ</text>
+    <text x="276" y="552">FM-2027-0002</text><text x="400" y="552">S. Karim</text><text x="560" y="552">Silver</text><text x="670" y="552" fill="#166534">সক্রিয়</text><text x="770" y="552">2027-06-30</text><text x="890" y="552">দেখুন · পিডিএফ</text>
+    <text x="276" y="576">FM-2027-0003</text><text x="400" y="576">N. Hossain</text><text x="560" y="576">Bronze</text><text x="670" y="576" fill="#92400e">মেয়াদোত্তীর্ণ</text><text x="770" y="576">2026-12-31</text><text x="890" y="576">রিনিউ</text>
+    <text x="276" y="600">FM-2027-0004</text><text x="400" y="600">R. Ahmed</text><text x="560" y="600">Gold</text><text x="670" y="600" fill="#dc2626">স্থগিত</text><text x="770" y="600">2027-09-30</text><text x="890" y="600">দেখুন</text>
   </g>
-  <g font-family="sans-serif" font-size="12" fill="#111318">
-    <text x="256" y="252">FM-2027-0001</text><text x="360" y="252">A. Rahman</text><text x="500" y="252">Gold</text><text x="620" y="252" fill="#166534">Active</text><text x="720" y="252">2027-12-31</text><text x="820" y="252">View · PDF</text>
-    <text x="256" y="282">FM-2027-0002</text><text x="360" y="282">S. Karim</text><text x="500" y="282">Silver</text><text x="620" y="282" fill="#166534">Active</text><text x="720" y="282">2027-06-30</text><text x="820" y="282">View · PDF</text>
-    <text x="256" y="312">FM-2027-0003</text><text x="360" y="312">N. Hossain</text><text x="500" y="312">Bronze</text><text x="620" y="312" fill="#92400e">Expired</text><text x="720" y="312">2026-12-31</text><text x="820" y="312">Renew</text>
-    <text x="256" y="342">FM-2027-0004</text><text x="360" y="342">R. Ahmed</text><text x="500" y="342">Gold</text><text x="620" y="342" fill="#dc2626">Suspended</text><text x="720" y="342">2027-09-30</text><text x="820" y="342">View</text>
-  </g>
-  <line x1="240" y1="360" x2="940" y2="360" stroke="#e5e7eb"/>
-  <text x="256" y="385" font-family="sans-serif" font-size="12" fill="#6b7280">Card preview (CR80 85.60×53.98mm, 300 DPI, 3mm bleed) · Foxitiguard branding</text>
+  <line x1="260" y1="618" x2="1030" y2="618" stroke="#e5e7eb"/>
+  <text x="276" y="638" font-family="sans-serif" font-size="11" fill="#6b7280">কার্ড প্রিভিউ (CR80 85.60×53.98 মিমি, ৩০০ ডিপিআই, ৩ মিমি ব্লিড) · ফক্সিতিগার্ড ব্র্যান্ডিং</text>
   <!-- mini card -->
-  <rect x="256" y="395" width="140" height="88" rx="6" fill="#111318"/>
-  <rect x="256" y="395" width="140" height="22" fill="#E31E24"/>
-  <text x="266" y="411" font-family="sans-serif" font-size="10" font-weight="700" fill="#ffffff">FOXITIGUARD</text>
-  <text x="266" y="435" font-family="sans-serif" font-size="9" fill="#fbbf24">Gold Member</text>
-  <text x="266" y="455" font-family="sans-serif" font-size="9" fill="#ffffff">A. Rahman</text>
-  <text x="266" y="472" font-family="sans-serif" font-size="8" fill="#9ca3af">FM-2027-0001</text>
-  <rect x="360" y="430" width="26" height="26" fill="#ffffff"/>
-  <text x="363" y="448" font-family="monospace" font-size="6" fill="#111318">QR</text>
+  <rect x="276" y="646" width="120" height="76" rx="6" fill="#111318"/>
+  <rect x="276" y="646" width="120" height="18" fill="#E31E24"/>
+  <text x="284" y="659" font-family="sans-serif" font-size="9" font-weight="700" fill="#ffffff">FOXITIGUARD</text>
+  <text x="284" y="680" font-family="sans-serif" font-size="8" fill="#fbbf24">Gold Member</text>
+  <text x="284" y="696" font-family="sans-serif" font-size="8" fill="#ffffff">A. Rahman</text>
+  <text x="284" y="710" font-family="sans-serif" font-size="7" fill="#9ca3af">FM-2027-0001</text>
+  <rect x="368" y="678" width="20" height="20" fill="#ffffff"/>
+  <text x="370" y="692" font-family="monospace" font-size="5" fill="#111318">QR</text>
+  <!-- right side info -->
+  <rect x="1050" y="448" width="206" height="230" fill="#f9fafb" stroke="#e5e7eb" rx="8"/>
+  <g font-family="sans-serif" font-size="11" fill="#6b7280">
+    <text x="1066" y="472" font-weight="700" fill="#111318">পূর্ণ পোর্টাল — মডিউল</text>
+    <text x="1066" y="494">• অথেন্টিকেশন + RBAC</text>
+    <text x="1066" y="512">• প্রোডাক্ট / অর্ডার / বিলিং</text>
+    <text x="1066" y="530">• হóstিং / ভিপিএস / ডোমেইন</text>
+    <text x="1066" y="548">• ডিএনএস / রেজিস্ট্রার</text>
+    <text x="1066" y="566">• ফক্সিতিমেম্বার</text>
+    <text x="1066" y="584">• পিবিএক্স / এসএমএস</text>
+    <text x="1066" y="602">• টিকিট / কেওয়াইসি</text>
+    <text x="1066" y="620">• রিসেলার / রিপোর্ট</text>
+    <text x="1066" y="644" font-weight="700" fill="#111318">কার্ড: ৩০০ ডিপিআই, ৩ মিমি ব্লিড</text>
+    <text x="1066" y="660">কিউআর: কোন পিআইই নেই</text>
+  </g>
 </svg>
