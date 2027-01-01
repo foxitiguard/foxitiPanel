@@ -1,0 +1,15 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Redirect all requests to the public directory
+    RewriteRule ^$ public/ [L]
+    RewriteRule (.*) public/$1 [L]
+</IfModule>
+
+# Security: Disable directory listing
+Options -Indexes
+
+# Security: Deny access to sensitive files
+<FilesMatch "^\.env|composer\.json|composer\.lock|config\.php|apply_migration_.*\.php$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
