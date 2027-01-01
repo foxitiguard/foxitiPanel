@@ -1,0 +1,11 @@
+-- 019_create_currencies.sql
+
+CREATE TABLE IF NOT EXISTS currencies (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    code VARCHAR(10) NOT NULL UNIQUE,
+    name VARCHAR(60) NOT NULL,
+    symbol VARCHAR(10) NOT NULL,
+    exchange_rate DECIMAL(15,6) DEFAULT 1.000000,
+    is_default TINYINT(1) DEFAULT 0,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

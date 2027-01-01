@@ -1,0 +1,17 @@
+{
+  "name": "foxitiguard/foxitiportal",
+  "description": "FoxitiPortal — independent billing & business management platform",
+  "type": "project",
+  "license": "proprietary",
+  "require": {
+    "php": ">=8.3"
+  },
+  "autoload": {
+    "psr-4": {
+      "FoxitiPortal\\": "app/"
+    }
+  },
+  "config": {
+    "optimize-autoloader": true
+  }
+}
