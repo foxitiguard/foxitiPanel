@@ -1,0 +1,45 @@
+{
+  "id": "hosting-003",
+  "category_id": "hosting",
+  "slug": "shared-web-hosting-plans-and-prices",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Foxitiguard Shared Web Hosting Plans and Prices",
+  "title_bn": "Foxitiguard Shared Web Hosting প্যাকেজ ও মূল্য",
+  "summary_en": "Compare the five shared hosting plans, monthly prices and published resources.",
+  "summary_bn": "পাঁচটি Shared Hosting প্যাকেজের মাসিক মূল্য ও প্রকাশিত রিসোর্স তুলনা করুন।",
+  "keywords_en": [
+    "shared hosting price",
+    "web hosting packages",
+    "FOXITI-GO",
+    "FOXITI-STARTING",
+    "FOXITI-MEDIUM",
+    "FOXITI-ADVANCED",
+    "FOXITI-PLATINUM",
+    "hosting cost"
+  ],
+  "keywords_bn": [
+    "শেয়ার্ড হোস্টিং দাম",
+    "হোস্টিং প্যাকেজ",
+    "FOXITI-GO",
+    "FOXITI-STARTING",
+    "FOXITI-MEDIUM",
+    "FOXITI-ADVANCED",
+    "FOXITI-PLATINUM",
+    "হোস্টিং মূল্য"
+  ],
+  "content_en": "## Available shared hosting plans\nFoxitiguard lists five shared web hosting plans. Prices below are the monthly USD prices configured on the website; the website currency selector may display BDT instead. VAT is excluded where applicable.\n\n| Plan | Monthly price | NVMe storage | Bandwidth | RAM | CPU | Websites |\n|---|---:|---:|---:|---:|---:|---:|\n| FOXITI-GO | $1.16 | 2 GB | 100 GB | 0.5 GB | 0.5 Core | 1 |\n| FOXITI-STARTING | $2.17 | 5 GB | 250 GB | 1 GB | 1 Core | 2 |\n| FOXITI-MEDIUM | $3.72 | 10 GB | 500 GB | 1.5 GB | 1.5 Core | 5 |\n| FOXITI-ADVANCED | $6.51 | 20 GB | 1 TB | 3 GB | 3 Core | 10 |\n| FOXITI-PLATINUM | $12.00 | 45 GB | 2 TB | 4 GB | 4 Core | Unlimited |\n\n## Other listed features\nThe plans use FoxitiPanel and list free SSL, free daily backup and PHP 8.x support. Email account and MySQL database limits vary by plan: GO includes 30 email accounts and 1 database; STARTING 30 and 5; MEDIUM 50 and 10; ADVANCED 100 and 25; PLATINUM lists unlimited email accounts and databases.\n\n## Which plan should I choose?\n- One small website: FOXITI-GO.\n- A growing website or up to two websites: FOXITI-STARTING.\n- Several websites: FOXITI-MEDIUM or FOXITI-ADVANCED.\n- An agency or many client websites: FOXITI-PLATINUM.\n\nCheck the live order page before payment because package availability, taxes, currency display and prices can change.",
+  "content_bn": "## শেয়ার্ড হোস্টিংয়ের প্যাকেজ\nFoxitiguard ওয়েবসাইটে পাঁচটি Shared Web Hosting প্যাকেজ দেখানো হয়েছে। নিচের মূল্যগুলো ওয়েবসাইটের প্যাকেজ ডেটায় থাকা মাসিক USD মূল্য। ওয়েবসাইটের Currency Selector অনুযায়ী BDT-তেও দেখা যেতে পারে। প্রযোজ্য VAT আলাদা হতে পারে।\n\n| প্যাকেজ | মাসিক মূল্য | NVMe Storage | Bandwidth | RAM | CPU | Website |\n|---|---:|---:|---:|---:|---:|---:|\n| FOXITI-GO | $1.16 | 2 GB | 100 GB | 0.5 GB | 0.5 Core | 1 |\n| FOXITI-STARTING | $2.17 | 5 GB | 250 GB | 1 GB | 1 Core | 2 |\n| FOXITI-MEDIUM | $3.72 | 10 GB | 500 GB | 1.5 GB | 1.5 Core | 5 |\n| FOXITI-ADVANCED | $6.51 | 20 GB | 1 TB | 3 GB | 3 Core | 10 |\n| FOXITI-PLATINUM | $12.00 | 45 GB | 2 TB | 4 GB | 4 Core | Unlimited |\n\n## অন্যান্য প্রকাশিত সুবিধা\nপ্যাকেজগুলোতে FoxitiPanel, Free SSL, Free Daily Backup এবং PHP 8.x Support উল্লেখ আছে। Email Account ও MySQL Database-এর সীমা প্যাকেজভেদে আলাদা: GO-তে ৩০টি Email ও ১টি Database; STARTING-এ ৩০টি ও ৫টি; MEDIUM-এ ৫০টি ও ১০টি; ADVANCED-এ ১০০টি ও ২৫টি; PLATINUM-এ Unlimited Email ও Database উল্লেখ আছে।\n\n## কোন প্যাকেজটি বেছে নেবেন?\n- একটি ছোট ওয়েবসাইটের জন্য: FOXITI-GO।\n- বাড়তে থাকা ওয়েবসাইট বা সর্বোচ্চ দুটি সাইটের জন্য: FOXITI-STARTING।\n- একাধিক ওয়েবসাইটের জন্য: FOXITI-MEDIUM বা FOXITI-ADVANCED।\n- এজেন্সি বা অনেক ক্লায়েন্টের ওয়েবসাইটের জন্য: FOXITI-PLATINUM।\n\nঅর্ডার ও পেমেন্টের আগে লাইভ প্যাকেজ পেজে মূল্য, মুদ্রা, VAT এবং প্রাপ্যতা যাচাই করুন; এগুলো পরিবর্তিত হতে পারে।",
+  "related": [
+    "hosting-001"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The checkout total differs from the listed price → review the selected billing cycle, currency and applicable taxes before paying."
+    ],
+    "bn": [
+      "চেকআউটের মোট মূল্য তালিকার দামের সঙ্গে না মিললে → পেমেন্টের আগে Billing Cycle, Currency এবং প্রযোজ্য Tax যাচাই করুন।"
+    ]
+  }
+}

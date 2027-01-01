@@ -1,0 +1,42 @@
+{
+  "id": "callcenter-011",
+  "category_id": "callcenter",
+  "slug": "crm-integration-for-call-center-workflows",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Connect CRM information with call-center workflows",
+  "title_bn": "কল সেন্টারের কাজে CRM তথ্য সংযুক্ত করা",
+  "summary_en": "Plan how agents can use customer records alongside calls without assuming that every CRM or integration is included by default.",
+  "summary_bn": "সব CRM বা ইন্টিগ্রেশন স্বয়ংক্রিয়ভাবে অন্তর্ভুক্ত—এমন ধরে না নিয়ে কলের পাশাপাশি এজেন্টরা কীভাবে গ্রাহকের রেকর্ড ব্যবহার করবেন তা পরিকল্পনা করুন।",
+  "keywords_en": [
+    "CRM integration",
+    "customer records",
+    "screen pop",
+    "call center workflow",
+    "API integration",
+    "agent productivity"
+  ],
+  "keywords_bn": [
+    "CRM ইন্টিগ্রেশন",
+    "গ্রাহক রেকর্ড",
+    "কল সেন্টার ওয়ার্কফ্লো",
+    "এজেন্টের কাজ"
+  ],
+  "content_en": "## Define the purpose\nDecide which customer information agents need during a call: account reference, recent interactions, open requests or service status. Keep the displayed information limited to what is necessary for the task.\n\n## Confirm integration requirements\nBefore implementation, identify the CRM product and version, user access model, supported integration method and any licensing or API requirements. Ask Foxitiguard support to confirm whether the requested integration is available for your service. Do not share passwords or unrestricted API secrets in a support ticket.\n\n## Map the agent workflow\nDocument how an agent searches for a customer, verifies identity, opens the correct record and records the call outcome. Define what should happen when no matching record is found or the CRM is temporarily unavailable.\n\n## Test safely\nUse test records first. Check field mapping, duplicate contacts, access permissions, time zones and failure handling. Give agents a short procedure for continuing calls manually during an integration outage.",
+  "content_bn": "## উদ্দেশ্য নির্ধারণ\nকলের সময় এজেন্টের কোন তথ্য প্রয়োজন তা ঠিক করুন—যেমন অ্যাকাউন্ট রেফারেন্স, সাম্প্রতিক যোগাযোগ, খোলা অনুরোধ বা সার্ভিসের অবস্থা। কাজের জন্য যতটুকু প্রয়োজন, প্রদর্শিত তথ্য ততটুকুতেই সীমাবদ্ধ রাখুন।\n\n## ইন্টিগ্রেশনের শর্ত নিশ্চিত করুন\nবাস্তবায়নের আগে CRM পণ্য ও ভার্সন, ব্যবহারকারীর অ্যাক্সেস পদ্ধতি, সমর্থিত ইন্টিগ্রেশন মাধ্যম এবং লাইসেন্স বা API-সংক্রান্ত শর্ত শনাক্ত করুন। আপনার সেবায় চাওয়া ইন্টিগ্রেশনটি পাওয়া যায় কি না Foxitiguard সাপোর্টের কাছ থেকে নিশ্চিত করুন। সাপোর্ট টিকিটে পাসওয়ার্ড বা সীমাহীন API secret দেবেন না।\n\n## এজেন্টের কাজের ধারা নির্ধারণ\nএজেন্ট কীভাবে গ্রাহক খুঁজবেন, পরিচয় যাচাই করবেন, সঠিক রেকর্ড খুলবেন এবং কলের ফলাফল লিখবেন তা নথিভুক্ত করুন। রেকর্ড না পাওয়া গেলে বা CRM সাময়িকভাবে অচল থাকলে কী করতে হবে তাও ঠিক করুন।\n\n## নিরাপদে পরীক্ষা\nপ্রথমে পরীক্ষামূলক রেকর্ড ব্যবহার করুন। ফিল্ড ম্যাপিং, ডুপ্লিকেট কন্টাক্ট, অনুমতি, টাইম জোন এবং ব্যর্থতার পরিস্থিতি পরীক্ষা করুন। ইন্টিগ্রেশন বন্ধ থাকলে ম্যানুয়ালি কল চালিয়ে যাওয়ার সংক্ষিপ্ত নির্দেশনা এজেন্টদের দিন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

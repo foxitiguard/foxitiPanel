@@ -1,0 +1,21 @@
+{
+  "id": "callcenter-002",
+  "category_id": "callcenter",
+  "slug": "call-recording-and-monitoring",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Call recording and monitoring on Cloud PBX",
+  "title_bn": "ক্লাউড PBX-এ কল রেকর্ডিং এবং মনিটরিং",
+  "summary_en": "Which plans include recording, how to enable it and important compliance notes for Bangladesh.",
+  "summary_bn": "কোন প্ল্যানে রেকর্ডিং আছে, কীভাবে চালু করবেন এবং বাংলাদেশের জন্য গুরুত্বপূর্ণ কমপ্লায়েন্স নোট।",
+  "keywords_en": ["call recording", "call monitoring", "listen in", "CDR", "compliance", "recording storage"],
+  "keywords_bn": ["কল রেকর্ডিং", "কল মনিটরিং", "লিসেন ইন", "সিডিআর", "কমপ্লায়েন্স", "রেকর্ডিং স্টোরেজ"],
+  "content_en": "## Availability\nCall recording and monitoring are included on MEDIUM and ADVANCED Cloud PBX plans (and higher). Lower plans may not include these features.\n\n## Enabling recording\nIn the PBX panel enable recording for the relevant extensions or queues. Recordings are stored for a limited period according to plan policy.\n\n## Monitoring / barge\nSupervisors on supported plans can listen to live calls or whisper/barge depending on configuration.\n\n## Legal responsibility\nYou must inform callers when calls are recorded where required by law. Foxitiguard provides the technical capability; compliance with local regulations is the customer’s responsibility.",
+  "content_bn": "## উপলব্ধতা\nকল রেকর্ডিং ও মনিটরিং MEDIUM এবং ADVANCED Cloud PBX প্ল্যানে (এবং উচ্চতর) অন্তর্ভুক্ত। নিম্ন প্ল্যানে এই ফিচার নাও থাকতে পারে।\n\n## রেকর্ডিং চালু করা\nPBX প্যানেলে সংশ্লিষ্ট এক্সটেনশন বা কিউ-এর জন্য রেকর্ডিং এনাবল করুন। প্ল্যান পলিসি অনুযায়ী সীমিত সময়ের জন্য রেকর্ডিং সংরক্ষিত থাকে।\n\n## মনিটরিং / বার্জ\nসাপোর্টেড প্ল্যানের সুপারভাইজার লাইভ কল শুনতে বা কনফিগারেশন অনুযায়ী whisper/barge করতে পারেন।\n\n## আইনি দায়িত্ব\nআইন অনুযায়ী প্রয়োজন হলে কলারকে রেকর্ডিংয়ের বিষয়ে জানাতে হবে। Foxitiguard প্রযুক্তিগত সুবিধা দেয়; স্থানীয় নিয়ম মেনে চলা গ্রাহকের দায়িত্ব।",
+  "related": ["callcenter-001", "pbx-001"],
+  "troubleshooting": {
+    "en": ["No recordings appearing → confirm the plan includes recording and that it is enabled on the extension/queue.", "Cannot download old recordings → they may have expired according to retention policy; contact support for clarification."],
+    "bn": ["রেকর্ডিং দেখা যাচ্ছে না → প্ল্যানে রেকর্ডিং আছে এবং এক্সটেনশন/কিউ-এ এনাবল আছে কিনা নিশ্চিত করুন।", "পুরনো রেকর্ডিং ডাউনলোড করা যাচ্ছে না → রিটেনশন পলিসি অনুযায়ী মেয়াদ শেষ হতে পারে; স্পষ্টীকরণের জন্য সাপোর্টে যোগাযোগ করুন।"]
+  }
+}

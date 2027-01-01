@@ -1,0 +1,21 @@
+{
+  "id": "account-001",
+  "category_id": "account",
+  "slug": "client-portal-login-and-password",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Client portal login and password reset",
+  "title_bn": "ক্লায়েন্ট পোর্টাল লগইন এবং পাসওয়ার্ড রিসেট",
+  "summary_en": "How to access the Foxitiguard client portal and recover access if you forget your password.",
+  "summary_bn": "Foxitiguard ক্লায়েন্ট পোর্টালে প্রবেশ এবং পাসওয়ার্ড ভুলে গেলে অ্যাক্সেস পুনরুদ্ধারের পদ্ধতি।",
+  "keywords_en": ["portal login", "forgot password", "reset password", "client area", "cannot login"],
+  "keywords_bn": ["পোর্টাল লগইন", "পাসওয়ার্ড ভুলে গেছি", "পাসওয়ার্ড রিসেট", "ক্লায়েন্ট এরিয়া", "লগইন করা যাচ্ছে না"],
+  "content_en": "## Portal URL\nUse the official client portal link: https://portal.foxitiguard.com (or the link shown on www.foxitiguard.com).\n\n## Login\nEnter the email address used at registration and your password. After login you can see services, invoices and open tickets.\n\n## Forgot password\nOn the login page click “Forgot password”, enter your email and follow the reset link sent to that address. Check spam/junk if the email does not arrive within a few minutes.\n\n## Security tips\nNever share your password or OTP. Use a unique password for the portal. If you suspect unauthorized access, reset the password immediately and contact support.",
+  "content_bn": "## পোর্টাল URL\nঅফিসিয়াল ক্লায়েন্ট পোর্টাল লিংক ব্যবহার করুন: https://portal.foxitiguard.com (অথবা www.foxitiguard.com-এ দেখানো লিংক)।\n\n## লগইন\nরেজিস্ট্রেশনে ব্যবহৃত ইমেইল এবং পাসওয়ার্ড দিন। লগইনের পর সেবা, ইনভয়েস এবং টিকিট দেখতে পারবেন।\n\n## পাসওয়ার্ড ভুলে গেলে\nলগইন পেজে “Forgot password” ক্লিক করে ইমেইল দিন এবং সেই ঠিকানায় পাঠানো রিসেট লিংক অনুসরণ করুন। কয়েক মিনিটের মধ্যে ইমেইল না এলে স্প্যাম/জাঙ্ক চেক করুন।\n\n## সিকিউরিটি টিপস\nপাসওয়ার্ড বা OTP কখনো শেয়ার করবেন না। পোর্টালের জন্য ইউনিক পাসওয়ার্ড ব্যবহার করুন। অননুমোদিত অ্যাক্সেস সন্দেহ হলে সাথে সাথে পাসওয়ার্ড রিসেট করে সাপোর্টে জানান।",
+  "related": ["account-002", "hosting-001"],
+  "troubleshooting": {
+    "en": ["Reset email not received → confirm the email address on file and check spam; contact support from a verified channel if needed.", "Account locked after many failed attempts → wait 15–30 minutes or open a ticket for unlock."],
+    "bn": ["রিসেট ইমেইল আসেনি → ফাইলে থাকা ইমেইল ঠিকানা নিশ্চিত করুন এবং স্প্যাম চেক করুন; প্রয়োজনে যাচাইকৃত চ্যানেল থেকে সাপোর্টে যোগাযোগ করুন।", "অনেকবার ব্যর্থ চেষ্টার পর অ্যাকাউন্ট লক → ১৫–৩০ মিনিট অপেক্ষা করুন বা আনলকের জন্য টিকিট খুলুন।"]
+  }
+}

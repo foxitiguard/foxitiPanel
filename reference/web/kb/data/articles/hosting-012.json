@@ -1,0 +1,38 @@
+{
+  "id": "hosting-012",
+  "category_id": "hosting",
+  "slug": "hosting-control-panel-basics",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Hosting Control Panel Basics: Manage Your Website",
+  "title_bn": "হোস্টিং কন্ট্রোল প্যানেলের প্রাথমিক ব্যবহার: ওয়েবসাইট পরিচালনা",
+  "summary_en": "Understand common hosting-panel areas for files, databases, domains, email, backups and usage.",
+  "summary_bn": "ফাইল, ডেটাবেস, ডোমেইন, ইমেইল, ব্যাকআপ ও রিসোর্স ব্যবহারের সাধারণ প্যানেল অপশনগুলো বুঝুন।",
+  "keywords_en": [
+    "hosting control panel",
+    "hosting dashboard",
+    "manage website",
+    "hosting panel"
+  ],
+  "keywords_bn": [
+    "হোস্টিং কন্ট্রোল প্যানেল",
+    "হোস্টিং ড্যাশবোর্ড",
+    "ওয়েবসাইট পরিচালনা",
+    "প্যানেল ব্যবহার"
+  ],
+  "content_en": "## What the control panel is for\nA hosting control panel provides a browser-based interface for managing hosting services. The exact menu names and available tools depend on the hosting product and account permissions.\n\n## Common areas\n- **File manager:** browse website directories, upload files and manage file names. Make a backup before replacing application files.\n- **Databases:** create or manage databases and database users where the plan provides this function.\n- **Domains and DNS:** view domain mappings or DNS-related settings if these controls are included in your service.\n- **Email:** manage hosting mailboxes and related settings when email hosting is part of the package.\n- **Backups:** review available backup tools and retention details. Do not assume a backup exists until you verify its date and contents.\n- **Usage and logs:** review storage, bandwidth or error logs when those metrics are exposed.\n\n## Safe panel habits\nUse a unique password and enable additional account protection if offered. Sign out on shared devices. Give other users only the access they need. Avoid deleting unfamiliar system folders or changing settings without understanding their effect.\n\n## If a menu or feature is missing\nThe panel may differ by hosting type, plan or permission level. Check the service description or ask support to confirm whether the feature is included. Share a screenshot with passwords, tokens and personal data hidden.",
+  "content_bn": "## কন্ট্রোল প্যানেলের কাজ\nHosting Control Panel হলো Browser-ভিত্তিক Interface, যার মাধ্যমে Hosting Service পরিচালনা করা যায়। কোন Menu বা Tool থাকবে তা Hosting Product ও Account Permission অনুযায়ী ভিন্ন হতে পারে।\n\n## সাধারণ অপশনগুলো\n- **File Manager:** Website Directory দেখা, File Upload এবং File Name পরিচালনা করা যায়। Application File বদলানোর আগে Backup নিন।\n- **Database:** প্যাকেজে সুবিধাটি থাকলে Database ও Database User তৈরি বা পরিচালনা করা যায়।\n- **Domain ও DNS:** সার্ভিসে এই নিয়ন্ত্রণ থাকলে Domain Mapping বা DNS-সংক্রান্ত Setting দেখা যায়।\n- **Email:** প্যাকেজে Email Hosting থাকলে Mailbox ও সংশ্লিষ্ট Setting পরিচালনা করা যায়।\n- **Backup:** Backup Tool ও Retention Information দেখুন। তারিখ ও কনটেন্ট যাচাই না করে Backup আছে ধরে নেবেন না।\n- **Usage ও Log:** সুবিধা থাকলে Storage, Bandwidth বা Error Log পর্যবেক্ষণ করুন।\n\n## নিরাপদে প্যানেল ব্যবহারের নিয়ম\nআলাদা ও শক্তিশালী Password ব্যবহার করুন এবং অতিরিক্ত Account Protection থাকলে চালু করুন। Shared Device ব্যবহার শেষে Sign Out করুন। অন্য ব্যবহারকারীকে প্রয়োজনের অতিরিক্ত Access দেবেন না। অজানা System Folder Delete বা প্রভাব না বুঝে Setting পরিবর্তন করবেন না।\n\n## কোনো Menu বা Feature না পেলে\nHosting Type, Package বা Permission অনুযায়ী Panel আলাদা হতে পারে। Service Description দেখুন অথবা Feature-টি অন্তর্ভুক্ত কি না Support-এ নিশ্চিত করুন। Screenshot দিলে Password, Token ও ব্যক্তিগত তথ্য ঢেকে পাঠান।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

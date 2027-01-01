@@ -1,0 +1,21 @@
+{
+  "id": "sms-001",
+  "category_id": "sms",
+  "slug": "how-to-send-bulk-sms",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "How to send Bulk SMS through Foxitiguard",
+  "title_bn": "Foxitiguard দিয়ে বাল্ক এসএমএস কীভাবে পাঠাবেন",
+  "summary_en": "Buy SMS credit, prepare your recipient list and send OTP or promotional messages from the portal.",
+  "summary_bn": "SMS ক্রেডিট কিনুন, প্রাপক তালিকা প্রস্তুত করুন এবং পোর্টাল থেকে OTP বা প্রমোশনাল মেসেজ পাঠান।",
+  "keywords_en": ["bulk sms", "send sms", "OTP", "sms credit", "promotional sms", "sms api"],
+  "keywords_bn": ["বাল্ক এসএমএস", "এসএমএস পাঠান", "ওটিপি", "এসএমএস ক্রেডিট", "প্রমোশনাল এসএমএস", "এসএমএস এপিআই"],
+  "content_en": "## Buy credit\nOrder Bulk SMS credit from the client portal store. Credit is usually non-refundable once purchased.\n\n## Sender ID / Mask\nUse only approved sender IDs. Unauthorized or misleading masks are not allowed.\n\n## Compose and send\nFrom the SMS section of the portal paste or upload numbers, write the message (respect character limits) and submit. For OTP and transactional messages keep content clear and non-promotional if required by rules.\n\n## API (if available)\nDevelopers can integrate via the documented API using the credentials provided in the portal. Keep API keys secret.\n\n## Compliance\nSend only to recipients who have given permission. Spam and unsolicited promotional SMS violate our Acceptable Use Policy and may lead to suspension.",
+  "content_bn": "## ক্রেডিট কিনুন\nক্লায়েন্ট পোর্টাল স্টোর থেকে Bulk SMS ক্রেডিট অর্ডার করুন। কেনার পর ক্রেডিট সাধারণত ফেরতযোগ্য নয়।\n\n## Sender ID / মাস্ক\nশুধু অনুমোদিত Sender ID ব্যবহার করুন। অননুমোদিত বা বিভ্রান্তিকর মাস্ক নিষিদ্ধ।\n\n## কম্পোজ ও পাঠানো\nপোর্টালের SMS সেকশন থেকে নাম্বার পেস্ট বা আপলোড করুন, মেসেজ লিখুন (ক্যারেক্টার লিমিট মেনে) এবং সাবমিট করুন। OTP ও ট্রানজেকশনাল মেসেজের ক্ষেত্রে নিয়ম অনুযায়ী কন্টেন্ট স্পষ্ট ও নন-প্রমোশনাল রাখুন।\n\n## API (যদি থাকে)\nডেভেলপার পোর্টালে দেওয়া ক্রেডেনশিয়াল দিয়ে ডকুমেন্টেড API ইন্টিগ্রেট করতে পারেন। API কী গোপন রাখুন।\n\n## কমপ্লায়েন্স\nশুধু অনুমতি দেওয়া প্রাপকদের কাছে পাঠান। স্প্যাম ও অযাচিত প্রমোশনাল SMS আমাদের Acceptable Use Policy লঙ্ঘন করে এবং সাসপেনশন হতে পারে।",
+  "related": ["sms-002", "account-001"],
+  "troubleshooting": {
+    "en": ["Messages not delivered → check credit balance, sender ID approval and that numbers are in correct format.", "API returns error → verify API key, endpoint URL and request parameters against the documentation."],
+    "bn": ["মেসেজ ডেলিভার হচ্ছে না → ক্রেডিট ব্যালেন্স, Sender ID অনুমোদন এবং নাম্বারের সঠিক ফরম্যাট চেক করুন।", "API এরর দিচ্ছে → API কী, এন্ডপয়েন্ট URL এবং রিকোয়েস্ট প্যারামিটার ডকুমেন্টেশনের সাথে মিলিয়ে দেখুন।"]
+  }
+}

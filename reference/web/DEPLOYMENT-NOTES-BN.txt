@@ -1,0 +1,61 @@
+FOXITIGUARD TECHNOLOGIES — WEBSITE UPDATE
+========================================
+
+এই প্যাকেজে কী সংশোধন করা হয়েছে
+-------------------------------
+1. Homepage-এর মূল সার্ভিস কাঠামো চারটি ক্যাটাগরিতে সাজানো হয়েছে:
+   - Web Hosting
+   - Domain Registration
+   - Cloud PBX, IP Number & Bulk SMS
+   - Web Security
+2. VPS, Business IP Number, Call Center এবং Bulk SMS-কে মূল ক্যাটাগরির অধীন সহায়ক/বিশেষায়িত সার্ভিস হিসেবে সাজানো হয়েছে।
+3. এখনো চালু না হওয়া কার্যক্রমকে Operational বা 24/7 Support হিসেবে দাবি করা হয়নি; প্রি-লঞ্চ অবস্থার সঙ্গে লেখা সামঞ্জস্য করা হয়েছে।
+4. Uptime Guarantee-এর বদলে Uptime Target ব্যবহার করা হয়েছে। SLA-তে স্পষ্ট করা হয়েছে যে লিখিত চুক্তি ও সার্ভিস অ্যাক্টিভেশনের আগে এগুলো বাধ্যতামূলক গ্যারান্টি নয়।
+5. ওয়েবসাইটের পাবলিক পেজ থেকে Tier III অবকাঠামো-সংক্রান্ত নির্দিষ্ট তথ্য সরানো হয়েছে।
+6. Domain checker থেকে WHMCS-এর raw/debug response প্রকাশ বন্ধ করা হয়েছে এবং প্রতি সেশনে সার্চ rate limit যোগ করা হয়েছে।
+7. WHMCS cart helper-এর public debug response বন্ধ করা হয়েছে।
+8. Session cookie-তে HttpOnly, SameSite এবং HTTPS-এ Secure flag যোগ করা হয়েছে।
+9. Apache security headers ও hidden/config file access protection উন্নত করা হয়েছে।
+10. Newsletter CSV থেকে প্যাকেজে থাকা পূর্বের subscriber email ও IP তথ্য মুছে দেওয়া হয়েছে।
+11. পুরোনো alternate homepage, backup PHP file এবং error log deployment package থেকে বাদ দেওয়া হয়েছে।
+12. Web Hosting পেজের পুরোনো static starting-price description সরানো হয়েছে।
+
+সার্ভারে আপলোডের আগে অবশ্যই যাচাই করবেন
+---------------------------------------
+1. PHP 8.1+ এবং PHP cURL extension চালু থাকতে হবে।
+2. Apache/LiteSpeed-এ mod_rewrite ও .htaccess কার্যকর থাকতে হবে।
+3. includes/config.php-এ WHMCS-এর USD/BDT Currency ID এবং exchange rate-এর সঙ্গে portal-এর মান মিলিয়ে নেবেন।
+4. WHMCS-এর প্রতিটি product slug, package price, setup fee, tax এবং currency বাস্তব portal-এ মিলিয়ে নেবেন।
+5. একটি test customer account দিয়ে Domain Search, Register, Cart, Checkout, Currency Switch এবং invoice payment flow পরীক্ষা করবেন।
+6. whmcs-helper/fg-cart.php ফাইলটি ওয়েবসাইটের public root-এ সরাসরি ব্যবহার করার জন্য নয়; প্রয়োজন হলে ফাইলটি WHMCS portal-এর root-এ আলাদাভাবে কপি করবেন।
+7. data/ ডিরেক্টরিকে PHP process-এর জন্য writable রাখতে হবে; directory-টি web access থেকে blocked থাকবে।
+8. Contact Form ও Newsletter-এর mail delivery, sender domain এবং SPF/DKIM/DMARC production server-এ পরীক্ষা করবেন।
+9. Live domain-এ HTTPS redirect, www canonical, SSL certificate, sitemap এবং Search Console যাচাই করবেন।
+10. মোবাইল/ট্যাবলেট/ডেস্কটপে বাস্তব browser test এবং accessibility review সম্পন্ন করবেন।
+
+পরীক্ষার সীমাবদ্ধতা
+------------------
+এই প্যাকেজে PHP syntax check এবং local PHP server-এ প্রধান পেজগুলোর HTTP render পরীক্ষা করা হয়েছে। Live WHMCS account, payment gateway, registrar, telecom/SMS provider, email delivery, hosting server configuration এবং production DNS/SSL এখানে সংযুক্ত করে পরীক্ষা করা হয়নি। তাই production deployment-এর আগে উপরোক্ত checklist সম্পন্ন করা আবশ্যক।
+
+
+আইনি নীতিমালা আপডেট (০৩ ডিসেম্বর ২০২৬):
+- Terms, Privacy, Refund/Cancellation, AUP ও SLA নতুন করে সাজানো হয়েছে।
+- Domain Registration & Management Policy নামে নতুন দ্বিভাষিক পেজ যোগ হয়েছে।
+- Legal sidebar ও sitemap-এ নতুন পেজ যুক্ত হয়েছে।
+- প্রকাশের আগে প্রতিষ্ঠানের আইনগত নাম/নিবন্ধন তথ্য, VAT/BIN/TIN, প্রকৃত refund window, support coverage, retention schedule, telecom/SMS licensing ও supplier terms যাচাই করে বাংলাদেশি আইনজীবীর মাধ্যমে final review করাতে হবে।
+- কোনো SLA target বা security/backup promise বাস্তবে সরবরাহের সক্ষমতা ও সংশ্লিষ্ট order-এর সঙ্গে মিলিয়ে প্রকাশ করতে হবে।
+
+
+ব্যবহারকারীর নিশ্চিত করা Legal/Operations তথ্য (এই আপডেটে অন্তর্ভুক্ত):
+- ব্যবসার কাঠামো: Sole Proprietorship; Limited Company/Partnership হিসেবে উপস্থাপন করা হয়নি।
+- বর্তমানে ব্যবসার নামে Trade License ও BIN/VAT Registration Number নেই। ব্যক্তিগত TIN-কে ব্যবসার TIN/BIN হিসেবে দেখানো হয়নি।
+- Eligible Web Hosting ও VPS প্যাকেজে activation থেকে ৭ ক্যালেন্ডার দিনের শর্তযুক্ত refund guarantee যুক্ত করা হয়েছে; Dedicated custom order-এ কেবল লিখিতভাবে অন্তর্ভুক্ত থাকলে প্রযোজ্য।
+- AI Automated Support 24/7 intended availability; common/repetitive issue-এর up to approximately 90% সমাধান একটি design objective, নিশ্চয়তা নয়। Human Support: বাংলাদেশ সময় সকাল ৯:৩০টা–রাত ৯:০০টা।
+- Hosted customer data cancellation/expiry/final termination-এর কার্যকর তারিখ থেকে সর্বোচ্চ ১৫ ক্যালেন্ডার দিনের মধ্যে deletion/anonymisation; ন্যূনতম আইনগত billing/tax/security/dispute records আলাদা সীমিতভাবে রাখা যেতে পারে।
+
+প্রকাশের আগে আরও নিশ্চিত করতে হবে: Proprietor-এর পূর্ণ আইনগত নাম, কার্যকর postal/service address, Refund Guarantee-তে প্রথম eligible purchase/একবার-প্রতি-গ্রাহক সীমা ও exclusions ব্যবসায়িকভাবে অনুমোদিত কি না, এবং ১৫ দিনের deletion workflow বাস্তবে backup/log/vendor system-এ প্রয়োগ করা সম্ভব কি না। Trade License/BIN/VAT না থাকা অবস্থায় ব্যবসা পরিচালনার আইনগত বাধ্যবাধকতা বাংলাদেশি আইনজীবী/কর-পরামর্শকের সঙ্গে যাচাই করুন।
+
+
+ব্যবসায়িক পরিচয় ও পেমেন্ট ডিসক্লোজার আপডেট:
+- Foxitiguard Technologies Bangladesh হলো একক মালিকানাধীন (Sole Proprietorship) মূল নিবন্ধিত প্রতিষ্ঠান এবং মার্চেন্ট ও ব্যাংক/পেমেন্ট পরিচয়।
+- WHMCS invoice PDF/template এই ZIP-এর অংশ নয়। WHMCS Admin > System Settings > General Settings > Invoices / PDF invoice template (ইনস্টল করা WHMCS সংস্করণ অনুযায়ী) এবং payment gateway merchant descriptor-এ নিচের Payment Disclosure বসাতে হবে। লাইভে দেওয়ার আগে আইনজীবী/হিসাবরক্ষকের মাধ্যমে প্রতিষ্ঠানের সঠিক আইনগত নাম মিলিয়ে নিন।

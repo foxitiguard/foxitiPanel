@@ -1,0 +1,42 @@
+{
+  "id": "did-017",
+  "category_id": "did",
+  "slug": "use-a-did-in-advertising-and-measure-campaign-response",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Use a DID in advertising and measure campaign response",
+  "title_bn": "বিজ্ঞাপনে DID ব্যবহার করে ক্যাম্পেইনের সাড়া পরিমাপ",
+  "summary_en": "Explains how to use an assigned DID in a campaign and evaluate response without assuming analytics features are included.",
+  "summary_bn": "ক্যাম্পেইনে বরাদ্দকৃত DID ব্যবহার এবং অ্যানালিটিক্স সুবিধা আছে ধরে না নিয়ে সাড়া মূল্যায়নের পদ্ধতি।",
+  "keywords_en": [
+    "DID marketing",
+    "campaign phone number",
+    "call attribution",
+    "advertising response",
+    "campaign tracking"
+  ],
+  "keywords_bn": [
+    "DID মার্কেটিং",
+    "ক্যাম্পেইন ফোন নাম্বার",
+    "কলের উৎস",
+    "বিজ্ঞাপনের সাড়া",
+    "ক্যাম্পেইন ট্র্যাকিং"
+  ],
+  "content_en": "## Define the measurement goal\nDecide whether you want to compare calls by campaign, location or time period. A dedicated DID can help distinguish sources when each campaign uses a different assigned number and callers dial it directly.\n\n## Confirm the service setup\nBefore publishing a campaign number, confirm that it is active and routes to the intended team. Ask support whether any call-detail or reporting fields you need are available on your current service. Do not assume a tracking dashboard is included.\n\n## Record campaign context\nKeep the campaign name, channel, start and end dates, displayed DID and any manual call counts together. Avoid collecting more caller information than necessary.\n\n## Interpret results carefully\nMissed calls, repeat callers, shared numbers and calls from offline materials can affect attribution. Treat the data as an indicator, not a perfect count of leads or sales.",
+  "content_bn": "## পরিমাপের লক্ষ্য ঠিক করুন\nক্যাম্পেইন, অবস্থান বা সময়ভেদে কল তুলনা করতে চান কি না ঠিক করুন। প্রতিটি ক্যাম্পেইনে আলাদা বরাদ্দকৃত DID ব্যবহার করে কলার সরাসরি সেই নাম্বারে কল করলে কলের উৎস আলাদা করা সহজ হতে পারে।\n\n## সার্ভিস সেটআপ নিশ্চিত করুন\nক্যাম্পেইনে নাম্বার প্রকাশের আগে সেটি সক্রিয় এবং নির্ধারিত দলে রাউট হচ্ছে কি না নিশ্চিত করুন। আপনার বর্তমান সার্ভিসে প্রয়োজনীয় কল ডিটেইল বা রিপোর্টিং তথ্য পাওয়া যায় কি না সাপোর্টকে জিজ্ঞাসা করুন। ট্র্যাকিং ড্যাশবোর্ড অন্তর্ভুক্ত আছে ধরে নেবেন না।\n\n## ক্যাম্পেইনের তথ্য সংরক্ষণ করুন\nক্যাম্পেইনের নাম, মাধ্যম, শুরুর ও শেষের তারিখ, প্রদর্শিত DID এবং ম্যানুয়াল কল কাউন্ট একসঙ্গে রাখুন। প্রয়োজনের অতিরিক্ত কলারের তথ্য সংগ্রহ করবেন না।\n\n## ফলাফল সতর্কভাবে বিশ্লেষণ করুন\nমিসড কল, একই ব্যক্তির পুনরায় কল, একাধিক স্থানে একই নাম্বার ব্যবহার এবং অফলাইন প্রচারণা উৎস শনাক্তকরণে প্রভাব ফেলতে পারে। তথ্যকে সম্ভাব্য সূচক হিসেবে দেখুন, লিড বা বিক্রির নিখুঁত হিসাব হিসেবে নয়।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

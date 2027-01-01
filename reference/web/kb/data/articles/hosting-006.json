@@ -1,0 +1,46 @@
+{
+  "id": "hosting-006",
+  "category_id": "hosting",
+  "slug": "vps-setup-root-access-and-snapshots",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Getting Started with a Foxitiguard VPS",
+  "title_bn": "Foxitiguard VPS ব্যবহার শুরু ও পরিচালনা",
+  "summary_en": "Learn about KVM virtualization, root access, IP addressing, snapshots and basic VPS administration.",
+  "summary_bn": "KVM Virtualization, Root Access, IP Address, Snapshot এবং VPS পরিচালনার প্রাথমিক বিষয় জানুন।",
+  "keywords_en": [
+    "VPS setup",
+    "root access",
+    "SSH login",
+    "KVM",
+    "IPv4",
+    "IPv6",
+    "VPS snapshot",
+    "Anti-DDoS"
+  ],
+  "keywords_bn": [
+    "VPS সেটআপ",
+    "রুট অ্যাক্সেস",
+    "SSH লগইন",
+    "KVM",
+    "IPv4",
+    "IPv6",
+    "VPS Snapshot",
+    "Anti-DDoS"
+  ],
+  "content_en": "## What you receive\nThe published Foxitiguard VPS configurations use KVM virtualization and include full root access. Each listed plan includes one IPv4 address and an IPv6 /64 subnet. Anti-DDoS protection is also listed.\n\n## Root access and administration\nFull root access lets an administrator install supported software, configure services, manage users and apply server security settings. Root access also means the customer is responsible for operating-system updates, account security, firewall rules and application maintenance unless a separate management service is agreed.\n\n## Snapshots\nA snapshot is a point-in-time copy of a server state. The published schedule is weekly for BASIC and STARTING, and daily for MEDIUM and ADVANCED. A snapshot should not be treated as the only backup of important data; keep separate backups for critical files and databases.\n\n## First steps\n1. Review the server access details provided after provisioning.\n2. Connect using the provided IP and the appropriate SSH or remote-access method for the selected OS.\n3. Change any initial password and secure administrative access.\n4. Apply OS updates and configure a firewall.\n5. Install only the software required for your workload.\n\nIf you need help with a specific OS, control panel or managed administration, contact support with your VPS plan name and the task you want to complete.",
+  "content_bn": "## আপনি কী পাবেন\nFoxitiguard-এর প্রকাশিত VPS কনফিগারেশনগুলো KVM Virtualization ব্যবহার করে এবং Full Root Access অন্তর্ভুক্ত করে। প্রতিটি তালিকাভুক্ত প্যাকেজে একটি IPv4 Address ও IPv6 /64 Subnet রয়েছে। Anti-DDoS Protection-ও উল্লেখ আছে।\n\n## Root Access ও সার্ভার পরিচালনা\nFull Root Access দিয়ে Administrator প্রয়োজনীয় Software Install, Service Configure, User Manage এবং Server Security Settings নিয়ন্ত্রণ করতে পারেন। Root Access থাকার অর্থ হলো আলাদা Management Service চুক্তি না থাকলে Operating System Update, Account Security, Firewall এবং Application Maintenance-এর দায়িত্ব গ্রাহকের।\n\n## Snapshot\nSnapshot হলো নির্দিষ্ট সময়ের Server State-এর একটি কপি। প্রকাশিত সূচি অনুযায়ী BASIC ও STARTING-এ Weekly Snapshot এবং MEDIUM ও ADVANCED-এ Daily Snapshot রয়েছে। গুরুত্বপূর্ণ ডেটার একমাত্র Backup হিসেবে Snapshot-এর ওপর নির্ভর করবেন না; গুরুত্বপূর্ণ File ও Database-এর আলাদা Backup রাখুন।\n\n## প্রথমে যা করবেন\n১. সার্ভার চালু হওয়ার পর দেওয়া Access Details যাচাই করুন।\n২. নির্বাচিত OS অনুযায়ী দেওয়া IP এবং SSH বা Remote Access পদ্ধতিতে সংযোগ করুন।\n৩. প্রাথমিক Password পরিবর্তন করে Administrator Access নিরাপদ করুন।\n৪. OS Update দিন এবং Firewall Configure করুন।\n৫. আপনার কাজের জন্য প্রয়োজনীয় Software-ই Install করুন।\n\nনির্দিষ্ট OS, Control Panel বা Managed Administration বিষয়ে সাহায্য লাগলে আপনার VPS Plan-এর নাম এবং কী কাজ করতে চান তা জানিয়ে Support-এ যোগাযোগ করুন।",
+  "related": [
+    "hosting-005",
+    "hosting-007"
+  ],
+  "troubleshooting": {
+    "en": [
+      "SSH connection fails → verify the IP, username, OS image and network access details supplied for your server."
+    ],
+    "bn": [
+      "SSH সংযোগ না হলে → সার্ভারের জন্য দেওয়া IP, Username, OS Image এবং Network Access Details যাচাই করুন।"
+    ]
+  }
+}

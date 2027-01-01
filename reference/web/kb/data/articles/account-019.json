@@ -1,0 +1,43 @@
+{
+  "id": "account-019",
+  "category_id": "account",
+  "slug": "prepare-account-ownership-transfer",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Prepare for an account ownership transfer",
+  "title_bn": "অ্যাকাউন্টের মালিকানা হস্তান্তরের প্রস্তুতি",
+  "summary_en": "Understand the information and checks typically needed when an organization requests a change of account owner.",
+  "summary_bn": "প্রতিষ্ঠান অ্যাকাউন্টের মালিক পরিবর্তনের অনুরোধ করলে সাধারণত কী তথ্য ও যাচাই প্রয়োজন হতে পারে তা জানুন।",
+  "keywords_en": [
+    "account ownership transfer",
+    "change account owner",
+    "ownership change",
+    "authorized request"
+  ],
+  "keywords_bn": [
+    "অ্যাকাউন্ট মালিকানা হস্তান্তর",
+    "অ্যাকাউন্ট মালিক পরিবর্তন",
+    "মালিকানা পরিবর্তন",
+    "অনুমোদিত অনুরোধ"
+  ],
+  "content_en": "## When an ownership change may be needed\nAn organization may need to change its account owner after a staff change, restructuring, business transfer, or change in the person responsible for the services. This is different from simply updating a contact email address.\n\n## Prepare the request\nThe current authorized owner should contact support and explain the reason for the change. Prepare the account or client ID, current owner details, proposed new owner’s full name and business email, organization details, and the services affected.\n\n## Verification\nFor security, support may request confirmation from the current owner and evidence that the requester is authorized to act for the organization. Additional documentation may be required depending on the circumstances. Submit documents only through an official channel.\n\n## Plan service continuity\nBefore the transfer, identify who will manage technical issues, billing, renewals, and support tickets. Ask support whether existing service records, open tickets, and billing history remain associated with the account after the approved change. Do not share passwords as a substitute for a formal ownership update.",
+  "content_bn": "## কখন মালিকানা পরিবর্তন প্রয়োজন হতে পারে\nকর্মী পরিবর্তন, প্রতিষ্ঠানের পুনর্গঠন, ব্যবসা হস্তান্তর বা সার্ভিসের দায়িত্বপ্রাপ্ত ব্যক্তি বদল হলে অ্যাকাউন্টের মালিক পরিবর্তনের প্রয়োজন হতে পারে। এটি শুধু যোগাযোগের ইমেইল ঠিকানা পরিবর্তনের মতো নয়।\n\n## অনুরোধের প্রস্তুতি\nবর্তমান অনুমোদিত মালিককে সাপোর্টে যোগাযোগ করে পরিবর্তনের কারণ জানাতে হবে। অ্যাকাউন্ট বা ক্লায়েন্ট আইডি, বর্তমান মালিকের তথ্য, প্রস্তাবিত নতুন মালিকের পূর্ণ নাম ও অফিস ইমেইল, প্রতিষ্ঠানের তথ্য এবং সংশ্লিষ্ট সার্ভিসগুলোর তালিকা প্রস্তুত রাখুন।\n\n## যাচাই\nনিরাপত্তার জন্য সাপোর্ট বর্তমান মালিকের কাছ থেকে নিশ্চিতকরণ এবং অনুরোধকারী প্রতিষ্ঠানের পক্ষে কাজ করার অনুমতির প্রমাণ চাইতে পারে। পরিস্থিতি অনুযায়ী অতিরিক্ত নথিও প্রয়োজন হতে পারে। শুধু অফিসিয়াল চ্যানেলে নথি জমা দিন।\n\n## সার্ভিসের ধারাবাহিকতা পরিকল্পনা করুন\nমালিকানা পরিবর্তনের আগে টেকনিক্যাল সমস্যা, বিলিং, নবায়ন এবং সাপোর্ট টিকিট কে পরিচালনা করবেন তা ঠিক করুন। অনুমোদিত পরিবর্তনের পর আগের সার্ভিস রেকর্ড, খোলা টিকিট এবং বিলিং ইতিহাস অ্যাকাউন্টের সঙ্গে থাকবে কি না সাপোর্টকে জিজ্ঞাসা করুন। আনুষ্ঠানিক মালিকানা পরিবর্তনের বদলে পাসওয়ার্ড শেয়ার করবেন না।",
+  "related": [
+    "account-009",
+    "account-012",
+    "account-007"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Confirm that you are using the correct client account and the latest available account information.",
+      "Keep the relevant account ID, service ID, invoice number, or transaction reference ready before contacting support.",
+      "Use an official Foxitiguard support channel and never share passwords, PINs, CVVs, or one-time verification codes."
+    ],
+    "bn": [
+      "সঠিক ক্লায়েন্ট অ্যাকাউন্ট এবং সর্বশেষ অ্যাকাউন্ট তথ্য ব্যবহার করছেন কি না নিশ্চিত করুন।",
+      "সাপোর্টে যোগাযোগের আগে সংশ্লিষ্ট অ্যাকাউন্ট আইডি, সার্ভিস আইডি, ইনভয়েস নম্বর বা ট্রানজেকশন রেফারেন্স প্রস্তুত রাখুন।",
+      "Foxitiguard-এর অফিসিয়াল সাপোর্ট চ্যানেল ব্যবহার করুন এবং পাসওয়ার্ড, PIN, CVV বা একবার ব্যবহারযোগ্য যাচাইকরণ কোড শেয়ার করবেন না।"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "security-012",
+  "category_id": "security",
+  "slug": "least-privilege-user-access",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Apply least-privilege access to website users",
+  "title_bn": "ওয়েবসাইট ব্যবহারকারীদের জন্য প্রয়োজনভিত্তিক সীমিত অ্যাক্সেস",
+  "summary_en": "Give each user only the permissions required for their assigned work.",
+  "summary_bn": "প্রত্যেক ব্যবহারকারীকে তার দায়িত্ব পালনের জন্য যতটুকু অনুমতি প্রয়োজন, ততটুকুই দিন।",
+  "keywords_en": [
+    "least privilege",
+    "user roles",
+    "permissions",
+    "access review"
+  ],
+  "keywords_bn": [
+    "সীমিত অনুমতি",
+    "ইউজার রোল",
+    "অ্যাক্সেস",
+    "অনুমতি যাচাই"
+  ],
+  "content_en": "## Map roles to duties\nList the people and systems that can access the website, hosting panel, database and deployment tools. Define what each role must do, then grant the narrowest permissions that allow those tasks. Avoid routine use of the primary administrator account.\n\n## Separate accounts\nGive each person an individual account rather than sharing credentials. Use a separate elevated account for administrative work when supported. Protect service and automation accounts and do not use them for interactive daily sign-in.\n\n## Review access regularly\nReview permissions after staff changes, contractor engagements and project completion. Remove dormant accounts and revoke sessions or tokens when access is no longer required. Keep a record of who approved important changes.\n\n## Investigate unexpected access\nIf an unfamiliar account or role appears, preserve relevant logs, verify recent changes and rotate affected credentials through the official process.",
+  "content_bn": "## দায়িত্ব অনুযায়ী রোল নির্ধারণ\nওয়েবসাইট, হোস্টিং প্যানেল, ডেটাবেস ও ডিপ্লয়মেন্ট টুলে কারা প্রবেশ করতে পারে তার তালিকা করুন। প্রত্যেক রোলের কাজ নির্ধারণ করে সেই কাজের জন্য প্রয়োজনীয় সর্বনিম্ন অনুমতি দিন। দৈনন্দিন কাজে মূল অ্যাডমিন অ্যাকাউন্ট ব্যবহার এড়িয়ে চলুন।\n\n## আলাদা অ্যাকাউন্ট ব্যবহার\nক্রেডেনশিয়াল শেয়ার না করে প্রত্যেক ব্যক্তির জন্য আলাদা অ্যাকাউন্ট দিন। সমর্থিত হলে প্রশাসনিক কাজের জন্য পৃথক উচ্চ-অনুমতিসম্পন্ন অ্যাকাউন্ট ব্যবহার করুন। সার্ভিস ও অটোমেশন অ্যাকাউন্ট সুরক্ষিত রাখুন এবং দৈনন্দিন ব্যক্তিগত লগইনে ব্যবহার করবেন না।\n\n## নিয়মিত অ্যাক্সেস পর্যালোচনা\nকর্মী পরিবর্তন, কন্ট্রাক্টরের কাজ শেষ বা প্রকল্প সমাপ্তির পর অনুমতি যাচাই করুন। অব্যবহৃত অ্যাকাউন্ট বন্ধ করুন এবং প্রয়োজন না থাকলে সেশন বা টোকেন বাতিল করুন। গুরুত্বপূর্ণ পরিবর্তনের অনুমোদনকারী কে ছিলেন তা নথিবদ্ধ রাখুন।\n\n## অচেনা অ্যাক্সেস তদন্ত\nঅপরিচিত অ্যাকাউন্ট বা রোল দেখা গেলে প্রাসঙ্গিক লগ সংরক্ষণ করুন, সাম্প্রতিক পরিবর্তন যাচাই করুন এবং অফিসিয়াল পদ্ধতিতে সংশ্লিষ্ট ক্রেডেনশিয়াল পরিবর্তন করুন।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

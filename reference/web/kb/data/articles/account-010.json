@@ -1,0 +1,49 @@
+{
+  "id": "account-010",
+  "category_id": "account",
+  "slug": "protect-your-client-portal-account",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Protect your client portal account",
+  "title_bn": "ক্লায়েন্ট পোর্টাল অ্যাকাউন্ট সুরক্ষা",
+  "summary_en": "Practical guidance about protect your client portal account, including preparation, configuration checks and when to contact support.",
+  "summary_bn": "ক্লায়েন্ট পোর্টাল অ্যাকাউন্ট সুরক্ষা বিষয়ে প্রস্তুতি, কনফিগারেশন যাচাই এবং কখন সাপোর্টে যোগাযোগ করবেন তার ব্যবহারিক নির্দেশনা।",
+  "keywords_en": [
+    "protect",
+    "your",
+    "client",
+    "portal",
+    "account",
+    "support",
+    "setup",
+    "troubleshooting",
+    "service"
+  ],
+  "keywords_bn": [
+    "ক্লায়েন্ট",
+    "পোর্টাল",
+    "অ্যাকাউন্ট",
+    "সুরক্ষা",
+    "সাপোর্ট",
+    "সেটআপ",
+    "সমস্যা সমাধান",
+    "সেবা"
+  ],
+  "content_en": "## Open the relevant portal section\nFor protect your client portal account, sign in through the official client portal using your registered email and password. Use the relevant service, billing or support area shown in your account.\n\n## Verify the details\nCheck the service name, invoice reference, due date, status and contact email before making changes or payments. Keep transaction references and confirmation messages. Never share your password or one-time code with anyone.\n\n## If an action is unavailable\nSome actions may require account-owner verification or support assistance. Open a private support ticket and include the relevant reference number and a clear description. Do not include full payment card details.\n\n## Keep your account secure\nUse a unique password, sign out on shared devices and keep your registered email and phone number up to date.",
+  "content_bn": "## সংশ্লিষ্ট পোর্টাল অংশ খুলুন\nProtect your client portal account বিষয়ে কাজ করতে নিবন্ধিত ইমেইল ও পাসওয়ার্ড দিয়ে অফিসিয়াল ক্লায়েন্ট পোর্টালে লগইন করুন। অ্যাকাউন্টে দেখানো সংশ্লিষ্ট সার্ভিস, বিলিং বা সাপোর্ট অংশ ব্যবহার করুন।\n\n## তথ্য যাচাই করুন\nপরিবর্তন বা পেমেন্টের আগে সার্ভিসের নাম, ইনভয়েস রেফারেন্স, শেষ তারিখ, স্ট্যাটাস ও যোগাযোগের ইমেইল যাচাই করুন। লেনদেনের রেফারেন্স ও নিশ্চিতকরণ মেসেজ সংরক্ষণ করুন। পাসওয়ার্ড বা OTP কারও সঙ্গে শেয়ার করবেন না।\n\n## কোনো কাজ করা না গেলে\nকিছু কাজের জন্য অ্যাকাউন্ট মালিকের যাচাই বা সাপোর্টের সহায়তা লাগতে পারে। প্রাসঙ্গিক রেফারেন্স নম্বর ও পরিষ্কার বিবরণ দিয়ে ব্যক্তিগত সাপোর্ট টিকিট খুলুন। সম্পূর্ণ পেমেন্ট কার্ডের তথ্য দেবেন না।\n\n## অ্যাকাউন্ট সুরক্ষিত রাখুন\nআলাদা শক্তিশালী পাসওয়ার্ড ব্যবহার করুন, শেয়ারড ডিভাইসে কাজ শেষে লগআউট করুন এবং নিবন্ধিত ইমেইল ও ফোন নম্বর হালনাগাদ রাখুন।",
+  "related": [
+    "account-001",
+    "account-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm it is part of your current service and account permissions.",
+      "The result differs from the expected behavior → note the time, affected service and exact error, then contact support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → এটি আপনার বর্তমান সেবা ও অ্যাকাউন্ট অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রত্যাশিত ফল পাওয়া যাচ্ছে না → সময়, প্রভাবিত সেবা ও সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

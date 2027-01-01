@@ -1,0 +1,43 @@
+{
+  "id": "account-012",
+  "category_id": "account",
+  "slug": "add-authorized-account-contact",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Add an authorized contact to your account",
+  "title_bn": "অ্যাকাউন্টে অনুমোদিত যোগাযোগ ব্যক্তি যুক্ত করা",
+  "summary_en": "Understand how to request that another team member be recognized as an authorized contact for account-related communication.",
+  "summary_bn": "অ্যাকাউন্ট-সংক্রান্ত যোগাযোগের জন্য প্রতিষ্ঠানের অন্য সদস্যকে অনুমোদিত ব্যক্তি হিসেবে যুক্ত করার অনুরোধ কীভাবে করবেন তা জানুন।",
+  "keywords_en": [
+    "authorized contact",
+    "account contact",
+    "team member",
+    "account access"
+  ],
+  "keywords_bn": [
+    "অনুমোদিত যোগাযোগ",
+    "অ্যাকাউন্ট কন্টাক্ট",
+    "টিম সদস্য",
+    "অ্যাকাউন্ট অ্যাক্সেস"
+  ],
+  "content_en": "## Why authorized contacts matter\nAn organization may need more than one person to receive service or billing communications. A clearly identified authorized contact helps support teams understand who may discuss account matters.\n\n## Prepare the request\nThe current account owner should contact Foxitiguard through an official support channel. Include the account or client ID, the new contact’s full name, work email, phone number, organization, and the responsibilities they need to handle. State whether the person should receive technical notices, billing communication, or both.\n\n## Verification and approval\nFoxitiguard may need to verify the request with the existing account owner before changing contact permissions. The new contact should use their own email address; do not share the account owner’s login. Any permission scope should be confirmed by support.\n\n## Keep the list current\nWhen a staff member changes role or leaves the organization, ask support to review or remove their authorization. Do not assume that changing an employee’s mailbox automatically updates account permissions.",
+  "content_bn": "## অনুমোদিত যোগাযোগ ব্যক্তি কেন প্রয়োজন\nএকটি প্রতিষ্ঠানে একাধিক ব্যক্তি সার্ভিস বা বিলিং-সংক্রান্ত বার্তা পেতে পারেন। অনুমোদিত ব্যক্তির পরিচয় স্পষ্ট থাকলে কে অ্যাকাউন্টের বিষয়ে কথা বলতে পারবেন তা সাপোর্ট টিম বুঝতে পারে।\n\n## অনুরোধের জন্য তথ্য প্রস্তুত করুন\nবর্তমান অ্যাকাউন্ট মালিককে অফিসিয়াল সাপোর্ট চ্যানেলে যোগাযোগ করতে হবে। অ্যাকাউন্ট বা ক্লায়েন্ট আইডি, নতুন ব্যক্তির পূর্ণ নাম, অফিস ইমেইল, ফোন নম্বর, প্রতিষ্ঠানের নাম এবং দায়িত্বের বিবরণ দিন। তিনি টেকনিক্যাল নোটিশ, বিলিং যোগাযোগ নাকি উভয়টি পাবেন তা উল্লেখ করুন।\n\n## যাচাই ও অনুমোদন\nযোগাযোগের অনুমতি পরিবর্তনের আগে Foxitiguard বর্তমান অ্যাকাউন্ট মালিকের পরিচয় বা অনুরোধ যাচাই করতে পারে। নতুন ব্যক্তির নিজস্ব ইমেইল ব্যবহার করা উচিত; অ্যাকাউন্ট মালিকের লগইন শেয়ার করবেন না। অনুমতির পরিধি সাপোর্টের কাছ থেকে নিশ্চিত করুন।\n\n## তালিকা হালনাগাদ রাখুন\nকোনো কর্মীর দায়িত্ব পরিবর্তন হলে বা তিনি প্রতিষ্ঠান ছাড়লে তার অনুমতি পর্যালোচনা বা বাতিলের অনুরোধ করুন। কর্মীর মেইলবক্স পরিবর্তন হলেই অ্যাকাউন্টের অনুমতি স্বয়ংক্রিয়ভাবে বদলে যায়—এমন ধরে নেবেন না।",
+  "related": [
+    "account-003",
+    "account-009",
+    "account-010"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Confirm that you are using the correct client account and the latest available account information.",
+      "Keep the relevant account ID, service ID, invoice number, or transaction reference ready before contacting support.",
+      "Use an official Foxitiguard support channel and never share passwords, PINs, CVVs, or one-time verification codes."
+    ],
+    "bn": [
+      "সঠিক ক্লায়েন্ট অ্যাকাউন্ট এবং সর্বশেষ অ্যাকাউন্ট তথ্য ব্যবহার করছেন কি না নিশ্চিত করুন।",
+      "সাপোর্টে যোগাযোগের আগে সংশ্লিষ্ট অ্যাকাউন্ট আইডি, সার্ভিস আইডি, ইনভয়েস নম্বর বা ট্রানজেকশন রেফারেন্স প্রস্তুত রাখুন।",
+      "Foxitiguard-এর অফিসিয়াল সাপোর্ট চ্যানেল ব্যবহার করুন এবং পাসওয়ার্ড, PIN, CVV বা একবার ব্যবহারযোগ্য যাচাইকরণ কোড শেয়ার করবেন না।"
+    ]
+  }
+}

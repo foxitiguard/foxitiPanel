@@ -1,0 +1,42 @@
+{
+  "id": "callcenter-017",
+  "category_id": "callcenter",
+  "slug": "build-a-call-center-agent-training-plan",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Build a practical call-center agent training plan",
+  "title_bn": "কল সেন্টার এজেন্টদের ব্যবহারিক প্রশিক্ষণ পরিকল্পনা",
+  "summary_en": "Prepare agents to handle calls consistently through product knowledge, communication practice and supervised exercises.",
+  "summary_bn": "পণ্যজ্ঞান, যোগাযোগ অনুশীলন এবং তত্ত্বাবধানে হাতে-কলমে কাজের মাধ্যমে এজেন্টদের ধারাবাহিকভাবে কল পরিচালনায় প্রস্তুত করুন।",
+  "keywords_en": [
+    "agent training",
+    "call handling training",
+    "new agent onboarding",
+    "communication skills",
+    "call center coaching"
+  ],
+  "keywords_bn": [
+    "এজেন্ট প্রশিক্ষণ",
+    "কল পরিচালনা প্রশিক্ষণ",
+    "নতুন এজেন্ট অনবোর্ডিং",
+    "যোগাযোগ দক্ষতা",
+    "কল সেন্টার কোচিং"
+  ],
+  "content_en": "## Start with service knowledge\nTrain agents on the services they support, common customer questions, approved service descriptions and where to find current policies. Make clear which pricing, technical or contractual questions must be verified before answering.\n\n## Practice call fundamentals\nUse role-play to practise greeting, identity checks, listening, clarification, hold etiquette, transfers, summaries and closing. Include difficult but realistic scenarios such as an upset customer or an unclear request.\n\n## Teach safe information handling\nExplain what customer information may be requested, how to verify a caller under company policy and what must never be collected in a call note. Cover secure handling of recordings and account details.\n\n## Check readiness and refresh skills\nUse supervised practice and a documented readiness check before independent handling. Provide coaching based on specific examples and repeat training when services or procedures change.",
+  "content_bn": "## সেবা সম্পর্কে জ্ঞান দিয়ে শুরু\nএজেন্টদের সংশ্লিষ্ট সেবা, সাধারণ গ্রাহক প্রশ্ন, অনুমোদিত সার্ভিস বিবরণ এবং হালনাগাদ নীতি কোথায় পাওয়া যায় তা শেখান। মূল্য, প্রযুক্তিগত বা চুক্তিগত প্রশ্নের উত্তর দেওয়ার আগে কোন তথ্য যাচাই করতে হবে তা স্পষ্ট করুন।\n\n## কল পরিচালনার মৌলিক অনুশীলন\nরোল-প্লের মাধ্যমে অভিবাদন, পরিচয় যাচাই, মনোযোগ দিয়ে শোনা, বিষয় পরিষ্কার করা, হোল্ডে রাখার শিষ্টাচার, কল ট্রান্সফার, সারাংশ এবং সমাপ্তি অনুশীলন করান। অসন্তুষ্ট গ্রাহক বা অস্পষ্ট অনুরোধের মতো বাস্তব পরিস্থিতিও অন্তর্ভুক্ত করুন।\n\n## তথ্য নিরাপদে ব্যবহারের নিয়ম শেখান\nকোন গ্রাহক তথ্য চাওয়া যাবে, প্রতিষ্ঠানের নীতি অনুযায়ী কলারের পরিচয় কীভাবে যাচাই করতে হবে এবং কল নোটে কোন তথ্য কখনো রাখা যাবে না তা ব্যাখ্যা করুন। রেকর্ডিং ও অ্যাকাউন্ট তথ্য নিরাপদে ব্যবহারের নিয়মও শেখান।\n\n## প্রস্তুতি যাচাই ও দক্ষতা হালনাগাদ\nস্বাধীনভাবে কল পরিচালনার আগে তত্ত্বাবধানে অনুশীলন ও নথিভুক্ত প্রস্তুতি যাচাই করুন। নির্দিষ্ট উদাহরণ ধরে কোচিং দিন এবং সেবা বা পদ্ধতি বদলালে পুনরায় প্রশিক্ষণ দিন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "did-001",
+  "category_id": "did",
+  "slug": "what-is-business-ip-number",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "What is a Business IP Number / DID and how it works",
+  "title_bn": "বিজনেস IP নাম্বার / DID কী এবং এটি কীভাবে কাজ করে",
+  "summary_en": "Explanation of IP numbers (DID) used with Cloud PBX so customers can call a professional local or virtual number.",
+  "summary_bn": "ক্লাউড PBX-এর সাথে ব্যবহৃত IP নাম্বার (DID) ব্যাখ্যা — গ্রাহকরা প্রফেশনাল লোকাল বা ভার্চুয়াল নাম্বারে কল করতে পারে।",
+  "keywords_en": ["DID", "IP number", "business number", "virtual number", "SIP number", "inbound number"],
+  "keywords_bn": ["ডিআইডি", "আইপি নাম্বার", "বিজনেস নাম্বার", "ভার্চুয়াল নাম্বার", "সিপ নাম্বার", "ইনবাউন্ড নাম্বার"],
+  "content_en": "## What is a DID / IP Number?\nA Direct Inward Dialing (DID) or Business IP Number is a telephone number that delivers calls over the internet (SIP) to your Cloud PBX instead of a traditional phone line.\n\n## Benefits\n- Professional presence without a physical office line\n- Works with extensions, IVR and queues\n- Can be used from softphones anywhere with internet\n\n## How it is delivered\nAfter you order a number, it is provisioned by the operator and linked to your PBX account. Inbound calls to that number arrive on your configured destination (IVR, extension or queue).\n\n## Important notes\nNumbers are subject to telecom operator and regulatory rules (e.g. BTRC in Bangladesh). Usage must comply with our Acceptable Use Policy.",
+  "content_bn": "## DID / IP নাম্বার কী?\nDirect Inward Dialing (DID) বা Business IP Number এমন একটি টেলিফোন নাম্বার যা ইন্টারনেটের মাধ্যমে (SIP) আপনার Cloud PBX-এ কল পৌঁছে দেয় — ঐতিহ্যবাহী ফোন লাইনের প্রয়োজন হয় না।\n\n## সুবিধা\n- ফিজিক্যাল অফিস লাইন ছাড়াই প্রফেশনাল উপস্থিতি\n- এক্সটেনশন, IVR এবং কিউ-এর সাথে কাজ করে\n- ইন্টারনেট থাকলে যেকোনো জায়গা থেকে সফটফোনে ব্যবহারযোগ্য\n\n## কীভাবে ডেলিভার হয়\nনাম্বার অর্ডার করার পর অপারেটর প্রভিশন করে আপনার PBX অ্যাকাউন্টের সাথে লিংক করে। সেই নাম্বারে ইনবাউন্ড কল আপনার কনফিগার করা ডেস্টিনেশনে (IVR, এক্সটেনশন বা কিউ) আসে।\n\n## গুরুত্বপূর্ণ নোট\nনাম্বার টেলিকম অপারেটর ও নিয়ন্ত্রক সংস্থার (যেমন BTRC) নিয়মের অধীন। ব্যবহার আমাদের Acceptable Use Policy মেনে করতে হবে।",
+  "related": ["did-002", "pbx-001"],
+  "troubleshooting": {
+    "en": ["Number not receiving calls → confirm the number is active in the portal and assigned to the correct inbound route.", "Calls go to busy or hang up → check PBX destination and that at least one extension is registered."],
+    "bn": ["নাম্বারে কল আসছে না → পোর্টালে নাম্বার অ্যাক্টিভ এবং সঠিক ইনবাউন্ড রুটে অ্যাসাইন আছে কিনা নিশ্চিত করুন।", "কল ব্যস্ত দেখাচ্ছে বা কেটে যাচ্ছে → PBX ডেস্টিনেশন এবং অন্তত একটি এক্সটেনশন রেজিস্টার্ড আছে কিনা দেখুন।"]
+  }
+}

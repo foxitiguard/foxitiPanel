@@ -1,0 +1,41 @@
+{
+  "id": "callcenter-014",
+  "category_id": "callcenter",
+  "slug": "manage-customer-callback-requests",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Manage customer callback requests",
+  "title_bn": "গ্রাহকের কলব্যাক অনুরোধ পরিচালনা",
+  "summary_en": "Create a reliable callback process that captures the preferred time, reason and responsible team without promising an unconfirmed callback window.",
+  "summary_bn": "গ্রাহকের পছন্দের সময়, কারণ ও দায়িত্বপ্রাপ্ত টিম নথিভুক্ত করে নির্ভরযোগ্য কলব্যাক প্রক্রিয়া তৈরি করুন; নিশ্চিত নয় এমন সময়ের প্রতিশ্রুতি দেবেন না।",
+  "keywords_en": [
+    "callback request",
+    "scheduled callback",
+    "missed contact",
+    "follow-up call",
+    "callback management"
+  ],
+  "keywords_bn": [
+    "কলব্যাক অনুরোধ",
+    "নির্ধারিত কলব্যাক",
+    "মিসড যোগাযোগ",
+    "ফলোআপ কল"
+  ],
+  "content_en": "## Capture the request\nRecord the customer’s name or reference, a safe callback number, reason for the call, preferred time range and time zone. Confirm that the customer is comfortable receiving a call at that number.\n\n## Assign an owner\nRoute the request to the correct department and identify who is responsible for making the callback. Avoid leaving requests in an unowned shared list.\n\n## Set realistic expectations\nExplain the next step and provide a time estimate only when your team has confirmed it. If the requested time cannot be met, update the customer and agree on an alternative.\n\n## Close the loop\nRecord attempts and outcomes, protect the callback list from unauthorized access and remove or update completed requests. Follow your organization’s contact preferences and applicable consent rules.",
+  "content_bn": "## অনুরোধের তথ্য নিন\nগ্রাহকের নাম বা রেফারেন্স, নিরাপদ কলব্যাক নম্বর, যোগাযোগের কারণ, পছন্দের সময়সীমা ও টাইম জোন লিখুন। ওই নম্বরে কল পেতে গ্রাহক সম্মত কি না নিশ্চিত করুন।\n\n## দায়িত্বপ্রাপ্ত ব্যক্তি নির্ধারণ\nঅনুরোধটি সঠিক বিভাগে পাঠান এবং কে কলব্যাক করবেন তা নির্দিষ্ট করুন। দায়িত্বহীন শেয়ারড তালিকায় অনুরোধ ফেলে রাখবেন না।\n\n## বাস্তবসম্মত প্রত্যাশা দিন\nপরবর্তী পদক্ষেপ ব্যাখ্যা করুন এবং টিম নিশ্চিত করলেই কেবল সময়ের অনুমান জানান। নির্ধারিত সময়ে কল করা সম্ভব না হলে গ্রাহককে আপডেট দিয়ে বিকল্প সময় ঠিক করুন।\n\n## কাজ সম্পন্ন হওয়ার বিষয়টি নিশ্চিত করুন\nকলের চেষ্টা ও ফলাফল লিখুন, অননুমোদিত অ্যাক্সেস থেকে কলব্যাক তালিকা সুরক্ষিত রাখুন এবং সম্পন্ন অনুরোধ মুছে ফেলুন বা হালনাগাদ করুন। যোগাযোগের পছন্দ ও প্রযোজ্য সম্মতির নিয়ম অনুসরণ করুন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

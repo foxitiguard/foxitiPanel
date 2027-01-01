@@ -1,0 +1,40 @@
+{
+  "id": "sms-016",
+  "category_id": "sms",
+  "slug": "clean-and-deduplicate-sms-contacts",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Clean and deduplicate SMS contact lists",
+  "title_bn": "SMS Contact List পরিষ্কার ও Duplicate-মুক্ত করা",
+  "summary_en": "Prepare a reliable recipient file by normalizing numbers, removing duplicates and validating consent.",
+  "summary_bn": "নম্বরের ফরম্যাট এক করে, Duplicate বাদ দিয়ে এবং সম্মতি যাচাই করে নির্ভরযোগ্য Recipient File তৈরি করুন।",
+  "keywords_en": [
+    "SMS contact list",
+    "duplicate numbers",
+    "phone format",
+    "CSV upload"
+  ],
+  "keywords_bn": [
+    "এসএমএস কন্টাক্ট লিস্ট",
+    "ডুপ্লিকেট নম্বর",
+    "ফোন ফরম্যাট",
+    "CSV আপলোড"
+  ],
+  "content_en": "## Standardize phone numbers\nChoose the country-code format required by the SMS platform and apply it consistently. Remove spaces, punctuation and spreadsheet formatting that may turn numbers into scientific notation or remove leading digits. Do not guess missing country codes.\n\n## Remove duplicates\nDeduplicate using the normalized full phone number, not only a name. Review shared or family numbers carefully where the same number may legitimately appear in different records.\n\n## Validate the audience\nRemove malformed and clearly invalid numbers. Exclude recipients who have withdrawn consent or opted out. Keep the source and date of consent where required by your process.\n\n## Upload a small sample\nCheck the required CSV column headers and file format in the portal. Upload a small sample first and review the parsed recipient count before submitting the full campaign.",
+  "content_bn": "## ফোন নম্বরের ফরম্যাট এক করুন\nSMS Platform যে Country Code Format চায় তা নির্বাচন করে সব নম্বরে একইভাবে প্রয়োগ করুন। Space, Punctuation এবং Spreadsheet Formatting সরান, যাতে নম্বর Scientific Notation হয়ে না যায় বা শুরুর Digit বাদ না পড়ে। অনুপস্থিত Country Code অনুমান করে বসাবেন না।\n\n## Duplicate বাদ দিন\nশুধু নাম নয়, পূর্ণ Normalized Phone Number দিয়ে Duplicate শনাক্ত করুন। একই নম্বর একাধিক Record-এ বৈধভাবে থাকতে পারে—এমন Shared বা Family Number সতর্কভাবে পর্যালোচনা করুন।\n\n## Audience যাচাই\nভুল ফরম্যাট ও স্পষ্টত অবৈধ নম্বর বাদ দিন। যারা সম্মতি প্রত্যাহার করেছেন বা Opt-out করেছেন তাদের বাদ দিন। আপনার প্রক্রিয়ায় প্রয়োজন হলে সম্মতির উৎস ও তারিখ সংরক্ষণ করুন।\n\n## ছোট Sample Upload\nপোর্টালে CSV Column Header ও File Format-এর নিয়ম দেখুন। সম্পূর্ণ ক্যাম্পেইনের আগে ছোট Sample Upload করে Parsed Recipient Count যাচাই করুন।",
+  "related": [
+    "sms-004",
+    "sms-007"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

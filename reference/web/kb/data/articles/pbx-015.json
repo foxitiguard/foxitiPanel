@@ -1,0 +1,40 @@
+{
+  "id": "pbx-015",
+  "category_id": "pbx",
+  "slug": "cloud-pbx-speed-dial-configuration",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Configuring speed dial for frequently called contacts",
+  "title_bn": "প্রয়োজনীয় নম্বরের জন্য Speed Dial কনফিগার",
+  "summary_en": "Organize frequently used internal extensions and approved external contacts with speed-dial entries where supported.",
+  "summary_bn": "সমর্থিত হলে Speed Dial ব্যবহার করে প্রয়োজনীয় Internal Extension ও অনুমোদিত External Contact সহজে সাজিয়ে রাখুন।",
+  "keywords_en": [
+    "speed dial",
+    "quick dial",
+    "contacts",
+    "extension"
+  ],
+  "keywords_bn": [
+    "স্পিড ডায়াল",
+    "কুইক ডায়াল",
+    "কন্টাক্ট",
+    "এক্সটেনশন"
+  ],
+  "content_en": "## Plan useful entries\nList the internal extensions and business contacts your team calls frequently. Use clear labels so staff can identify each destination quickly. Avoid adding personal numbers or sensitive contact details to shared devices unless authorized.\n\n## Configure using the supported interface\nSpeed-dial setup differs between phone models, softphones and PBX configurations. Use the device guide or the administrator-provided procedure. Confirm the destination number or extension before saving; do not assume a short code is universal across devices.\n\n## Test and maintain the list\nTest each entry with an appropriate internal or external call. Review entries when staff, departments or contact numbers change. Remove outdated entries promptly, especially on shared phones.\n\n## If a shortcut dials the wrong destination\nCheck the saved digits, country or area prefix where relevant, and whether the entry is assigned to the intended key. Record the device model and affected key when asking support for help.",
+  "content_bn": "## প্রয়োজনীয় Entry পরিকল্পনা করুন\nটিম যেসব Internal Extension ও Business Contact-এ নিয়মিত কল করে সেগুলোর তালিকা করুন। প্রতিটি Destination সহজে চেনার মতো Label ব্যবহার করুন। অনুমতি ছাড়া Shared Device-এ ব্যক্তিগত নম্বর বা সংবেদনশীল Contact Details যোগ করবেন না।\n\n## সমর্থিত Interface দিয়ে কনফিগার করুন\nফোনের Model, Softphone ও PBX Configuration অনুযায়ী Speed Dial সেটআপ আলাদা হতে পারে। ডিভাইসের Guide অথবা Administrator-এর দেওয়া পদ্ধতি অনুসরণ করুন। সেভ করার আগে Destination Number বা Extension মিলিয়ে নিন; সব ডিভাইসে একই Short Code কাজ করবে ধরে নেবেন না।\n\n## তালিকা পরীক্ষা ও হালনাগাদ করুন\nপ্রতিটি Entry দিয়ে উপযুক্ত Internal বা External Call করে পরীক্ষা করুন। কর্মী, বিভাগ বা Contact Number পরিবর্তন হলে তালিকা পর্যালোচনা করুন। Shared Phone থেকে পুরোনো Entry দ্রুত সরিয়ে ফেলুন।\n\n## Shortcut ভুল নম্বরে কল করলে\nসেভ করা Digit, প্রয়োজনীয় Country বা Area Prefix এবং Entry সঠিক Key-তে যুক্ত হয়েছে কি না যাচাই করুন। সাপোর্টের কাছে সাহায্য চাইলে Device Model ও সমস্যাযুক্ত Key-এর তথ্য দিন।",
+  "related": [
+    "pbx-001",
+    "pbx-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm that it is included in your current service and enabled for the relevant extension.",
+      "The behavior differs from the documented procedure → record the device, extension, time and exact result, then contact your administrator or support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → আপনার বর্তমান সার্ভিসে এটি অন্তর্ভুক্ত এবং সংশ্লিষ্ট Extension-এর জন্য চালু আছে কি না নিশ্চিত করুন।",
+      "নির্দেশনার সঙ্গে আচরণ মিলছে না → Device, Extension, সময় ও সঠিক ফলাফল লিখে Administrator বা Support-এর সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

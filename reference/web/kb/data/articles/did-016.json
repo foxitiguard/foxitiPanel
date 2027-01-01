@@ -1,0 +1,42 @@
+{
+  "id": "did-016",
+  "category_id": "did",
+  "slug": "plan-did-numbers-for-separate-departments-or-locations",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Plan DID numbers for separate departments or locations",
+  "title_bn": "বিভিন্ন বিভাগ বা শাখার জন্য DID নাম্বার পরিকল্পনা",
+  "summary_en": "A planning method for assigning distinct DIDs to departments or locations without confusing ownership and routing.",
+  "summary_bn": "বিভাগ বা শাখাভেদে আলাদা DID বরাদ্দের পরিকল্পনা, যাতে নাম্বারের দায়িত্ব ও রাউটিং নিয়ে বিভ্রান্তি না হয়।",
+  "keywords_en": [
+    "department DID",
+    "location numbers",
+    "number assignment",
+    "DID inventory",
+    "routing ownership"
+  ],
+  "keywords_bn": [
+    "বিভাগভিত্তিক DID",
+    "শাখার নাম্বার",
+    "নাম্বার বরাদ্দ",
+    "DID তালিকা",
+    "রাউটিং দায়িত্ব"
+  ],
+  "content_en": "## Map business needs first\nList the departments or locations that genuinely need separate public numbers. Consider call volume, customer recognition, language needs and who will maintain each destination.\n\n## Assign a clear owner\nFor each DID, record the business purpose, responsible team, approved destination and escalation contact. Avoid assigning a number without an accountable owner.\n\n## Keep a controlled inventory\nMaintain a private register with the DID, assigned department, service status, routing destination and change history. Restrict editing access to authorized staff.\n\n## Review when teams change\nWhen a department moves, merges or closes, review its public number and routing before making changes. Update customer-facing contact information only after the new arrangement has been tested.",
+  "content_bn": "## আগে ব্যবসায়িক প্রয়োজন নির্ধারণ করুন\nযেসব বিভাগ বা শাখার সত্যিই আলাদা পাবলিক নাম্বার প্রয়োজন সেগুলোর তালিকা করুন। কলের পরিমাণ, গ্রাহকের কাছে পরিচিতি, ভাষার প্রয়োজন এবং প্রতিটি গন্তব্য কে পরিচালনা করবে তা বিবেচনা করুন।\n\n## দায়িত্বপ্রাপ্ত ব্যক্তি নির্ধারণ করুন\nপ্রতিটি DID-এর ব্যবসায়িক উদ্দেশ্য, দায়িত্বপ্রাপ্ত দল, অনুমোদিত গন্তব্য এবং এসকেলেশন যোগাযোগ লিখে রাখুন। নির্দিষ্ট দায়িত্বপ্রাপ্ত ব্যক্তি ছাড়া কোনো নাম্বার বরাদ্দ করবেন না।\n\n## নিয়ন্ত্রিত তালিকা সংরক্ষণ করুন\nDID, বরাদ্দকৃত বিভাগ, সার্ভিস স্ট্যাটাস, রাউটিং গন্তব্য এবং পরিবর্তনের ইতিহাস নিয়ে একটি ব্যক্তিগত রেজিস্টার রাখুন। শুধু অনুমোদিত কর্মীদের সম্পাদনার অনুমতি দিন।\n\n## দল পরিবর্তন হলে পর্যালোচনা করুন\nকোনো বিভাগ স্থানান্তর, একীভূত বা বন্ধ হলে পরিবর্তনের আগে তার পাবলিক নাম্বার ও রাউটিং পর্যালোচনা করুন। নতুন ব্যবস্থা পরীক্ষা করার পর গ্রাহকমুখী যোগাযোগের তথ্য আপডেট করুন।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "sms-015",
+  "category_id": "sms",
+  "slug": "unicode-bangla-sms-segments",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Understand Unicode and Bangla SMS segments",
+  "title_bn": "ইউনিকোড ও বাংলা SMS Segment বুঝে নেওয়া",
+  "summary_en": "Bangla and other Unicode characters can change SMS encoding and segment counts.",
+  "summary_bn": "বাংলা ও অন্যান্য Unicode Character ব্যবহারে SMS Encoding এবং Segment সংখ্যা পরিবর্তিত হতে পারে।",
+  "keywords_en": [
+    "Unicode SMS",
+    "Bangla SMS",
+    "SMS segment",
+    "character limit"
+  ],
+  "keywords_bn": [
+    "ইউনিকোড এসএমএস",
+    "বাংলা এসএমএস",
+    "এসএমএস সেগমেন্ট",
+    "ক্যারেক্টার লিমিট"
+  ],
+  "content_en": "## Why encoding matters\nSMS messages may use different character encodings. A message containing Bangla or other Unicode characters can have a lower per-segment character allowance than a basic GSM-7 message. The exact limit depends on encoding and concatenation rules.\n\n## Multiple segments\nWhen a message exceeds one segment, it may be split and reassembled by the receiving handset. Concatenation headers reduce the available characters per segment. Billing may count each segment separately, depending on the provider and route.\n\n## Reduce unnecessary segments\nKeep the message concise, remove decorative symbols and avoid unnecessary mixed scripts. Do not assume that one visible character always equals one billed character or segment.\n\n## Verify before sending\nUse the portal’s character or segment counter if available. Send a test to representative devices and compare the displayed segment count with the provider’s estimate. Confirm the applicable charging method with support if it is unclear.",
+  "content_bn": "## Encoding কেন গুরুত্বপূর্ণ\nSMS-এ বিভিন্ন Character Encoding ব্যবহৃত হতে পারে। বাংলা বা অন্য Unicode Character থাকলে Basic GSM-7 মেসেজের তুলনায় প্রতি Segment-এ Character-এর অনুমোদিত সংখ্যা কম হতে পারে। সঠিক সীমা Encoding ও Concatenation Rule-এর ওপর নির্ভর করে।\n\n## একাধিক Segment\nমেসেজ একটি Segment-এর সীমা ছাড়ালে Receiving Handset-এ সেটি ভাগ হয়ে আবার একত্র হতে পারে। Concatenation Header-এর কারণে প্রতি Segment-এ ব্যবহারযোগ্য Character আরও কমে যায়। Provider ও Route অনুযায়ী প্রতিটি Segment আলাদাভাবে বিল হতে পারে।\n\n## অপ্রয়োজনীয় Segment কমান\nমেসেজ সংক্ষিপ্ত রাখুন, সাজসজ্জার Symbol বাদ দিন এবং অপ্রয়োজনীয় একাধিক Script মেশাবেন না। দৃশ্যমান একটি Character সবসময় একটি Billable Character বা Segment—এমন ধরে নেবেন না।\n\n## পাঠানোর আগে যাচাই\nপোর্টালে Character বা Segment Counter থাকলে ব্যবহার করুন। কয়েক ধরনের ডিভাইসে Test পাঠিয়ে প্রদর্শিত Segment Count Provider-এর হিসাবের সঙ্গে মিলিয়ে দেখুন। চার্জের পদ্ধতি স্পষ্ট না হলে সাপোর্টে নিশ্চিত করুন।",
+  "related": [
+    "sms-005",
+    "sms-010"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

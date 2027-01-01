@@ -1,0 +1,44 @@
+{
+  "id": "did-013",
+  "category_id": "did",
+  "slug": "understand-caller-id-information-on-incoming-did-calls",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Understand caller ID information on incoming DID calls",
+  "title_bn": "DID-তে আসা কলে Caller ID তথ্য বুঝুন",
+  "summary_en": "Describes what caller ID information may be passed with an inbound DID call and how to report missing or unexpected details.",
+  "summary_bn": "ইনকামিং DID কলে কী ধরনের Caller ID তথ্য আসতে পারে এবং তথ্য না এলে বা ভুল হলে কীভাবে রিপোর্ট করবেন।",
+  "keywords_en": [
+    "incoming caller ID",
+    "CLI",
+    "ANI",
+    "caller number",
+    "privacy",
+    "DID"
+  ],
+  "keywords_bn": [
+    "ইনকামিং Caller ID",
+    "CLI",
+    "ANI",
+    "কলারের নাম্বার",
+    "গোপনীয়তা",
+    "DID"
+  ],
+  "content_en": "## What caller ID may contain\nDepending on the originating network, country rules and service configuration, an inbound call may present a caller number, a restricted or unavailable indicator, or other network-provided information. A caller’s name is not guaranteed to be delivered.\n\n## Check the receiving equipment\nIf the caller number is missing, compare the call details shown in the PBX, phone or call log. Confirm whether the information is missing everywhere or only on one handset or application.\n\n## Report a specific example\nProvide the DID, date and time, originating network and the displayed result. Do not share a caller’s personal details publicly. Support may need a sample call reference to investigate.\n\n## Respect privacy and local rules\nDo not assume caller ID is always accurate or use it as the sole identity-verification method. Follow applicable privacy and telecommunications requirements.",
+  "content_bn": "## Caller ID-তে কী তথ্য আসতে পারে\nকলারের অপারেটর নেটওয়ার্ক, দেশের নিয়ম এবং সার্ভিস কনফিগারেশনের ওপর নির্ভর করে ইনকামিং কলে কলারের নাম্বার, নম্বর গোপন বা অনুপলব্ধ থাকার সংকেত কিংবা নেটওয়ার্ক থেকে পাওয়া অন্য তথ্য দেখা যেতে পারে। কলারের নাম সবসময় পাওয়া যাবে—এমন নিশ্চয়তা নেই।\n\n## কল গ্রহণকারী ডিভাইস পরীক্ষা করুন\nকলারের নাম্বার না দেখালে PBX, ফোন বা কল লগে প্রদর্শিত তথ্য তুলনা করুন। তথ্যটি সব জায়গায় অনুপস্থিত, নাকি শুধু একটি হ্যান্ডসেট বা অ্যাপে দেখা যাচ্ছে না তা যাচাই করুন।\n\n## নির্দিষ্ট উদাহরণ দিয়ে রিপোর্ট করুন\nDID, তারিখ ও সময়, কলারের নেটওয়ার্ক এবং কী তথ্য দেখা গেছে তা জানান। কলারের ব্যক্তিগত তথ্য প্রকাশ্য স্থানে শেয়ার করবেন না। তদন্তের জন্য সাপোর্ট একটি নমুনা কলের রেফারেন্স চাইতে পারে।\n\n## গোপনীয়তা ও স্থানীয় নিয়ম মেনে চলুন\nCaller ID সবসময় নির্ভুল—এমন ধরে নেবেন না এবং পরিচয় যাচাইয়ের একমাত্র পদ্ধতি হিসেবে ব্যবহার করবেন না। প্রযোজ্য গোপনীয়তা ও টেলিযোগাযোগ আইন মেনে চলুন।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

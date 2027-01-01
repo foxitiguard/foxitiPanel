@@ -1,0 +1,24 @@
+Foxitiguard IP Number Request -> WHMCS Ticket Patch
+
+This patch changes the special-number request form (Custom / Short Code / Toll-Free)
+so that submitting it creates a real support ticket in WHMCS using the existing
+server-side API credentials in includes/whmcs-api-config.php.
+
+Files to upload to the website root:
+- business-ip.php
+- ip-number-ticket.php
+
+Important:
+- Keep includes/whmcs-api-config.php private and unchanged.
+- The endpoint discovers support departments through WHMCS API and prefers a
+  department whose name contains "Sales"; otherwise it uses "Support", then
+  the first available department.
+- Ticket creation requires the API role to have permission for GetSupportDepartments
+  and OpenTicket, plus PHP cURL enabled.
+- A successful submission displays the WHMCS ticket number on the Business IP page.
+- If WHMCS rejects the API request, no false success is shown; the customer gets a
+  portal ticket link instead.
+
+Before upload, back up both existing files. Upload to the same root directory as
+business-ip.php. Test with one controlled request and confirm the ticket appears
+in WHMCS before announcing it live.

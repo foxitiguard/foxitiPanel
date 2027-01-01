@@ -1,0 +1,41 @@
+{
+  "id": "hosting-007",
+  "category_id": "hosting",
+  "slug": "shared-hosting-vs-vps",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Shared Hosting vs VPS: Which Should You Choose?",
+  "title_bn": "Shared Hosting ও VPS-এর পার্থক্য: কোনটি বেছে নেবেন?",
+  "summary_en": "Understand the differences in resource allocation, control, administration and suitable workloads.",
+  "summary_bn": "Resource, Control, Server Management এবং ব্যবহারের ধরন অনুযায়ী Shared Hosting ও VPS-এর পার্থক্য জানুন।",
+  "keywords_en": [
+    "shared vs VPS",
+    "VPS or web hosting",
+    "which hosting is best",
+    "root access difference",
+    "hosting upgrade"
+  ],
+  "keywords_bn": [
+    "Shared বনাম VPS",
+    "VPS নাকি ওয়েব হোস্টিং",
+    "কোন হোস্টিং ভালো",
+    "Root Access পার্থক্য",
+    "হোস্টিং আপগ্রেড"
+  ],
+  "content_en": "## Shared Web Hosting\nShared hosting is designed for customers who want to publish websites using a hosting control panel without managing the server operating system. It is suitable for personal sites, business websites, blogs and many standard CMS websites within the selected plan limits.\n\n## VPS Hosting\nA VPS provides a virtual server with the resources listed in the selected configuration and full root access. It is suitable when you need more control, custom server software, specific configurations or an environment for applications that do not fit shared hosting restrictions. You also take on more server administration responsibility.\n\n## Main differences\n- **Administration:** Shared hosting is managed through FoxitiPanel; VPS provides full root access and requires server administration skills.\n- **Resources:** Shared hosting has package-level limits; VPS lists allocated vCPU, RAM, storage and traffic for each configuration.\n- **Software:** VPS gives more freedom to install and configure server software.\n- **Responsibility:** VPS customers must manage OS updates, firewall and server security unless management is separately arranged.\n\n## How to decide\nChoose shared hosting for a conventional website when a control panel and simpler management are priorities. Consider VPS when you need root access, custom software or the listed VPS resources. If unsure, tell support what application you run, expected traffic and technical experience.",
+  "content_bn": "## Shared Web Hosting\nShared Hosting তাদের জন্য, যারা Server Operating System নিজে পরিচালনা না করে Control Panel দিয়ে ওয়েবসাইট চালাতে চান। Personal Site, Business Website, Blog এবং সাধারণ CMS Website-এর জন্য নির্বাচিত প্যাকেজের সীমার মধ্যে এটি উপযোগী।\n\n## VPS Hosting\nVPS হলো Virtual Server, যেখানে নির্বাচিত কনফিগারেশনের নির্দিষ্ট Resource এবং Full Root Access থাকে। বেশি Control, Custom Server Software, নির্দিষ্ট Configuration অথবা Shared Hosting-এর সীমার বাইরে থাকা Application চালাতে VPS বিবেচনা করা যায়। তবে Server পরিচালনার দায়িত্বও বেশি নিতে হয়।\n\n## প্রধান পার্থক্য\n- **পরিচালনা:** Shared Hosting FoxitiPanel দিয়ে পরিচালিত হয়; VPS-এ Full Root Access থাকে এবং Server Administration জানা প্রয়োজন।\n- **রিসোর্স:** Shared Hosting-এ প্যাকেজভিত্তিক সীমা থাকে; VPS-এ প্রতিটি কনফিগারেশনের vCPU, RAM, Storage ও Traffic উল্লেখ থাকে।\n- **Software:** VPS-এ Server Software Install ও Configure করার স্বাধীনতা বেশি।\n- **দায়িত্ব:** আলাদা Management Service না থাকলে VPS গ্রাহককে OS Update, Firewall ও Server Security পরিচালনা করতে হয়।\n\n## কোনটি বেছে নেবেন?\nসাধারণ Website এবং সহজ Control Panel Management চাইলে Shared Hosting বেছে নিন। Root Access, Custom Software বা নির্দিষ্ট VPS Resource প্রয়োজন হলে VPS বিবেচনা করুন। নিশ্চিত না হলে Support-কে আপনার Application, সম্ভাব্য Traffic এবং Technical Experience জানান।",
+  "related": [
+    "hosting-003",
+    "hosting-005",
+    "hosting-006"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A website has outgrown the current plan → review actual CPU, RAM, storage and traffic usage before choosing an upgrade."
+    ],
+    "bn": [
+      "ওয়েবসাইট বর্তমান প্যাকেজের সীমা ছাড়িয়ে গেলে → Upgrade বেছে নেওয়ার আগে CPU, RAM, Storage ও Traffic Usage যাচাই করুন।"
+    ]
+  }
+}

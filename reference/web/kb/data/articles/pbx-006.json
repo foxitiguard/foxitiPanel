@@ -1,0 +1,50 @@
+{
+  "id": "pbx-006",
+  "category_id": "pbx",
+  "slug": "cloud-pbx-call-recording-and-access",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Cloud PBX call recording and access",
+  "title_bn": "Cloud PBX কল রেকর্ডিং ও অ্যাক্সেস",
+  "summary_en": "Practical guidance about cloud pbx call recording and access, including preparation, configuration checks and when to contact support.",
+  "summary_bn": "Cloud PBX কল রেকর্ডিং ও অ্যাক্সেস বিষয়ে প্রস্তুতি, কনফিগারেশন যাচাই এবং কখন সাপোর্টে যোগাযোগ করবেন তার ব্যবহারিক নির্দেশনা।",
+  "keywords_en": [
+    "cloud",
+    "pbx",
+    "call",
+    "recording",
+    "and",
+    "access",
+    "support",
+    "setup",
+    "troubleshooting",
+    "service"
+  ],
+  "keywords_bn": [
+    "কল",
+    "রেকর্ডিং",
+    "ও",
+    "অ্যাক্সেস",
+    "সাপোর্ট",
+    "সেটআপ",
+    "সমস্যা সমাধান",
+    "সেবা"
+  ],
+  "content_en": "## Understand the requirement\nStart by identifying the users, devices, call direction and business hours involved in cloud pbx call recording and access. Separate the number of registered extensions from the number of simultaneous calls.\n\n## Configure carefully\nUse the settings and credentials shown in your client portal or PBX control panel. Change one setting at a time and save the configuration. Do not guess server addresses, ports, passwords or plan limits.\n\n## Test the complete call path\nTest from an external number and between internal extensions where relevant. Check the greeting, destination, audio in both directions and behavior outside business hours.\n\n## Need help?\nIf the feature is not visible or the result differs from your configuration, contact support with the affected extension, approximate test time, device and exact error. Never send passwords in a public message.",
+  "content_bn": "## প্রয়োজন বুঝে নিন\nCloud PBX কল রেকর্ডিং ও অ্যাক্সেস বিষয়ে কাজ শুরুর আগে ব্যবহারকারী, ডিভাইস, কলের ধরন এবং অফিস সময় চিহ্নিত করুন। রেজিস্টার্ড এক্সটেনশনের সংখ্যা ও একই সময়ে চলা কলের সংখ্যা আলাদা করে হিসাব করুন।\n\n## সতর্কভাবে কনফিগার করুন\nক্লায়েন্ট পোর্টাল বা PBX কন্ট্রোল প্যানেলে দেখানো সেটিংস ও ক্রেডেনশিয়াল ব্যবহার করুন। একবারে একটি সেটিং পরিবর্তন করে সেভ করুন। সার্ভার ঠিকানা, পোর্ট, পাসওয়ার্ড বা প্ল্যানের সীমা অনুমান করবেন না।\n\n## সম্পূর্ণ কল পথ পরীক্ষা করুন\nপ্রাসঙ্গিক ক্ষেত্রে বাইরের নাম্বার থেকে এবং অভ্যন্তরীণ এক্সটেনশনে টেস্ট করুন। গ্রিটিং, গন্তব্য, দুই দিকের অডিও এবং অফিস সময়ের বাইরের আচরণ যাচাই করুন।\n\n## সহায়তা প্রয়োজন হলে\nফিচার দেখা না গেলে বা ফলাফল প্রত্যাশার সঙ্গে না মিললে সংশ্লিষ্ট এক্সটেনশন, পরীক্ষার সময়, ডিভাইস ও সঠিক এররসহ সাপোর্টে যোগাযোগ করুন। পাবলিক মেসেজে পাসওয়ার্ড পাঠাবেন না।",
+  "related": [
+    "pbx-001",
+    "pbx-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm it is part of your current service and account permissions.",
+      "The result differs from the expected behavior → note the time, affected service and exact error, then contact support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → এটি আপনার বর্তমান সেবা ও অ্যাকাউন্ট অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রত্যাশিত ফল পাওয়া যাচ্ছে না → সময়, প্রভাবিত সেবা ও সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

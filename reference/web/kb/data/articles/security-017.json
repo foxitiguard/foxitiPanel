@@ -1,0 +1,42 @@
+{
+  "id": "security-017",
+  "category_id": "security",
+  "slug": "website-security-incident-response-checklist",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Respond to a suspected website security incident",
+  "title_bn": "ওয়েবসাইট নিরাপত্তা ইনসিডেন্ট সন্দেহ হলে করণীয়",
+  "summary_en": "Use a measured response to contain impact, preserve evidence and restore safely.",
+  "summary_bn": "প্রভাব সীমিত করা, প্রমাণ সংরক্ষণ ও নিরাপদে সেবা পুনরুদ্ধারের জন্য পরিকল্পিত পদক্ষেপ নিন।",
+  "keywords_en": [
+    "security incident",
+    "incident response",
+    "compromise",
+    "evidence",
+    "containment"
+  ],
+  "keywords_bn": [
+    "সিকিউরিটি ইনসিডেন্ট",
+    "ইনসিডেন্ট রেসপন্স",
+    "কম্প্রোমাইজ",
+    "প্রমাণ",
+    "Containment"
+  ],
+  "content_en": "## Confirm and assess impact\nRecord the first observed time, affected domains, accounts, pages and symptoms. Identify whether the issue may involve unauthorized access, defacement, suspicious redirects, data exposure or service disruption. Avoid making assumptions from a single alert.\n\n## Contain with care\nIf active harm is occurring, use an approved process to restrict affected access or isolate the impacted component. Coordinate with your hosting or security provider when infrastructure-level action is needed. Avoid deleting suspicious files or wiping systems before useful evidence is preserved.\n\n## Preserve evidence\nKeep relevant access, application, firewall and authentication logs; note timestamps and time zones. Save clean copies of alerts and error messages. Do not send passwords, private keys, customer data or live tokens in a support request.\n\n## Recover and learn\nRestore from a known-good backup only after identifying and addressing the likely entry point. Rotate affected credentials, patch the weakness, validate the site and monitor for recurrence. Document the timeline and follow any applicable notification obligations.",
+  "content_bn": "## ঘটনা নিশ্চিত ও প্রভাব নির্ধারণ\nপ্রথম কখন লক্ষ্য করেছেন, কোন ডোমেইন, অ্যাকাউন্ট, পৃষ্ঠা ও লক্ষণ প্রভাবিত হয়েছে তা লিখুন। অননুমোদিত প্রবেশ, ওয়েবসাইট বিকৃতি, সন্দেহজনক Redirect, ডেটা প্রকাশ বা সেবা বিঘ্ন ঘটেছে কি না শনাক্ত করুন। একটি Alert দেখেই সিদ্ধান্তে পৌঁছাবেন না।\n\n## সতর্কভাবে প্রভাব সীমিত করুন\nসক্রিয় ক্ষতি চললে অনুমোদিত পদ্ধতিতে প্রভাবিত অ্যাক্সেস সীমিত করুন বা সংশ্লিষ্ট Component আলাদা করুন। অবকাঠামোগত পদক্ষেপ প্রয়োজন হলে হোস্টিং বা নিরাপত্তা সেবাদাতার সঙ্গে সমন্বয় করুন। দরকারি প্রমাণ সংরক্ষণের আগে সন্দেহজনক ফাইল মুছবেন না বা সিস্টেম Wipe করবেন না।\n\n## প্রমাণ সংরক্ষণ\nসংশ্লিষ্ট Access, Application, Firewall ও Authentication Log রাখুন; সময় ও Time Zone লিখে রাখুন। Alert ও Error Message-এর পরিষ্কার কপি সংরক্ষণ করুন। সাপোর্ট অনুরোধে পাসওয়ার্ড, Private Key, গ্রাহকের ডেটা বা সচল Token পাঠাবেন না।\n\n## পুনরুদ্ধার ও পর্যালোচনা\nসম্ভাব্য প্রবেশপথ শনাক্ত ও সমাধানের পর পরিচিত নিরাপদ Backup থেকে Restore করুন। প্রভাবিত ক্রেডেনশিয়াল পরিবর্তন করুন, দুর্বলতা Patch করুন, সাইট যাচাই করুন এবং পুনরাবৃত্তি পর্যবেক্ষণ করুন। ঘটনার সময়রেখা লিখুন এবং প্রযোজ্য Notification বাধ্যবাধকতা অনুসরণ করুন।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

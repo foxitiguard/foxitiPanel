@@ -1,0 +1,24 @@
+FOXITIGUARD DOMAIN PRICING UPDATE — PART 2
+
+This package changes domain price synchronization from scraping the public WHMCS pricing page to the official WHMCS External API action GetTLDPricing.
+
+IMPORTANT: API credentials are NOT included. Configure them yourself on the hosting server:
+1. Open includes/whmcs-api-config.php
+2. Replace PASTE_API_IDENTIFIER_HERE with your API Identifier.
+3. Replace PASTE_API_SECRET_HERE with your API Secret.
+4. Keep this file private; do not send the credentials in chat or put them in browser JavaScript.
+5. Confirm FG_WHMCS_API_CURRENCY_ID is the USD currency ID in WHMCS (the supplied site config currently says USD=2).
+
+API role permission required: GetTLDPricing only.
+
+After uploading the site files, test by opening:
+https://www.foxitiguard.com/domain-sync.php
+A successful response should include ok=true and the extensions count. If it reports an error, the previous domain-prices.txt cache is retained.
+
+Recommended cron (every 6 hours):
+php -q /FULL/SERVER/PATH/TO/WEBSITE/domain-sync.php
+Use the actual absolute server path from your hosting account.
+
+The sync imports one-year Register / Transfer / Renewal prices for the selected currency. TLDs without configured one-year registration or renewal pricing are not included. This does not change WHMCS prices.
+
+Before replacing live files, make a full backup. Upload the complete package contents preserving directory structure. No files are deleted by this update.

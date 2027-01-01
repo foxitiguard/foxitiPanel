@@ -1,0 +1,42 @@
+{
+  "id": "security-015",
+  "category_id": "security",
+  "slug": "secure-http-response-headers",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Use security-focused HTTP response headers",
+  "title_bn": "নিরাপত্তা-সহায়ক HTTP Response Header ব্যবহার",
+  "summary_en": "Review browser security headers and introduce them with compatibility testing.",
+  "summary_bn": "ব্রাউজার নিরাপত্তা-সংক্রান্ত Header পর্যালোচনা করুন এবং সামঞ্জস্য পরীক্ষা করে চালু করুন।",
+  "keywords_en": [
+    "HTTP headers",
+    "CSP",
+    "HSTS",
+    "X-Content-Type-Options",
+    "Referrer-Policy"
+  ],
+  "keywords_bn": [
+    "HTTP Header",
+    "CSP",
+    "HSTS",
+    "ব্রাউজার নিরাপত্তা",
+    "Referrer Policy"
+  ],
+  "content_en": "## What headers can do\nHTTP response headers can instruct browsers to apply additional protections. Depending on the application, useful controls may include Content-Security-Policy (CSP), Strict-Transport-Security (HSTS), X-Content-Type-Options and a suitable Referrer-Policy. Header choices must match the site's architecture and integrations.\n\n## Test before enforcement\nBegin with a report-only CSP where practical. Identify required scripts, styles, fonts, frames and API connections before enforcing restrictions. Confirm HTTPS is fully working before enabling HSTS, and understand its scope and preload implications.\n\n## Avoid blind copy-and-paste\nA restrictive policy can break payment widgets, analytics, embedded content or login flows. Test key pages and user journeys in a staging environment and review browser console reports.\n\n## Verify deployment\nInspect response headers for representative pages, redirects and error responses. If a header is managed by the application, web server, CDN or proxy, avoid conflicting duplicate definitions.",
+  "content_bn": "## Header কীভাবে সহায়তা করে\nHTTP Response Header ব্রাউজারকে অতিরিক্ত সুরক্ষা প্রয়োগের নির্দেশ দিতে পারে। অ্যাপ্লিকেশন অনুযায়ী Content-Security-Policy (CSP), Strict-Transport-Security (HSTS), X-Content-Type-Options এবং উপযুক্ত Referrer-Policy কাজে লাগতে পারে। Header নির্বাচন সাইটের কাঠামো ও সংযুক্ত সেবার সঙ্গে মিলিয়ে করতে হবে।\n\n## বাধ্যতামূলক করার আগে পরীক্ষা\nসম্ভব হলে প্রথমে Report-only CSP ব্যবহার করুন। সীমাবদ্ধতা কার্যকর করার আগে প্রয়োজনীয় Script, Style, Font, Frame ও API Connection শনাক্ত করুন। HSTS চালুর আগে HTTPS সম্পূর্ণ সচল কি না নিশ্চিত করুন এবং এর Scope ও Preload-এর প্রভাব বুঝুন।\n\n## যাচাই ছাড়া কপি-পেস্ট নয়\nঅতিরিক্ত কঠোর Policy পেমেন্ট Widget, Analytics, Embedded Content বা Login প্রক্রিয়া বন্ধ করতে পারে। Staging Environment-এ গুরুত্বপূর্ণ পৃষ্ঠা ও ব্যবহারকারীর কাজ পরীক্ষা করুন এবং Browser Console Report দেখুন।\n\n## ডিপ্লয়মেন্ট যাচাই\nপ্রতিনিধিত্বমূলক পৃষ্ঠা, Redirect ও Error Response-এর Header পরীক্ষা করুন। Header যদি Application, Web Server, CDN বা Proxy থেকে পরিচালিত হয়, তবে পরস্পরবিরোধী Duplicate Definition এড়িয়ে চলুন।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

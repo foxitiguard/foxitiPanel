@@ -1,0 +1,38 @@
+{
+  "id": "hosting-011",
+  "category_id": "hosting",
+  "slug": "website-migration-checklist",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Website Migration Checklist: Move Your Site Safely",
+  "title_bn": "ওয়েবসাইট মাইগ্রেশন চেকলিস্ট: নিরাপদে সাইট স্থানান্তর",
+  "summary_en": "Plan a website move by preparing files, databases, DNS, testing and rollback steps.",
+  "summary_bn": "ফাইল, ডেটাবেস, DNS, পরীক্ষা এবং প্রয়োজনে আগের অবস্থায় ফেরার প্রস্তুতিসহ ওয়েবসাইট স্থানান্তরের পরিকল্পনা করুন।",
+  "keywords_en": [
+    "website migration",
+    "move website",
+    "hosting transfer",
+    "migration checklist"
+  ],
+  "keywords_bn": [
+    "ওয়েবসাইট মাইগ্রেশন",
+    "হোস্টিং পরিবর্তন",
+    "সাইট স্থানান্তর",
+    "মাইগ্রেশন চেকলিস্ট"
+  ],
+  "content_en": "## Before you start\nA hosting migration moves a website’s files, database and related settings from one hosting environment to another. Schedule the work during a quieter period and make sure you can access the old hosting account, domain DNS settings and application administrator account.\n\n## Migration checklist\n1. Record the current website structure, PHP/runtime requirements, scheduled tasks, email accounts and DNS records.\n2. Take a complete backup of website files and export each required database. Keep an untouched copy outside both hosting accounts.\n3. Create the destination website and database, then upload the files and import the database.\n4. Update application configuration with the destination database name, username, password and host. Do not publish credentials in tickets or public files.\n5. Test the site using a temporary preview method or hosts-file override where available. Check login, forms, uploads, checkout and key pages.\n6. Confirm SSL, redirects, email routing and scheduled tasks before changing public DNS.\n7. Change only the required DNS records. Keep the old hosting active while caches and resolvers update.\n8. Monitor the new site and retain the backup and old environment until the migration is confirmed stable.\n\n## Avoid common migration problems\nDo not assume that copying files alone is sufficient. A database, configuration file, PHP extension, rewrite rule or writable directory may also be required. Avoid making unrelated application upgrades during the move; separate changes make faults easier to diagnose.\n\n## When to contact support\nProvide the domain, migration stage, exact error, approximate change time and relevant log excerpt. Never send passwords or private keys.",
+  "content_bn": "## শুরু করার আগে\nHosting Migration হলো ওয়েবসাইটের ফাইল, ডেটাবেস এবং প্রয়োজনীয় সেটিংস এক হোস্টিং পরিবেশ থেকে অন্য পরিবেশে নেওয়া। তুলনামূলক কম ভিজিটরের সময়ে কাজটি পরিকল্পনা করুন। পুরোনো হোস্টিং, Domain DNS এবং ওয়েবসাইটের অ্যাডমিন অ্যাকাউন্টে প্রবেশাধিকার নিশ্চিত করুন।\n\n## মাইগ্রেশন চেকলিস্ট\n১. বর্তমান ফাইলের কাঠামো, PHP/Runtime Requirement, Scheduled Task, Email Account এবং DNS Record লিখে রাখুন।\n২. ওয়েবসাইটের পূর্ণ Backup নিন এবং প্রয়োজনীয় প্রতিটি Database Export করুন। পুরোনো ও নতুন—দুই হোস্টিংয়ের বাইরেও একটি নিরাপদ কপি রাখুন।\n৩. নতুন হোস্টিংয়ে Website ও Database তৈরি করে ফাইল Upload এবং Database Import করুন।\n৪. Application Configuration-এ নতুন Database Name, Username, Password ও Host ঠিকভাবে বসান। কোনো Public File বা Ticket-এ Credential প্রকাশ করবেন না।\n৫. সম্ভব হলে Temporary Preview বা Hosts File Override দিয়ে পরীক্ষা করুন। Login, Form, Upload, Checkout এবং গুরুত্বপূর্ণ পেজ যাচাই করুন।\n৬. Public DNS পরিবর্তনের আগে SSL, Redirect, Email Routing এবং Scheduled Task পরীক্ষা করুন।\n৭. শুধু প্রয়োজনীয় DNS Record পরিবর্তন করুন। DNS Cache আপডেট হওয়ার সময় পুরোনো Hosting চালু রাখুন।\n৮. নতুন সাইট পর্যবেক্ষণ করুন। Migration স্থিতিশীল নিশ্চিত না হওয়া পর্যন্ত Backup ও পুরোনো পরিবেশ সংরক্ষণ করুন।\n\n## সাধারণ সমস্যা এড়ানোর উপায়\nশুধু ফাইল কপি করলেই Migration সম্পূর্ণ হয় না। Database, Configuration, PHP Extension, Rewrite Rule অথবা Writable Directory-ও প্রয়োজন হতে পারে। Migration-এর সময় অপ্রয়োজনীয় Application Upgrade না করাই ভালো; এতে সমস্যা শনাক্ত করা সহজ হয়।\n\n## কখন Support-এ যোগাযোগ করবেন\nDomain, Migration-এর ধাপ, সঠিক Error Message, পরিবর্তনের আনুমানিক সময় এবং প্রাসঙ্গিক Log দিন। Password বা Private Key পাঠাবেন না।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "hosting-018",
+  "category_id": "hosting",
+  "slug": "website-staging-testing-before-launch",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Use a Staging Site to Test Changes Safely",
+  "title_bn": "পরিবর্তন নিরাপদে পরীক্ষা করতে Staging Website ব্যবহার",
+  "summary_en": "Test updates and configuration changes on a separate copy before applying them to a live website.",
+  "summary_bn": "Live Website-এ পরিবর্তন আনার আগে আলাদা কপিতে Update ও Configuration পরীক্ষা করুন।",
+  "keywords_en": [
+    "staging website",
+    "test website",
+    "website update testing",
+    "development copy"
+  ],
+  "keywords_bn": [
+    "Staging Website",
+    "টেস্ট ওয়েবসাইট",
+    "ওয়েবসাইট আপডেট পরীক্ষা",
+    "Development Copy"
+  ],
+  "content_en": "## What is a staging site?\nA staging site is a separate copy of a website used to test updates, themes, plugins, configuration and content changes before they reach visitors. It may be created manually or through a hosting/application tool if one is available.\n\n## Prepare the staging copy\n- Copy the required website files and database to a separate location.\n- Use separate database credentials and ensure the staging copy cannot overwrite production data.\n- Restrict public access with authentication or another suitable access control.\n- Disable outgoing email, payment capture, live API actions and scheduled jobs that could affect real customers.\n- Use anonymized or minimal data where practical, especially when the live database contains personal information.\n\n## What to test\nCheck page rendering, navigation, login, forms, uploads, search, checkout in a safe test mode, mobile layout, redirects and key integrations. Review application and server logs. Test both successful and failure scenarios.\n\n## Deploying the change\nBack up production immediately before deployment. Document the files, database changes and settings that will be moved. Apply changes in a controlled window and verify critical user journeys. Keep a rollback plan and do not copy staging test data into production accidentally.\n\nStaging may not exactly match production resources or configuration. Confirm the hosting service supports the required setup; do not assume a one-click staging feature is included in every package.",
+  "content_bn": "## Staging Website কী?\nStaging Website হলো Live Website-এর আলাদা Copy, যেখানে Visitor-এর ওপর প্রভাব না ফেলে Update, Theme, Plugin, Configuration ও Content Change পরীক্ষা করা যায়। এটি Manualভাবে বা Hosting/Application Tool থাকলে সেটির মাধ্যমে তৈরি করা যায়।\n\n## Staging Copy প্রস্তুত করুন\n- প্রয়োজনীয় Website File ও Database আলাদা Location-এ Copy করুন।\n- আলাদা Database Credential ব্যবহার করুন এবং Staging যেন Production Data Overwrite করতে না পারে তা নিশ্চিত করুন।\n- Authentication বা উপযুক্ত Access Control দিয়ে Public Access সীমিত করুন।\n- বাস্তব গ্রাহকের ক্ষতি হতে পারে এমন Outgoing Email, Payment Capture, Live API Action এবং Scheduled Job বন্ধ রাখুন।\n- Live Database-এ ব্যক্তিগত তথ্য থাকলে সম্ভব হলে Anonymized বা সীমিত Data ব্যবহার করুন।\n\n## কী কী পরীক্ষা করবেন\nPage Rendering, Navigation, Login, Form, Upload, Search, নিরাপদ Test Mode-এ Checkout, Mobile Layout, Redirect এবং গুরুত্বপূর্ণ Integration পরীক্ষা করুন। Application ও Server Log দেখুন। সফল ও ব্যর্থ—দুই ধরনের পরিস্থিতি পরীক্ষা করুন।\n\n## পরিবর্তন Live করার নিয়ম\nDeployment-এর ঠিক আগে Production Backup নিন। কোন File, Database Change ও Setting স্থানান্তর হবে তা লিখে রাখুন। নিয়ন্ত্রিত সময়ে পরিবর্তন করুন এবং গুরুত্বপূর্ণ User Journey যাচাই করুন। Rollback Plan রাখুন এবং Staging-এর Test Data ভুল করে Production-এ Copy করবেন না।\n\nStaging-এর Resource বা Configuration Production-এর সঙ্গে পুরোপুরি এক নাও হতে পারে। প্রয়োজনীয় Setup Hosting Service সমর্থন করে কি না নিশ্চিত করুন; সব Package-এ One-click Staging আছে ধরে নেবেন না।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "account-002",
+  "category_id": "account",
+  "slug": "invoices-payment-and-renewal",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Invoices, payment methods and service renewal",
+  "title_bn": "ইনভয়েস, পেমেন্ট পদ্ধতি এবং সেবা নবায়ন",
+  "summary_en": "Where to find invoices, how to pay and what happens if a service is not renewed on time.",
+  "summary_bn": "ইনভয়েস কোথায় পাবেন, কীভাবে পেমেন্ট করবেন এবং সময়মতো নবায়ন না করলে কী হয়।",
+  "keywords_en": ["invoice", "payment", "renewal", "due bill", "suspend", "vat"],
+  "keywords_bn": ["ইনভয়েস", "পেমেন্ট", "নবায়ন", "বকেয়া বিল", "সাসপেন্ড", "ভ্যাট"],
+  "content_en": "## Viewing invoices\nLog in to the client portal → Billing / Invoices. You can download PDF invoices for your records.\n\n## Payment methods\nAvailable methods typically include mobile banking (bKash, Nagad, etc.), bank transfer and card. Follow the instructions shown at checkout.\n\n## VAT\nWhere applicable, 5% VAT (or the rate shown) is added at checkout. Displayed package prices are often exclusive of VAT.\n\n## Renewal\nServices are billed on a recurring cycle. Pay before the due date to avoid interruption. You are responsible for timely renewal.\n\n## Late payment\nUnpaid services may be suspended. After a further period data may be removed. Re-activation may require full payment of outstanding invoices.",
+  "content_bn": "## ইনভয়েস দেখা\nক্লায়েন্ট পোর্টালে লগইন → Billing / Invoices। রেকর্ডের জন্য PDF ইনভয়েস ডাউনলোড করতে পারবেন।\n\n## পেমেন্ট পদ্ধতি\nসাধারণত মোবাইল ব্যাংকিং (bKash, Nagad ইত্যাদি), ব্যাংক ট্রান্সফার এবং কার্ড উপলব্ধ। চেকআউটে দেখানো নির্দেশ অনুসরণ করুন।\n\n## VAT\nপ্রযোজ্য ক্ষেত্রে চেকআউটে ৫% VAT (বা দেখানো হার) যোগ হয়। প্যাকেজ মূল্য প্রায়ই VAT ছাড়া দেখানো হয়।\n\n## নবায়ন\nসেবা নির্দিষ্ট চক্রে বিল হয়। বিঘ্ন এড়াতে নির্ধারিত তারিখের আগে পেমেন্ট করুন। সময়মতো নবায়ন গ্রাহকের দায়িত্ব।\n\n## বিলম্বিত পেমেন্ট\nবকেয়া থাকলে সেবা সাসপেন্ড হতে পারে। আরও সময় পরে ডেটা মুছে ফেলা হতে পারে। পুনরায় চালু করতে বকেয়া ইনভয়েস পরিশোধ লাগতে পারে।",
+  "related": ["account-001", "hosting-001"],
+  "troubleshooting": {
+    "en": ["Paid but invoice still unpaid → allow time for verification and attach the transaction ID in a ticket.", "Service suspended after renewal payment → contact support with proof of payment for priority reactivation."],
+    "bn": ["পেমেন্ট করেছেন কিন্তু ইনভয়েস এখনও unpaid → যাচাইয়ের সময় দিন এবং টিকিটে ট্রানজেকশন আইডি সংযুক্ত করুন।", "নবায়ন পেমেন্টের পর সেবা সাসপেন্ড → অগ্রাধিকার ভিত্তিতে চালু করতে পেমেন্ট প্রুফসহ সাপোর্টে যোগাযোগ করুন।"]
+  }
+}

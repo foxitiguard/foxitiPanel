@@ -1,0 +1,40 @@
+{
+  "id": "hosting-010",
+  "category_id": "hosting",
+  "slug": "dedicated-server-selection-and-enquiry",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "How to Select and Enquire About a Dedicated Server",
+  "title_bn": "Dedicated Server নির্বাচন ও মূল্য জানতে যোগাযোগ",
+  "summary_en": "Prepare the technical requirements needed for a dedicated server enquiry and confirm current availability.",
+  "summary_bn": "Dedicated Server-এর জন্য প্রয়োজনীয় Technical Requirement প্রস্তুত করুন এবং বর্তমান প্রাপ্যতা নিশ্চিত করুন।",
+  "keywords_en": [
+    "dedicated server enquiry",
+    "dedicated server quotation",
+    "custom server",
+    "server requirements",
+    "dedicated hosting order"
+  ],
+  "keywords_bn": [
+    "ডেডিকেটেড সার্ভার জানতে চাই",
+    "ডেডিকেটেড সার্ভার কোটেশন",
+    "কাস্টম সার্ভার",
+    "সার্ভার প্রয়োজনীয়তা",
+    "ডেডিকেটেড হোস্টিং অর্ডার"
+  ],
+  "content_en": "## Current availability\nThe dedicated server configurations displayed on the Foxitiguard Hosting Solutions page are currently marked Coming Soon. The page therefore does not confirm that these configurations are open for immediate ordering.\n\n## Prepare your requirements\nWhen contacting sales, provide as much of the following information as possible:\n- Workload: website, application, database, virtualization or another use.\n- Expected CPU cores and RAM.\n- Storage capacity and whether SSD or NVMe is required.\n- Expected monthly data transfer and port requirements.\n- Preferred operating system and any required control panel or licence.\n- Backup, monitoring, security and server-management requirements.\n- Preferred deployment timeline and budget range.\n\n## Request confirmation\nContact sales to confirm whether the required configuration can be supplied, the expected availability date, final price, billing period, setup fees, taxes and any additional services. Do not rely on an old screenshot or an indicative configuration as a confirmed offer.\n\nIf the workload can run on a listed VPS configuration, ask the team whether VPS would be a suitable available alternative.",
+  "content_bn": "## বর্তমান প্রাপ্যতা\nFoxitiguard Hosting Solutions পেজে প্রদর্শিত Dedicated Server Configuration-গুলো বর্তমানে Coming Soon হিসেবে চিহ্নিত। তাই এগুলো এখনই অর্ডার করা যাবে—এমন নিশ্চয়তা পেজে দেওয়া নেই।\n\n## প্রয়োজনীয় তথ্য প্রস্তুত করুন\nSales Team-এর সঙ্গে যোগাযোগের সময় সম্ভব হলে নিচের তথ্যগুলো দিন:\n- ব্যবহার: Website, Application, Database, Virtualization অথবা অন্য কাজ।\n- প্রয়োজনীয় CPU Core ও RAM।\n- Storage Capacity এবং SSD না NVMe প্রয়োজন।\n- সম্ভাব্য Monthly Data Transfer ও Port Requirement।\n- পছন্দের Operating System এবং প্রয়োজনীয় Control Panel বা Licence।\n- Backup, Monitoring, Security ও Server Management-এর চাহিদা।\n- পছন্দের Deployment Timeline ও Budget Range।\n\n## চূড়ান্ত তথ্য নিশ্চিত করুন\nপ্রয়োজনীয় Configuration সরবরাহ করা যাবে কি না, সম্ভাব্য Availability Date, চূড়ান্ত মূল্য, Billing Period, Setup Fee, Tax এবং অতিরিক্ত Service সম্পর্কে Sales Team-এর কাছ থেকে নিশ্চিত হন। পুরোনো Screenshot বা Indicative Configuration-কে নিশ্চিত Offer হিসেবে ধরবেন না।\n\nআপনার কাজ যদি তালিকাভুক্ত VPS Configuration-এ করা সম্ভব হয়, তাহলে VPS উপযুক্ত ও বর্তমানে অর্ডারযোগ্য বিকল্প কি না সেটিও জেনে নিতে পারেন।",
+  "related": [
+    "hosting-008",
+    "hosting-009"
+  ],
+  "troubleshooting": {
+    "en": [
+      "You need a final price or delivery date → request a written quotation from sales; the public page currently labels the configurations Coming Soon."
+    ],
+    "bn": [
+      "চূড়ান্ত মূল্য বা Delivery Date জানতে চাইলে → Sales Team-এর কাছ থেকে লিখিত Quotation নিন; Public Page-এ Configuration-গুলো এখনও Coming Soon।"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hosting-002",
+  "category_id": "hosting",
+  "slug": "connect-domain-to-hosting",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "How to point your domain to Foxitiguard hosting",
+  "title_bn": "ডোমেইন Foxitiguard হোস্টিং-এ কীভাবে পয়েন্ট করবেন",
+  "summary_en": "Update nameservers or DNS records so your domain loads the website hosted at Foxitiguard.",
+  "summary_bn": "নেমসার্ভার বা DNS রেকর্ড আপডেট করে আপনার ডোমেইন Foxitiguard-এ হোস্টেড ওয়েবসাইট লোড করুন।",
+  "keywords_en": ["point domain", "nameserver", "DNS", "A record", "connect domain", "domain not working"],
+  "keywords_bn": ["ডোমেইন পয়েন্ট", "নেমসার্ভার", "ডিএনএস", "এ রেকর্ড", "ডোমেইন কানেক্ট", "ডোমেইন কাজ করছে না"],
+  "content_en": "## Option 1 — Change nameservers (recommended)\nIf the domain is registered with Foxitiguard or another registrar, set the nameservers provided in your hosting welcome email or client portal. Typical format: ns1... and ns2...\n\n## Option 2 — Update A record only\nIf you must keep existing nameservers, create an A record for @ (and www if needed) pointing to the IP address shown in your hosting account.\n\n## Propagation time\nDNS changes can take from a few minutes up to 24–48 hours to spread worldwide.\n\n## Verify\nUse online DNS checkers or the `dig` / `nslookup` commands to confirm the records have updated.",
+  "content_bn": "## অপশন ১ — নেমসার্ভার পরিবর্তন (সুপারিশকৃত)\nডোমেইন Foxitiguard বা অন্য রেজিস্ট্রারে থাকলে হোস্টিং ওয়েলকাম ইমেইল বা ক্লায়েন্ট পোর্টালে দেওয়া নেমসার্ভার সেট করুন। সাধারণত ns1... এবং ns2... ফরম্যাটে থাকে।\n\n## অপশন ২ — শুধু A রেকর্ড আপডেট\nপুরনো নেমসার্ভার রাখতে চাইলে @ (এবং প্রয়োজনে www) এর জন্য A রেকর্ড তৈরি করে হোস্টিং অ্যাকাউন্টে দেখানো IP অ্যাড্রেসে পয়েন্ট করুন।\n\n## প্রোপাগেশন সময়\nDNS পরিবর্তন বিশ্বব্যাপী ছড়াতে কয়েক মিনিট থেকে ২৪–৪৮ ঘণ্টা লাগতে পারে।\n\n## যাচাই\nঅনলাইন DNS চেকার বা dig / nslookup কমান্ড দিয়ে রেকর্ড আপডেট হয়েছে কিনা নিশ্চিত করুন।",
+  "related": ["hosting-001", "account-002"],
+  "troubleshooting": {
+    "en": ["Site still shows old content → clear browser cache and wait for full DNS propagation.", "Nameserver change rejected by registrar → contact the registrar support with the exact ns values.", "SSL not working after pointing → issue a free SSL from cPanel once DNS has fully updated."],
+    "bn": ["সাইটে এখনও পুরনো কন্টেন্ট দেখাচ্ছে → ব্রাউজার ক্যাশ ক্লিয়ার করুন এবং DNS প্রোপাগেশন শেষ হওয়া পর্যন্ত অপেক্ষা করুন।", "রেজিস্ট্রার নেমসার্ভার পরিবর্তন রিজেক্ট করলে → সঠিক ns ভ্যালু দিয়ে রেজিস্ট্রার সাপোর্টে যোগাযোগ করুন।", "পয়েন্ট করার পর SSL কাজ না করলে → DNS পুরোপুরি আপডেট হওয়ার পর cPanel থেকে ফ্রি SSL ইস্যু করুন।"]
+  }
+}

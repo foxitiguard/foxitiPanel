@@ -1,0 +1,21 @@
+{
+  "id": "did-002",
+  "category_id": "did",
+  "slug": "manage-and-forward-did-number",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Managing and forwarding your Business IP Number",
+  "title_bn": "বিজনেস IP নাম্বার ম্যানেজ এবং ফরওয়ার্ড করা",
+  "summary_en": "How to change where your DID rings, set call forwarding and check number status in the portal.",
+  "summary_bn": "DID কোথায় রিং করবে তা পরিবর্তন, কল ফরওয়ার্ডিং সেট এবং পোর্টালে নাম্বার স্ট্যাটাস চেক করার পদ্ধতি।",
+  "keywords_en": ["call forwarding", "DID management", "change destination", "number status", "forward IP number"],
+  "keywords_bn": ["কল ফরওয়ার্ডিং", "ডিআইডি ম্যানেজমেন্ট", "ডেস্টিনেশন পরিবর্তন", "নাম্বার স্ট্যাটাস", "আইপি নাম্বার ফরওয়ার্ড"],
+  "content_en": "## Change inbound destination\nIn the Cloud PBX panel open the inbound route for your DID and set the destination to an IVR, extension, queue or ring group.\n\n## Call forwarding\nYou can forward calls to another number (mobile or landline) when no one answers or for all calls, depending on the features enabled on your plan.\n\n## Checking status\nLog in to the client portal to see whether the number is active, suspended or pending. Contact support if the status is unexpected after payment.\n\n## Porting / changing numbers\nChanging or porting a number may require operator approval and additional time. Open a ticket for assistance.",
+  "content_bn": "## ইনবাউন্ড ডেস্টিনেশন পরিবর্তন\nCloud PBX প্যানেলে আপনার DID-এর ইনবাউন্ড রুট খুলে ডেস্টিনেশন IVR, এক্সটেনশন, কিউ বা রিং গ্রুপে সেট করুন।\n\n## কল ফরওয়ার্ডিং\nকেউ না ধরলে বা সব কলের জন্য অন্য নাম্বারে (মোবাইল বা ল্যান্ডলাইন) ফরওয়ার্ড করা যায় — প্ল্যানের ফিচার অনুযায়ী।\n\n## স্ট্যাটাস চেক\nক্লায়েন্ট পোর্টালে লগইন করে নাম্বার অ্যাক্টিভ, সাসপেন্ডেড বা পেন্ডিং আছে কিনা দেখুন। পেমেন্টের পর অস্বাভাবিক স্ট্যাটাস দেখলে সাপোর্টে যোগাযোগ করুন।\n\n## পোর্টিং / নাম্বার পরিবর্তন\nনাম্বার পরিবর্তন বা পোর্ট করতে অপারেটর অনুমোদন ও অতিরিক্ত সময় লাগতে পারে। সহায়তার জন্য টিকিট খুলুন।",
+  "related": ["did-001", "pbx-002"],
+  "troubleshooting": {
+    "en": ["Forwarding fails → verify the target number format and that outbound calling is allowed on the account.", "Number shows suspended → check unpaid invoices or open a billing ticket."],
+    "bn": ["ফরওয়ার্ডিং ব্যর্থ → টার্গেট নাম্বারের ফরম্যাট এবং অ্যাকাউন্টে আউটবাউন্ড কল অনুমোদিত কিনা যাচাই করুন।", "নাম্বার সাসপেন্ডেড দেখাচ্ছে → বকেয়া ইনভয়েস চেক করুন বা বিলিং টিকিট খুলুন।"]
+  }
+}

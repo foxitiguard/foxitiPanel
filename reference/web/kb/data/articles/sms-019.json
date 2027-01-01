@@ -1,0 +1,40 @@
+{
+  "id": "sms-019",
+  "category_id": "sms",
+  "slug": "test-sms-campaign-before-launch",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Test an SMS campaign before full launch",
+  "title_bn": "সম্পূর্ণ ক্যাম্পেইন চালুর আগে SMS পরীক্ষা করুন",
+  "summary_en": "Use a controlled test to catch content, routing, encoding, recipient and credit issues before bulk sending.",
+  "summary_bn": "বাল্ক পাঠানোর আগে কন্টেন্ট, রাউটিং, Encoding, Recipient ও Credit সমস্যা ধরতে নিয়ন্ত্রিত Test করুন।",
+  "keywords_en": [
+    "SMS test",
+    "campaign preview",
+    "test number",
+    "preflight checklist"
+  ],
+  "keywords_bn": [
+    "এসএমএস টেস্ট",
+    "ক্যাম্পেইন প্রিভিউ",
+    "টেস্ট নম্বর",
+    "প্রি-ফ্লাইট চেকলিস্ট"
+  ],
+  "content_en": "## Verify campaign settings\nReview the sender ID, message body, destination list, scheduled time, time zone and expected segment count. Confirm that the list contains only intended, eligible recipients.\n\n## Send a controlled test\nUse authorized test numbers across representative mobile networks and devices where possible. Check Bangla and English text, links, merge fields and any special characters. Avoid testing on people who have not agreed to receive the test.\n\n## Review delivery and cost\nCheck the returned status, delivery report and credit deduction. Compare the actual segment count with the estimate, especially for Unicode or personalized messages.\n\n## Approve the full send\nKeep a record of the test result and have an authorized reviewer approve the final content and audience. Start with a limited batch if the platform and campaign plan allow it, then monitor before scaling up.",
+  "content_bn": "## Campaign Setting যাচাই\nSender ID, Message Body, Destination List, Scheduled Time, Time Zone এবং সম্ভাব্য Segment Count পর্যালোচনা করুন। তালিকায় শুধু নির্ধারিত ও যোগ্য প্রাপক আছে কি না নিশ্চিত করুন।\n\n## নিয়ন্ত্রিত Test পাঠান\nসম্ভব হলে বিভিন্ন Mobile Network ও Device-এর অনুমোদিত Test Number ব্যবহার করুন। বাংলা ও ইংরেজি Text, Link, Merge Field এবং Special Character পরীক্ষা করুন। Test গ্রহণে সম্মতি দেননি—এমন ব্যক্তির নম্বরে পরীক্ষা করবেন না।\n\n## Delivery ও Cost পর্যালোচনা\nফেরত আসা Status, Delivery Report এবং Credit Deduction পরীক্ষা করুন। বিশেষ করে Unicode বা Personalized Message-এর ক্ষেত্রে Actual Segment Count Estimate-এর সঙ্গে তুলনা করুন।\n\n## Full Send অনুমোদন\nTest Result সংরক্ষণ করুন এবং অনুমোদিত Reviewer দিয়ে চূড়ান্ত Content ও Audience যাচাই করান। Platform ও Campaign Plan অনুমতি দিলে প্রথমে সীমিত Batch পাঠিয়ে ফলাফল পর্যবেক্ষণ করুন, তারপর পরিসর বাড়ান।",
+  "related": [
+    "sms-013",
+    "sms-015"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

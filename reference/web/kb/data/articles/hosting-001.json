@@ -1,0 +1,21 @@
+{
+  "id": "hosting-001",
+  "category_id": "hosting",
+  "slug": "how-to-order-web-hosting",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "How to order Web Hosting from Foxitiguard",
+  "title_bn": "Foxitiguard থেকে ওয়েব হোস্টিং কীভাবে অর্ডার করবেন",
+  "summary_en": "Step-by-step guide to choose a hosting plan, complete payment and activate your account through the client portal.",
+  "summary_bn": "হোস্টিং প্ল্যান বেছে নেওয়া, পেমেন্ট সম্পন্ন করা এবং ক্লায়েন্ট পোর্টালের মাধ্যমে অ্যাকাউন্ট সক্রিয় করার ধাপে ধাপে নির্দেশিকা।",
+  "keywords_en": ["order hosting", "buy web hosting", "hosting plan", "activate hosting", "cPanel", "new hosting"],
+  "keywords_bn": ["হোস্টিং অর্ডার", "ওয়েব হোস্টিং কিনুন", "হোস্টিং প্ল্যান", "হোস্টিং চালু", "সিপ্যানেল", "নতুন হোস্টিং"],
+  "content_en": "## Choose a plan\nVisit the Web Hosting page or the client portal store. Compare FOXITI-GO, STARTING, MEDIUM, ADVANCED and PLATINUM plans by storage, bandwidth, RAM and number of websites.\n\n## Create or log in to your account\nNew customers must register at the client portal. Existing customers log in with their email and password.\n\n## Complete the order\nSelect the plan, add any domain if needed, and proceed to checkout. Prices are shown in USD; applicable VAT may be added.\n\n## Payment\nPay via the methods available in the portal (mobile banking, bank transfer or card). After payment is verified, the service is usually activated within a few hours.\n\n## After activation\nYou will receive login details for cPanel by email. Log in to the portal to manage your product, change password and open support tickets.",
+  "content_bn": "## প্ল্যান বেছে নিন\nওয়েব হোস্টিং পেজ বা ক্লায়েন্ট পোর্টালের স্টোর থেকে FOXITI-GO, STARTING, MEDIUM, ADVANCED ও PLATINUM প্ল্যান তুলনা করুন। স্টোরেজ, ব্যান্ডউইথ, RAM এবং ওয়েবসাইট সংখ্যা দেখে সিদ্ধান্ত নিন।\n\n## অ্যাকাউন্ট তৈরি বা লগইন\nনতুন গ্রাহককে ক্লায়েন্ট পোর্টালে রেজিস্টার করতে হবে। পুরনো গ্রাহক ইমেইল ও পাসওয়ার্ড দিয়ে লগইন করুন।\n\n## অর্ডার সম্পন্ন করুন\nপ্ল্যান সিলেক্ট করে প্রয়োজন হলে ডোমেইন যোগ করুন এবং চেকআউটে যান। মূল্য USD-তে দেখানো হয়; প্রযোজ্য VAT যোগ হতে পারে।\n\n## পেমেন্ট\nপোর্টালে উপলব্ধ মাধ্যমে (মোবাইল ব্যাংকিং, ব্যাংক ট্রান্সফার বা কার্ড) পেমেন্ট করুন। পেমেন্ট যাচাইয়ের পর সাধারণত কয়েক ঘণ্টার মধ্যে সেবা চালু হয়।\n\n## সক্রিয়করণের পর\nইমেইলে cPanel লগইন তথ্য পাবেন। পোর্টালে লগইন করে প্রোডাক্ট ম্যানেজ, পাসওয়ার্ড পরিবর্তন এবং সাপোর্ট টিকিট খুলতে পারবেন।",
+  "related": ["hosting-002", "account-001"],
+  "troubleshooting": {
+    "en": ["Payment shows pending for more than 24 hours → open a ticket with the transaction ID.", "Cannot log in to cPanel → reset password from the client portal or request a reset via ticket.", "Order not visible after payment → check spam folder for confirmation email and contact support."],
+    "bn": ["পেমেন্ট ২৪ ঘণ্টার বেশি pending থাকলে → ট্রানজেকশন আইডিসহ টিকিট খুলুন।", "cPanel-এ লগইন করতে না পারলে → ক্লায়েন্ট পোর্টাল থেকে পাসওয়ার্ড রিসেট করুন বা টিকিট দিন।", "পেমেন্টের পর অর্ডার না দেখলে → কনফার্মেশন ইমেইলের জন্য স্প্যাম চেক করুন এবং সাপোর্টে যোগাযোগ করুন।"]
+  }
+}

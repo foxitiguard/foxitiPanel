@@ -1,0 +1,21 @@
+{
+  "id": "security-002",
+  "category_id": "security",
+  "slug": "secure-your-wordpress-site",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Basic steps to secure a WordPress site on our hosting",
+  "title_bn": "আমাদের হোস্টিংয়ে WordPress সাইট সুরক্ষিত করার বেসিক ধাপ",
+  "summary_en": "Practical hardening checklist: updates, strong passwords, limited plugins, SSL and backups.",
+  "summary_bn": "প্র্যাকটিক্যাল হার্ডেনিং চেকলিস্ট: আপডেট, শক্তিশালী পাসওয়ার্ড, সীমিত প্লাগইন, SSL এবং ব্যাকআপ।",
+  "keywords_en": ["WordPress security", "harden WordPress", "plugin update", "SSL", "backup WordPress", "malware"],
+  "keywords_bn": ["ওয়ার্ডপ্রেস সিকিউরিটি", "ওয়ার্ডপ্রেস হার্ডেন", "প্লাগইন আপডেট", "এসএসএল", "ওয়ার্ডপ্রেস ব্যাকআপ", "ম্যালওয়্যার"],
+  "content_en": "## Keep everything updated\nUpdate WordPress core, themes and plugins regularly. Remove unused plugins and themes.\n\n## Strong credentials\nUse unique, long passwords for admin users and the database. Limit the number of administrator accounts.\n\n## SSL\nInstall the free SSL certificate from cPanel and force HTTPS.\n\n## Backups\nUse the free daily backup on hosting plans and keep an off-site copy of critical data.\n\n## Extra measures\nConsider a security plugin for login protection and file integrity, and disable file editing from the WordPress dashboard.",
+  "content_bn": "## সবকিছু আপডেটেড রাখুন\nWordPress কোর, থিম এবং প্লাগইন নিয়মিত আপডেট করুন। অব্যবহৃত প্লাগইন ও থিম মুছে ফেলুন।\n\n## শক্তিশালী ক্রেডেনশিয়াল\nঅ্যাডমিন ইউজার এবং ডাটাবেসের জন্য ইউনিক, লম্বা পাসওয়ার্ড ব্যবহার করুন। অ্যাডমিনিস্ট্রেটর অ্যাকাউন্টের সংখ্যা সীমিত রাখুন।\n\n## SSL\ncPanel থেকে ফ্রি SSL ইনস্টল করুন এবং HTTPS ফোর্স করুন।\n\n## ব্যাকআপ\nহোস্টিং প্ল্যানের ফ্রি ডেইলি ব্যাকআপ ব্যবহার করুন এবং গুরুত্বপূর্ণ ডেটার অফ-সাইট কপি রাখুন।\n\n## অতিরিক্ত ব্যবস্থা\nলগইন প্রটেকশন ও ফাইল ইন্টিগ্রিটির জন্য সিকিউরিটি প্লাগইন বিবেচনা করুন এবং WordPress ড্যাশবোর্ড থেকে ফাইল এডিটিং বন্ধ রাখুন।",
+  "related": ["security-001", "hosting-002"],
+  "troubleshooting": {
+    "en": ["Site redirected to spam pages → restore from a clean backup and change all passwords; open a ticket if you need malware cleanup help.", "Cannot log in after hardening → use cPanel File Manager or database to temporarily disable the security plugin."],
+    "bn": ["সাইট স্প্যাম পেজে রিডাইরেক্ট হচ্ছে → পরিষ্কার ব্যাকআপ থেকে রিস্টোর করুন এবং সব পাসওয়ার্ড পরিবর্তন করুন; ম্যালওয়্যার ক্লিনআপ সাহায্য লাগলে টিকিট খুলুন।", "হার্ডেনিংয়ের পর লগইন করা যাচ্ছে না → cPanel File Manager বা ডাটাবেস দিয়ে সাময়িকভাবে সিকিউরিটি প্লাগইন ডিজেবল করুন।"]
+  }
+}

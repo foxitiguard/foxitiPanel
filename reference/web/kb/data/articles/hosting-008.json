@@ -1,0 +1,42 @@
+{
+  "id": "hosting-008",
+  "category_id": "hosting",
+  "slug": "dedicated-server-configurations-and-availability",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Foxitiguard Dedicated Server Configurations",
+  "title_bn": "Foxitiguard Dedicated Server কনফিগারেশন ও প্রাপ্যতা",
+  "summary_en": "Review the Intel Xeon and AMD dedicated server configurations currently listed on the website.",
+  "summary_bn": "ওয়েবসাইটে বর্তমানে তালিকাভুক্ত Intel Xeon ও AMD Dedicated Server কনফিগারেশন সম্পর্কে জানুন।",
+  "keywords_en": [
+    "dedicated server",
+    "dedicated hosting",
+    "Intel Xeon server",
+    "AMD Ryzen server",
+    "server configuration",
+    "dedicated server price"
+  ],
+  "keywords_bn": [
+    "ডেডিকেটেড সার্ভার",
+    "ডেডিকেটেড হোস্টিং",
+    "Intel Xeon সার্ভার",
+    "AMD Ryzen সার্ভার",
+    "সার্ভার কনফিগারেশন",
+    "ডেডিকেটেড সার্ভারের দাম"
+  ],
+  "content_en": "## Listed hardware configurations\nThe Foxitiguard Hosting Solutions page lists the following dedicated server hardware configurations:\n\n**Intel Xeon series**\n- 2× Intel Xeon E5-2667 v4 — 16 cores / 32 threads, 64 GB DDR4 ECC, 2 × 960 GB SSD, 1 Gbps port and 30 TB transfer.\n- 2× Intel Xeon E5-2680 v4 — 28 cores / 56 threads, 128 GB DDR4 ECC, 2 × 960 GB SSD, 1 Gbps port and 50 TB transfer.\n- 2× Intel Xeon Platinum 8173M — 56 cores / 112 threads, 256 GB DDR4 ECC, 2 × 1.92 TB NVMe, 1 Gbps port and 100 TB transfer.\n\n**AMD Ryzen series**\n- AMD Ryzen 7 3700X — 8 cores / 16 threads, 32 GB DDR4, 1 × 1 TB NVMe, 1 Gbps port and 30 TB transfer.\n- AMD Ryzen 9 3900X — 12 cores / 24 threads, 64 GB DDR4, 2 × 1 TB NVMe, 1 Gbps port and 30 TB transfer.\n- AMD Ryzen 9 5950X — 16 cores / 32 threads, 64 GB DDR4, 2 × 1 TB NVMe, 1 Gbps port and 50 TB transfer.\n- AMD Ryzen 9 7950X — 16 cores / 32 threads, 64 GB DDR5, 2 × 2 TB NVMe Gen4, 1 Gbps port and 100 TB transfer.\n\n## Availability and ordering\nThe current page labels these dedicated configurations as **Coming Soon**. Therefore, do not treat them as available for immediate order. Contact the sales team to ask about launch timing, final availability, configuration and quotation. Confirm the final price and currency directly before making a purchase decision.",
+  "content_bn": "## তালিকাভুক্ত Hardware Configuration\nFoxitiguard-এর Hosting Solutions পেজে নিচের Dedicated Server Hardware Configuration-গুলো তালিকাভুক্ত আছে:\n\n**Intel Xeon Series**\n- 2× Intel Xeon E5-2667 v4 — ১৬ Core / ৩২ Thread, 64 GB DDR4 ECC, 2 × 960 GB SSD, 1 Gbps Port এবং 30 TB Transfer।\n- 2× Intel Xeon E5-2680 v4 — ২৮ Core / ৫৬ Thread, 128 GB DDR4 ECC, 2 × 960 GB SSD, 1 Gbps Port এবং 50 TB Transfer।\n- 2× Intel Xeon Platinum 8173M — ৫৬ Core / ১১২ Thread, 256 GB DDR4 ECC, 2 × 1.92 TB NVMe, 1 Gbps Port এবং 100 TB Transfer।\n\n**AMD Ryzen Series**\n- AMD Ryzen 7 3700X — ৮ Core / ১৬ Thread, 32 GB DDR4, 1 × 1 TB NVMe, 1 Gbps Port এবং 30 TB Transfer।\n- AMD Ryzen 9 3900X — ১২ Core / ২৪ Thread, 64 GB DDR4, 2 × 1 TB NVMe, 1 Gbps Port এবং 30 TB Transfer।\n- AMD Ryzen 9 5950X — ১৬ Core / ৩২ Thread, 64 GB DDR4, 2 × 1 TB NVMe, 1 Gbps Port এবং 50 TB Transfer।\n- AMD Ryzen 9 7950X — ১৬ Core / ৩২ Thread, 64 GB DDR5, 2 × 2 TB NVMe Gen4, 1 Gbps Port এবং 100 TB Transfer।\n\n## প্রাপ্যতা ও অর্ডার\nবর্তমান ওয়েবসাইটে এই Dedicated Configuration-গুলোর পাশে **Coming Soon** লেখা আছে। তাই এগুলোকে এখনই অর্ডারযোগ্য ধরে নেওয়া যাবে না। Launch Time, চূড়ান্ত Availability, Configuration এবং Quotation জানতে Sales Team-এর সঙ্গে যোগাযোগ করুন। কেনার সিদ্ধান্তের আগে চূড়ান্ত মূল্য ও Currency সরাসরি নিশ্চিত করুন।",
+  "related": [
+    "hosting-009",
+    "hosting-010"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The page shows Coming Soon → contact sales to confirm whether ordering has opened; do not assume immediate provisioning."
+    ],
+    "bn": [
+      "পেজে Coming Soon দেখালে → অর্ডার চালু হয়েছে কি না Sales Team-এর কাছে নিশ্চিত করুন; তাৎক্ষণিক Provisioning ধরে নেবেন না।"
+    ]
+  }
+}

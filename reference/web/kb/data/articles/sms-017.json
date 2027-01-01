@@ -1,0 +1,42 @@
+{
+  "id": "sms-017",
+  "category_id": "sms",
+  "slug": "understand-sms-submitted-sent-delivered-status",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Understand Submitted, Sent and Delivered SMS statuses",
+  "title_bn": "SMS-এর Submitted, Sent ও Delivered Status বুঝুন",
+  "summary_en": "Learn what common message states mean and why an accepted message may not reach a handset.",
+  "summary_bn": "সাধারণ Message Status-এর অর্থ জানুন এবং Accepted মেসেজ কেন Handset-এ নাও পৌঁছাতে পারে তা বুঝুন।",
+  "keywords_en": [
+    "SMS status",
+    "submitted",
+    "sent",
+    "delivered",
+    "delivery report"
+  ],
+  "keywords_bn": [
+    "এসএমএস স্ট্যাটাস",
+    "সাবমিটেড",
+    "সেন্ট",
+    "ডেলিভার্ড",
+    "ডেলিভারি রিপোর্ট"
+  ],
+  "content_en": "## Submitted or accepted\nThis usually means the platform accepted the request for processing. It does not prove that the mobile operator or recipient handset has received the message.\n\n## Sent or dispatched\nThis may indicate that the message was handed to an upstream gateway or operator. The exact meaning varies by platform, so check the provider’s status definitions.\n\n## Delivered\nA delivery receipt generally indicates that the operator reported delivery to the destination network or handset. It is not proof that a person read or acted on the message.\n\n## Failed, rejected or pending\nA failed or rejected status may relate to an invalid number, operator filtering, sender ID restrictions or route issues. Pending status can reflect processing delays or missing delivery receipts. Check the report after the provider’s stated update interval before escalating.",
+  "content_bn": "## Submitted বা Accepted\nসাধারণত এর অর্থ Platform রিকোয়েস্টটি Processing-এর জন্য গ্রহণ করেছে। এতে প্রমাণ হয় না যে Mobile Operator বা প্রাপকের Handset মেসেজ পেয়েছে।\n\n## Sent বা Dispatched\nএর অর্থ হতে পারে মেসেজটি Upstream Gateway বা Operator-এর কাছে পাঠানো হয়েছে। Platform অনুযায়ী এর সঠিক অর্থ ভিন্ন হতে পারে, তাই Provider-এর Status Definition দেখুন।\n\n## Delivered\nDelivery Receipt সাধারণত বোঝায় Operator Destination Network বা Handset-এ Delivery রিপোর্ট করেছে। কোনো ব্যক্তি মেসেজটি পড়েছেন বা তার ভিত্তিতে কাজ করেছেন—এটি তার প্রমাণ নয়।\n\n## Failed, Rejected বা Pending\nInvalid Number, Operator Filtering, Sender ID Restriction বা Route সমস্যার কারণে Failed বা Rejected হতে পারে। Processing Delay বা Delivery Receipt না আসার কারণে Pending থাকতে পারে। অভিযোগ জানানোর আগে Provider-এর নির্ধারিত Update Interval শেষে রিপোর্ট পরীক্ষা করুন।",
+  "related": [
+    "sms-002",
+    "sms-009"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

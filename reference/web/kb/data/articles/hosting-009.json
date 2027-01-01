@@ -1,0 +1,41 @@
+{
+  "id": "hosting-009",
+  "category_id": "hosting",
+  "slug": "vps-vs-dedicated-server",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "VPS vs Dedicated Server: Key Differences",
+  "title_bn": "VPS ও Dedicated Server-এর পার্থক্য",
+  "summary_en": "Compare virtual server hosting with an entire physical server and understand when each is appropriate.",
+  "summary_bn": "Virtual Server ও সম্পূর্ণ Physical Server-এর পার্থক্য এবং কোন পরিস্থিতিতে কোনটি উপযোগী তা জানুন।",
+  "keywords_en": [
+    "VPS vs dedicated",
+    "dedicated or VPS",
+    "physical server vs virtual server",
+    "server choice",
+    "dedicated hardware"
+  ],
+  "keywords_bn": [
+    "VPS বনাম Dedicated",
+    "Dedicated নাকি VPS",
+    "Physical Server বনাম Virtual Server",
+    "সার্ভার নির্বাচন",
+    "ডেডিকেটেড হার্ডওয়্যার"
+  ],
+  "content_en": "## VPS\nA VPS is a virtual server created on physical infrastructure. The Foxitiguard VPS plans list KVM virtualization, allocated vCPU, RAM, NVMe storage, traffic and full root access. It is a practical option when you need server-level control but do not require an entire physical machine.\n\n## Dedicated server\nA dedicated server is a whole physical server configuration. The Foxitiguard page lists Intel Xeon and AMD Ryzen hardware configurations with CPU, memory, storage and network-transfer details. The page currently marks these configurations as Coming Soon.\n\n## How to choose\n- Choose VPS when the published VPS resource sizes meet your needs and you want a virtual server with full root access.\n- Consider a dedicated server when your workload requires a complete physical machine or a specific high-capacity hardware configuration.\n- Consider administration skills, backup strategy, security responsibilities and budget as well as CPU and RAM.\n\nAsk Foxitiguard sales to confirm dedicated-server availability and the final quotation before planning a migration or purchase.",
+  "content_bn": "## VPS\nVPS হলো Physical Infrastructure-এর ওপর তৈরি Virtual Server। Foxitiguard-এর VPS প্যাকেজে KVM Virtualization, নির্দিষ্ট vCPU, RAM, NVMe Storage, Traffic এবং Full Root Access উল্লেখ আছে। সম্পূর্ণ Physical Machine প্রয়োজন না হলেও Server-level Control চাইলে VPS ব্যবহারিক বিকল্প।\n\n## Dedicated Server\nDedicated Server হলো সম্পূর্ণ একটি Physical Server Configuration। Foxitiguard-এর পেজে CPU, Memory, Storage ও Network Transfer-সহ Intel Xeon এবং AMD Ryzen Hardware Configuration তালিকাভুক্ত আছে। বর্তমানে পেজে এই Configuration-গুলো Coming Soon হিসেবে দেখানো হয়েছে।\n\n## কীভাবে নির্বাচন করবেন\n- প্রকাশিত VPS Resource আপনার প্রয়োজন মেটালে এবং Full Root Access-সহ Virtual Server চাইলে VPS বেছে নিন।\n- Workload-এর জন্য সম্পূর্ণ Physical Machine বা নির্দিষ্ট উচ্চক্ষমতার Hardware প্রয়োজন হলে Dedicated Server বিবেচনা করুন।\n- CPU ও RAM-এর পাশাপাশি Administration Skill, Backup Strategy, Security Responsibility এবং Budget বিবেচনা করুন।\n\nMigration বা কেনার পরিকল্পনার আগে Dedicated Server-এর Availability এবং চূড়ান্ত Quotation Foxitiguard Sales Team-এর কাছ থেকে নিশ্চিত করুন।",
+  "related": [
+    "hosting-005",
+    "hosting-006",
+    "hosting-008"
+  ],
+  "troubleshooting": {
+    "en": [
+      "You are unsure whether a VPS is sufficient → share your application type, expected load, storage and operating requirements with sales/support."
+    ],
+    "bn": [
+      "VPS যথেষ্ট হবে কি না বুঝতে না পারলে → আপনার Application, সম্ভাব্য Load, Storage এবং Operating Requirement Sales/Support-কে জানান।"
+    ]
+  }
+}

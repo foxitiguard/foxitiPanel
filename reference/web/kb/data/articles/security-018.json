@@ -1,0 +1,42 @@
+{
+  "id": "security-018",
+  "category_id": "security",
+  "slug": "third-party-plugin-and-component-security",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Manage third-party plugins and components securely",
+  "title_bn": "Third-party Plugin ও Component নিরাপদে পরিচালনা",
+  "summary_en": "Reduce risk from external code by controlling selection, updates and removal.",
+  "summary_bn": "বাহ্যিক কোডের ঝুঁকি কমাতে Plugin নির্বাচন, আপডেট ও অপসারণ নিয়ন্ত্রণ করুন।",
+  "keywords_en": [
+    "third-party plugin",
+    "dependencies",
+    "software updates",
+    "supply chain",
+    "plugin security"
+  ],
+  "keywords_bn": [
+    "Third-party Plugin",
+    "Dependency",
+    "সফটওয়্যার আপডেট",
+    "Supply Chain",
+    "Plugin নিরাপত্তা"
+  ],
+  "content_en": "## Inventory what is installed\nMaintain a list of themes, plugins, libraries, extensions and external scripts, including their purpose, owner and version. Remove components that are unused or have no clear business need.\n\n## Evaluate before installation\nPrefer reputable maintainers, documented update practices and components that are actively maintained. Check compatibility with your application version and review the permissions or data access requested. Avoid downloading packages from unofficial mirrors.\n\n## Update in a controlled way\nReview release notes, maintain a current backup and test important workflows in staging before production updates. Apply security fixes promptly according to risk, but avoid unverified packages or rushed changes that could break the site.\n\n## Respond to abandoned or vulnerable components\nIf a component is no longer maintained or has a serious unresolved vulnerability, plan a supported replacement or removal. Deleting its files without checking dependencies can break the application; verify the site after the change.",
+  "content_bn": "## ইনস্টল করা Component-এর তালিকা রাখুন\nTheme, Plugin, Library, Extension ও External Script-এর উদ্দেশ্য, দায়িত্বপ্রাপ্ত ব্যক্তি ও Version-সহ তালিকা রাখুন। যেগুলো ব্যবহার হয় না বা স্পষ্ট ব্যবসায়িক প্রয়োজন নেই সেগুলো সরিয়ে ফেলুন।\n\n## ইনস্টলের আগে মূল্যায়ন\nবিশ্বস্ত Maintainer, নথিভুক্ত Update Practice এবং নিয়মিত রক্ষণাবেক্ষণ হয় এমন Component অগ্রাধিকার দিন। অ্যাপ্লিকেশনের Version-এর সঙ্গে সামঞ্জস্য এবং চাওয়া Permission বা Data Access যাচাই করুন। অননুমোদিত Mirror থেকে Package ডাউনলোড করবেন না।\n\n## নিয়ন্ত্রিতভাবে আপডেট\nRelease Note দেখুন, সাম্প্রতিক Backup রাখুন এবং Production-এ আপডেট দেওয়ার আগে Staging-এ গুরুত্বপূর্ণ Workflow পরীক্ষা করুন। ঝুঁকি অনুযায়ী নিরাপত্তা সংশোধন দ্রুত প্রয়োগ করুন, তবে যাচাইহীন Package বা তাড়াহুড়োর পরিবর্তনে সাইট নষ্ট হওয়ার ঝুঁকি এড়িয়ে চলুন।\n\n## পরিত্যক্ত বা দুর্বল Component-এর ব্যবস্থা\nকোনো Component রক্ষণাবেক্ষণ বন্ধ হয়ে গেলে বা গুরুতর অমীমাংসিত দুর্বলতা থাকলে সমর্থিত বিকল্পে পরিবর্তন বা অপসারণের পরিকল্পনা করুন। Dependency না দেখে শুধু ফাইল মুছে দিলে অ্যাপ্লিকেশন নষ্ট হতে পারে; পরিবর্তনের পর সাইট যাচাই করুন।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

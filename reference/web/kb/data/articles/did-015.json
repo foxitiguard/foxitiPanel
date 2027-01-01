@@ -1,0 +1,42 @@
+{
+  "id": "did-015",
+  "category_id": "did",
+  "slug": "use-a-did-consistently-across-website-and-business-listings",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Use a DID consistently across website and business listings",
+  "title_bn": "ওয়েবসাইট ও ব্যবসায়িক তালিকায় একই DID ব্যবহার",
+  "summary_en": "Guidance for maintaining consistent public contact details and identifying outdated or conflicting business phone listings.",
+  "summary_bn": "ওয়েবসাইট ও অনলাইন ব্যবসায়িক তালিকায় যোগাযোগের নাম্বার এক রাখার এবং পুরোনো বা পরস্পরবিরোধী তথ্য শনাক্ত করার নির্দেশনা।",
+  "keywords_en": [
+    "business listings",
+    "website phone number",
+    "contact details",
+    "NAP consistency",
+    "DID publishing"
+  ],
+  "keywords_bn": [
+    "ব্যবসায়িক তালিকা",
+    "ওয়েবসাইট ফোন নাম্বার",
+    "যোগাযোগের তথ্য",
+    "একই নাম্বার",
+    "DID প্রকাশ"
+  ],
+  "content_en": "## Choose the official contact number\nDecide which assigned DID should be the primary public contact number for each business location or department. Keep an internal record of who owns changes to that information.\n\n## Update every controlled channel\nReview your website contact page, email signatures, invoices, social profiles and business directory listings. Update channels you control and follow each directory’s process for correcting details.\n\n## Check old campaigns and documents\nOlder advertisements, PDF brochures and cached landing pages may still show a previous number. Replace or clearly retire outdated material where possible.\n\n## Monitor after changes\nAfter updating public details, place a test call and ask a colleague to verify the number shown on key pages. Keep a dated record of the change.",
+  "content_bn": "## অফিসিয়াল যোগাযোগের নাম্বার নির্ধারণ করুন\nপ্রতিটি ব্যবসায়িক শাখা বা বিভাগের জন্য কোন বরাদ্দকৃত DID প্রধান পাবলিক যোগাযোগ নাম্বার হবে তা ঠিক করুন। এই তথ্য পরিবর্তনের দায়িত্ব কার কাছে থাকবে তার অভ্যন্তরীণ রেকর্ড রাখুন।\n\n## নিয়ন্ত্রণাধীন সব মাধ্যমে আপডেট করুন\nওয়েবসাইটের Contact পেজ, ইমেইল সিগনেচার, ইনভয়েস, সোশ্যাল প্রোফাইল এবং ব্যবসায়িক ডিরেক্টরি যাচাই করুন। যেসব মাধ্যম আপনার নিয়ন্ত্রণে আছে সেগুলো আপডেট করুন এবং ডিরেক্টরির নিজস্ব সংশোধন প্রক্রিয়া অনুসরণ করুন।\n\n## পুরোনো প্রচারণা ও ডকুমেন্ট পরীক্ষা করুন\nপুরোনো বিজ্ঞাপন, PDF ব্রোশিওর এবং ক্যাশ করা ল্যান্ডিং পেজে আগের নাম্বার থাকতে পারে। সম্ভব হলে পুরোনো তথ্য প্রতিস্থাপন করুন বা স্পষ্টভাবে বাতিল হিসেবে চিহ্নিত করুন।\n\n## পরিবর্তনের পর পর্যবেক্ষণ করুন\nপাবলিক তথ্য আপডেটের পর টেস্ট কল করুন এবং গুরুত্বপূর্ণ পেজে প্রদর্শিত নাম্বার সহকর্মীকে দিয়ে যাচাই করান। পরিবর্তনের তারিখসহ রেকর্ড রাখুন।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

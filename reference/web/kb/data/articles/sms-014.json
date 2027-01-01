@@ -1,0 +1,40 @@
+{
+  "id": "sms-014",
+  "category_id": "sms",
+  "slug": "personalize-sms-with-merge-fields",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Personalize SMS using approved merge fields",
+  "title_bn": "অনুমোদিত Merge Field দিয়ে SMS ব্যক্তিগতকরণ",
+  "summary_en": "Use supported placeholders for recipient-specific content and validate data before sending.",
+  "summary_bn": "প্রাপকের তথ্য অনুযায়ী কন্টেন্ট তৈরি করতে সমর্থিত Placeholder ব্যবহার করুন এবং পাঠানোর আগে ডেটা যাচাই করুন।",
+  "keywords_en": [
+    "SMS personalization",
+    "merge fields",
+    "template",
+    "placeholder"
+  ],
+  "keywords_bn": [
+    "এসএমএস ব্যক্তিগতকরণ",
+    "মার্জ ফিল্ড",
+    "টেমপ্লেট",
+    "প্লেসহোল্ডার"
+  ],
+  "content_en": "## Use documented placeholders\nCheck which merge fields the SMS platform supports, such as a recipient name or reference number. Use the exact placeholder syntax shown in the product documentation; unsupported syntax may be sent to recipients as literal text.\n\n## Prepare clean data\nKeep column names consistent and ensure every required value is present. Remove line breaks or unexpected characters that could break a template. Decide what should happen when a field is blank, such as using a neutral greeting or excluding the record.\n\n## Preview sample messages\nPreview messages for records with short, long and missing values. Confirm that names and amounts map to the correct recipients and that personalization does not expose another person’s information.\n\n## Recheck message length\nPersonalized values can make a message longer than the template. Recheck character count and segment usage using representative data before sending the full list.",
+  "content_bn": "## ডকুমেন্টেড Placeholder ব্যবহার\nSMS Platform কোন Merge Field সমর্থন করে—যেমন প্রাপকের নাম বা Reference Number—তা যাচাই করুন। Product Documentation-এ দেওয়া সঠিক Placeholder Syntax ব্যবহার করুন; অসমর্থিত Syntax প্রাপকের কাছে হুবহু টেক্সট হিসেবে যেতে পারে।\n\n## পরিষ্কার ডেটা প্রস্তুত\nColumn Name একই রাখুন এবং প্রয়োজনীয় প্রতিটি Value আছে কি না নিশ্চিত করুন। Template নষ্ট করতে পারে এমন Line Break বা অপ্রত্যাশিত Character সরান। কোনো Field খালি থাকলে কী হবে—যেমন সাধারণ Greeting ব্যবহার বা Record বাদ দেওয়া—তা ঠিক করুন।\n\n## নমুনা মেসেজ Preview\nকম, বেশি এবং অনুপস্থিত Value আছে—এমন Record-এর মেসেজ Preview করুন। নাম ও Amount সঠিক প্রাপকের সঙ্গে মিলেছে কি না এবং Personalization-এর কারণে অন্যের তথ্য প্রকাশ হচ্ছে কি না পরীক্ষা করুন।\n\n## মেসেজের দৈর্ঘ্য পুনরায় যাচাই\nPersonalized Value যুক্ত হলে মেসেজ Template-এর চেয়ে বড় হতে পারে। সম্পূর্ণ তালিকা পাঠানোর আগে বাস্তবসম্মত Sample Data দিয়ে Character Count ও Segment Usage পরীক্ষা করুন।",
+  "related": [
+    "sms-005",
+    "sms-004"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

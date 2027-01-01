@@ -1,0 +1,43 @@
+{
+  "id": "account-015",
+  "category_id": "account",
+  "slug": "payment-pending-or-not-reflected",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "What to do when a payment is pending or not reflected",
+  "title_bn": "পেমেন্ট পেন্ডিং থাকলে বা অ্যাকাউন্টে না দেখালে করণীয়",
+  "summary_en": "Find out how to respond when your payment provider shows a transaction but the client portal has not updated yet.",
+  "summary_bn": "পেমেন্ট প্রদানকারী লেনদেন সম্পন্ন বা পেন্ডিং দেখালেও ক্লায়েন্ট পোর্টালে আপডেট না হলে কী করবেন তা জানুন।",
+  "keywords_en": [
+    "payment pending",
+    "payment not reflected",
+    "transaction reference",
+    "payment status"
+  ],
+  "keywords_bn": [
+    "পেমেন্ট পেন্ডিং",
+    "পেমেন্ট আপডেট হয়নি",
+    "ট্রানজেকশন রেফারেন্স",
+    "পেমেন্ট স্ট্যাটাস"
+  ],
+  "content_en": "## Avoid paying again immediately\nA payment provider may take time to confirm a transaction or send its notification. If the portal still shows an unpaid balance, first check the provider’s transaction status and your bank or wallet statement. Avoid making a second payment until you understand whether the first transaction succeeded.\n\n## Collect safe evidence\nRecord the invoice number, transaction reference, payment date and approximate time, amount, currency, and payment channel. A screenshot may be useful if it hides sensitive information. Never share a card PIN, CVV, password, full card number, or one-time code.\n\n## Contact billing support\nSend the evidence through an official support channel and ask for a payment-status review. Support may need to reconcile the transaction with the payment provider. Do not edit or alter transaction receipts.\n\n## If the transaction failed\nFollow the payment provider’s guidance about reversal or release of funds. The timing of a reversal is controlled by the provider or bank and should not be assumed. Keep the provider’s reference number until the matter is resolved.",
+  "content_bn": "## সঙ্গে সঙ্গে আবার পেমেন্ট করবেন না\nপেমেন্ট প্রদানকারী কোনো লেনদেন নিশ্চিত করতে বা তার নোটিফিকেশন পাঠাতে কিছু সময় নিতে পারে। পোর্টালে বকেয়া দেখালে প্রথমে পেমেন্ট প্রদানকারীর ট্রানজেকশন স্ট্যাটাস এবং ব্যাংক বা ওয়ালেটের বিবরণ পরীক্ষা করুন। প্রথম লেনদেন সফল হয়েছে কি না না বুঝে দ্বিতীয়বার পেমেন্ট করা থেকে বিরত থাকুন।\n\n## নিরাপদ প্রমাণ সংগ্রহ করুন\nইনভয়েস নম্বর, ট্রানজেকশন রেফারেন্স, পেমেন্টের তারিখ ও আনুমানিক সময়, পরিমাণ, মুদ্রা এবং পেমেন্ট চ্যানেল লিখে রাখুন। সংবেদনশীল তথ্য ঢেকে স্ক্রিনশট দিতে পারেন। কার্ডের PIN, CVV, পাসওয়ার্ড, সম্পূর্ণ কার্ড নম্বর বা একবার ব্যবহারযোগ্য কোড কখনো শেয়ার করবেন না।\n\n## বিলিং সাপোর্টে যোগাযোগ করুন\nঅফিসিয়াল সাপোর্ট চ্যানেলে প্রমাণ পাঠিয়ে পেমেন্ট স্ট্যাটাস যাচাই করতে বলুন। পেমেন্ট প্রদানকারীর সঙ্গে লেনদেন মিলিয়ে দেখতে সাপোর্টের তথ্য প্রয়োজন হতে পারে। রসিদ সম্পাদনা বা পরিবর্তন করবেন না।\n\n## লেনদেন ব্যর্থ হলে\nটাকা ফেরত বা আটকে থাকা অর্থ ছাড়ের বিষয়ে পেমেন্ট প্রদানকারীর নির্দেশনা অনুসরণ করুন। টাকা ফেরতের সময়সীমা ব্যাংক বা প্রদানকারীর নিয়ন্ত্রণে থাকে, তাই নির্দিষ্ট সময় ধরে নেবেন না। বিষয়টি সমাধান না হওয়া পর্যন্ত রেফারেন্স নম্বর সংরক্ষণ করুন।",
+  "related": [
+    "account-002",
+    "account-005",
+    "account-007"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Confirm that you are using the correct client account and the latest available account information.",
+      "Keep the relevant account ID, service ID, invoice number, or transaction reference ready before contacting support.",
+      "Use an official Foxitiguard support channel and never share passwords, PINs, CVVs, or one-time verification codes."
+    ],
+    "bn": [
+      "সঠিক ক্লায়েন্ট অ্যাকাউন্ট এবং সর্বশেষ অ্যাকাউন্ট তথ্য ব্যবহার করছেন কি না নিশ্চিত করুন।",
+      "সাপোর্টে যোগাযোগের আগে সংশ্লিষ্ট অ্যাকাউন্ট আইডি, সার্ভিস আইডি, ইনভয়েস নম্বর বা ট্রানজেকশন রেফারেন্স প্রস্তুত রাখুন।",
+      "Foxitiguard-এর অফিসিয়াল সাপোর্ট চ্যানেল ব্যবহার করুন এবং পাসওয়ার্ড, PIN, CVV বা একবার ব্যবহারযোগ্য যাচাইকরণ কোড শেয়ার করবেন না।"
+    ]
+  }
+}

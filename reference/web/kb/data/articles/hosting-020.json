@@ -1,0 +1,40 @@
+{
+  "id": "hosting-020",
+  "category_id": "hosting",
+  "slug": "monitor-hosting-resource-usage",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Monitor Hosting Resource Usage and Plan Capacity",
+  "title_bn": "হোস্টিং রিসোর্স ব্যবহার ও প্যাকেজের সক্ষমতা পর্যবেক্ষণ",
+  "summary_en": "Monitor storage, bandwidth and processing usage to identify capacity issues early.",
+  "summary_bn": "Storage, Bandwidth ও Processing Usage পর্যবেক্ষণ করে আগেভাগে Capacity সমস্যা শনাক্ত করুন।",
+  "keywords_en": [
+    "hosting resource usage",
+    "storage usage",
+    "bandwidth usage",
+    "CPU RAM usage",
+    "hosting limits"
+  ],
+  "keywords_bn": [
+    "হোস্টিং রিসোর্স ব্যবহার",
+    "Storage Usage",
+    "Bandwidth Usage",
+    "CPU RAM Usage",
+    "হোস্টিং লিমিট"
+  ],
+  "content_en": "## Why monitoring helps\nA website can slow down or fail when it approaches the limits of its hosting environment. Monitoring helps distinguish a capacity issue from an application bug, network problem or external service outage.\n\n## What to review\n- **Storage:** website files, databases, mailboxes, logs and backups may all consume space.\n- **Bandwidth/traffic:** look for sudden increases, large downloads, bots or unexpected hotlinking.\n- **CPU and memory:** repeated peaks may indicate inefficient code, traffic spikes or background jobs.\n- **Processes and limits:** review any process, entry-process or execution limits exposed by the hosting service.\n- **Database growth:** large tables, old logs and unoptimized queries can affect performance.\n\nThe exact metrics and thresholds depend on the hosting plan and panel. Use the limits published for your service rather than assuming a universal threshold.\n\n## Investigate unusual usage\nCompare current usage with a normal period. Check access logs for repeated requests, recent content or plugin changes, scheduled jobs and backup activity. Do not delete files or database records simply to reduce a usage number until you know what they do.\n\n## When to consider a change\nIf legitimate traffic and application needs consistently exceed the current environment, review optimization options or discuss a suitable plan with support. Share usage graphs, timestamps, traffic patterns and the affected workload. A higher plan is not always the first fix; caching, image optimization, query tuning or removing unnecessary jobs may help.",
+  "content_bn": "## Monitoring কেন প্রয়োজন\nWebsite Hosting Environment-এর Limit-এর কাছাকাছি গেলে Site Slow বা Unavailable হতে পারে। Monitoring করলে Capacity সমস্যা, Application Bug, Network Issue এবং External Service Outage আলাদা করে বোঝা সহজ হয়।\n\n## কোন বিষয়গুলো দেখবেন\n- **Storage:** Website File, Database, Mailbox, Log এবং Backup—সবই Space ব্যবহার করতে পারে।\n- **Bandwidth/Traffic:** হঠাৎ বৃদ্ধি, বড় Download, Bot অথবা অপ্রত্যাশিত Hotlinking খেয়াল করুন।\n- **CPU ও Memory:** বারবার Peak হলে Inefficient Code, Traffic Spike বা Background Job কারণ হতে পারে।\n- **Process ও Limit:** Hosting Service যে Process, Entry Process বা Execution Limit দেখায় তা পর্যবেক্ষণ করুন।\n- **Database Growth:** বড় Table, পুরোনো Log এবং Unoptimized Query Performance-এ প্রভাব ফেলতে পারে।\n\nসঠিক Metric ও Threshold Hosting Plan এবং Panel অনুযায়ী আলাদা। নিজের Service-এর প্রকাশিত Limit অনুসরণ করুন; সব Hosting-এর জন্য একই Threshold ধরে নেবেন না।\n\n## অস্বাভাবিক Usage তদন্ত\nবর্তমান Usage-কে স্বাভাবিক সময়ের সঙ্গে তুলনা করুন। Access Log-এ Repeated Request, সাম্প্রতিক Content বা Plugin Change, Scheduled Job এবং Backup Activity দেখুন। কোনো File বা Database Record-এর কাজ না জেনে শুধু Usage কমানোর জন্য Delete করবেন না।\n\n## কখন পরিবর্তন বিবেচনা করবেন\nবৈধ Traffic ও Application-এর প্রয়োজন নিয়মিত বর্তমান Environment-এর Capacity ছাড়ালে Optimization অথবা উপযুক্ত Plan নিয়ে Support-এর সঙ্গে আলোচনা করুন। Usage Graph, সময়, Traffic Pattern এবং কোন Workload আক্রান্ত তা জানান। সবসময় Higher Plan-ই প্রথম সমাধান নয়; Caching, Image Optimization, Query Tuning বা অপ্রয়োজনীয় Job বাদ দিলেও উন্নতি হতে পারে।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

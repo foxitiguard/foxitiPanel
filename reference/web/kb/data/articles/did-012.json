@@ -1,0 +1,44 @@
+{
+  "id": "did-012",
+  "category_id": "did",
+  "slug": "check-whether-your-did-is-reachable-from-different-caller-networks",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Check whether your DID is reachable from different caller networks",
+  "title_bn": "বিভিন্ন নেটওয়ার্ক থেকে DID নাম্বারে কল পৌঁছায় কি না পরীক্ষা",
+  "summary_en": "A practical test plan for checking DID reachability from mobile, fixed-line and permitted international caller networks.",
+  "summary_bn": "মোবাইল, ল্যান্ডলাইন এবং অনুমোদিত আন্তর্জাতিক কলার নেটওয়ার্ক থেকে DID-তে কল পৌঁছায় কি না পরীক্ষার পদ্ধতি।",
+  "keywords_en": [
+    "DID reachability",
+    "mobile network",
+    "fixed line",
+    "call testing",
+    "carrier coverage",
+    "test calls"
+  ],
+  "keywords_bn": [
+    "DID কল পৌঁছানো",
+    "মোবাইল নেটওয়ার্ক",
+    "ল্যান্ডলাইন",
+    "কল পরীক্ষা",
+    "অপারেটর কভারেজ",
+    "টেস্ট কল"
+  ],
+  "content_en": "## Test from more than one network\nA successful call from one phone does not prove that every caller network can reach the DID. Where practical, test from at least two different mobile networks and a fixed-line connection. Test international reachability only for countries and routes confirmed as supported.\n\n## Record each test\nFor every test, note the date and time, caller network, caller location, dialed format and result. Record whether the call rang, connected, failed immediately or received an announcement.\n\n## Compare patterns\nIf calls fail only from one network or location, share that pattern with support. It can help narrow the issue to routing, carrier interconnection or a network-specific restriction.\n\n## Avoid repeated uncontrolled tests\nUse short, planned test calls and avoid repeated calls to emergency or public-service numbers.",
+  "content_bn": "## একাধিক নেটওয়ার্ক থেকে পরীক্ষা করুন\nএকটি ফোন থেকে কল সফল হলেই সব কলার নেটওয়ার্ক থেকে DID-তে কল আসবে—এমন নিশ্চয়তা পাওয়া যায় না। সম্ভব হলে অন্তত দুটি ভিন্ন মোবাইল নেটওয়ার্ক এবং একটি ল্যান্ডলাইন থেকে পরীক্ষা করুন। আন্তর্জাতিক কলের পরীক্ষা কেবল সমর্থিত বলে নিশ্চিত করা দেশ ও রুটে করুন।\n\n## প্রতিটি পরীক্ষার তথ্য লিখে রাখুন\nপ্রতিটি পরীক্ষার তারিখ ও সময়, কলারের নেটওয়ার্ক, অবস্থান, ডায়াল করা ফরম্যাট এবং ফলাফল লিখুন। কল রিং হয়েছে, সংযুক্ত হয়েছে, সঙ্গে সঙ্গে ব্যর্থ হয়েছে নাকি কোনো ঘোষণা শুনিয়েছে তা উল্লেখ করুন।\n\n## ব্যর্থতার ধরন তুলনা করুন\nশুধু একটি নেটওয়ার্ক বা অবস্থান থেকে কল ব্যর্থ হলে সেই তথ্য সাপোর্টকে দিন। এতে রাউটিং, অপারেটর সংযোগ বা নির্দিষ্ট নেটওয়ার্কের সীমাবদ্ধতা শনাক্ত করা সহজ হয়।\n\n## পরিকল্পনাহীনভাবে বারবার কল করবেন না\nস্বল্প সময়ের পরিকল্পিত টেস্ট কল করুন এবং জরুরি বা জনসেবা নাম্বারে অপ্রয়োজনীয় পরীক্ষা করবেন না।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

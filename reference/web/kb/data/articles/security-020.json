@@ -1,0 +1,42 @@
+{
+  "id": "security-020",
+  "category_id": "security",
+  "slug": "dns-domain-account-security",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Protect domain registrar and DNS management accounts",
+  "title_bn": "ডোমেইন রেজিস্ট্রার ও DNS ম্যানেজমেন্ট অ্যাকাউন্ট সুরক্ষা",
+  "summary_en": "Secure the accounts and change processes that control domain routing.",
+  "summary_bn": "ডোমেইন রাউটিং নিয়ন্ত্রণকারী অ্যাকাউন্ট ও পরিবর্তন প্রক্রিয়া সুরক্ষিত রাখুন।",
+  "keywords_en": [
+    "domain registrar",
+    "DNS security",
+    "domain lock",
+    "nameserver",
+    "account protection"
+  ],
+  "keywords_bn": [
+    "ডোমেইন রেজিস্ট্রার",
+    "DNS নিরাপত্তা",
+    "Domain Lock",
+    "Nameserver",
+    "অ্যাকাউন্ট সুরক্ষা"
+  ],
+  "content_en": "## Protect the registrar account\nUse a unique password and MFA where available. Keep recovery email and phone details current, restrict account access to designated staff and store ownership records securely. Avoid sharing the registrar login among a large team.\n\n## Review domain controls\nEnable registrar lock or transfer protection when offered and appropriate. Confirm renewal settings, expiry notifications and the authorized contacts. Treat unexpected transfer or nameserver-change notices as urgent.\n\n## Control DNS changes\nDocument current nameservers and critical DNS records before making changes. Require a second-person review for high-impact changes where practical. Keep a change log with the requester, approver, timestamp and reason.\n\n## Respond to suspicious changes\nIf records or nameservers change unexpectedly, contact the registrar through its official channel, secure the account and preserve notification emails. Avoid making repeated DNS edits until the authorized configuration is confirmed.",
+  "content_bn": "## রেজিস্ট্রার অ্যাকাউন্ট সুরক্ষিত রাখুন\nUnique Password ও সুবিধা থাকলে MFA ব্যবহার করুন। Recovery Email ও Phone Number হালনাগাদ রাখুন, নির্দিষ্ট দায়িত্বপ্রাপ্ত ব্যক্তিদের মধ্যে অ্যাক্সেস সীমিত করুন এবং মালিকানার নথি নিরাপদে রাখুন। বড় টিমের মধ্যে রেজিস্ট্রার Login শেয়ার করবেন না।\n\n## ডোমেইন নিয়ন্ত্রণ যাচাই\nসুবিধা থাকলে ও উপযুক্ত হলে Registrar Lock বা Transfer Protection চালু করুন। Renewal Setting, মেয়াদোত্তীর্ণের Notification ও অনুমোদিত Contact যাচাই করুন। অপ্রত্যাশিত Transfer বা Nameserver পরিবর্তনের Notification জরুরি হিসেবে বিবেচনা করুন।\n\n## DNS পরিবর্তন নিয়ন্ত্রণ\nপরিবর্তনের আগে বর্তমান Nameserver ও গুরুত্বপূর্ণ DNS Record নথিবদ্ধ করুন। সম্ভব হলে বড় প্রভাবের পরিবর্তনে দ্বিতীয় ব্যক্তির Review নিন। কে অনুরোধ করেছেন, কে অনুমোদন করেছেন, সময় ও কারণসহ Change Log রাখুন।\n\n## সন্দেহজনক পরিবর্তনে ব্যবস্থা\nRecord বা Nameserver অপ্রত্যাশিতভাবে বদলে গেলে Registrar-এর অফিসিয়াল মাধ্যমে যোগাযোগ করুন, অ্যাকাউন্ট সুরক্ষিত করুন এবং Notification Email সংরক্ষণ করুন। অনুমোদিত Configuration নিশ্চিত না হওয়া পর্যন্ত বারবার DNS পরিবর্তন করবেন না।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

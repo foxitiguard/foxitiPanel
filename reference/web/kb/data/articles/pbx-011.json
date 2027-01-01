@@ -1,0 +1,42 @@
+{
+  "id": "pbx-011",
+  "category_id": "pbx",
+  "slug": "cloud-pbx-call-transfer-and-hold",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Using call hold and transfer in Cloud PBX",
+  "title_bn": "Cloud PBX-এ কল Hold ও Transfer ব্যবহার",
+  "summary_en": "Learn how to place callers on hold and transfer calls safely, including the difference between attended and blind transfer.",
+  "summary_bn": "কল Hold করে রাখা এবং নিরাপদে অন্য এক্সটেনশনে Transfer করার নিয়ম জানুন। Attended ও Blind Transfer-এর পার্থক্যও এখানে ব্যাখ্যা করা হয়েছে।",
+  "keywords_en": [
+    "call transfer",
+    "hold",
+    "attended transfer",
+    "blind transfer",
+    "extension"
+  ],
+  "keywords_bn": [
+    "কল ট্রান্সফার",
+    "হোল্ড",
+    "অ্যাটেন্ডেড ট্রান্সফার",
+    "ব্লাইন্ড ট্রান্সফার",
+    "এক্সটেনশন"
+  ],
+  "content_en": "## Choose the right transfer method\nA blind transfer sends the caller to another destination without first speaking to the recipient. An attended transfer lets you speak to the recipient before completing the handoff. The names and button sequence can vary by phone or softphone.\n\n## Put a caller on hold\nUse the Hold control before consulting a colleague. Confirm that the caller hears the expected hold audio, if configured. Return to the call before transferring or disconnecting. Avoid placing a caller on hold indefinitely; explain what you are doing and return promptly.\n\n## Complete and verify a transfer\nFor an attended transfer, consult the recipient, share the caller's context, then complete the transfer using the device instructions. For a blind transfer, confirm the extension or destination carefully before sending the caller.\n\n## If the transfer fails\nCheck the destination extension, its availability and the device's transfer procedure. Record the approximate time and the source and destination extensions for support. Do not share account passwords or private caller information unnecessarily.",
+  "content_bn": "## সঠিক Transfer পদ্ধতি বেছে নিন\nBlind Transfer করলে আগে প্রাপকের সঙ্গে কথা না বলেই কল অন্য গন্তব্যে পাঠানো হয়। Attended Transfer-এ কল হস্তান্তরের আগে প্রাপকের সঙ্গে কথা বলা যায়। ফোন বা Softphone অনুযায়ী অপশনের নাম ও বোতাম চাপার ধাপ আলাদা হতে পারে।\n\n## কল Hold করুন\nসহকর্মীর সঙ্গে পরামর্শের আগে Hold অপশন ব্যবহার করুন। কনফিগার করা থাকলে কলার প্রত্যাশিত Hold অডিও শুনছেন কি না যাচাই করুন। Transfer বা সংযোগ বিচ্ছিন্ন করার আগে কলে ফিরে আসুন। কলারকে অনির্দিষ্ট সময় Hold-এ রাখবেন না; কী করছেন তা জানিয়ে দ্রুত ফিরে আসুন।\n\n## Transfer সম্পন্ন ও যাচাই করুন\nAttended Transfer-এর ক্ষেত্রে প্রাপকের সঙ্গে কথা বলে কলের প্রয়োজনীয় প্রেক্ষাপট জানান, তারপর ডিভাইসের নির্দেশনা অনুযায়ী Transfer সম্পন্ন করুন। Blind Transfer-এর আগে এক্সটেনশন বা গন্তব্য ভালোভাবে মিলিয়ে নিন।\n\n## Transfer ব্যর্থ হলে\nগন্তব্য এক্সটেনশন, সেটির Availability এবং ডিভাইসের Transfer পদ্ধতি যাচাই করুন। সাপোর্টের জন্য আনুমানিক সময়, কলের উৎস ও গন্তব্য এক্সটেনশন লিখে রাখুন। অপ্রয়োজনে অ্যাকাউন্ট পাসওয়ার্ড বা ব্যক্তিগত কলারের তথ্য শেয়ার করবেন না।",
+  "related": [
+    "pbx-001",
+    "pbx-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm that it is included in your current service and enabled for the relevant extension.",
+      "The behavior differs from the documented procedure → record the device, extension, time and exact result, then contact your administrator or support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → আপনার বর্তমান সার্ভিসে এটি অন্তর্ভুক্ত এবং সংশ্লিষ্ট Extension-এর জন্য চালু আছে কি না নিশ্চিত করুন।",
+      "নির্দেশনার সঙ্গে আচরণ মিলছে না → Device, Extension, সময় ও সঠিক ফলাফল লিখে Administrator বা Support-এর সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

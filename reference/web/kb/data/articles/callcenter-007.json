@@ -1,0 +1,50 @@
+{
+  "id": "callcenter-007",
+  "category_id": "callcenter",
+  "slug": "call-monitoring-and-quality-assurance",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Call monitoring and quality assurance",
+  "title_bn": "কল মনিটরিং ও মান নিয়ন্ত্রণ",
+  "summary_en": "Practical guidance about call monitoring and quality assurance, including preparation, configuration checks and when to contact support.",
+  "summary_bn": "কল মনিটরিং ও মান নিয়ন্ত্রণ বিষয়ে প্রস্তুতি, কনফিগারেশন যাচাই এবং কখন সাপোর্টে যোগাযোগ করবেন তার ব্যবহারিক নির্দেশনা।",
+  "keywords_en": [
+    "call",
+    "monitoring",
+    "and",
+    "quality",
+    "assurance",
+    "support",
+    "setup",
+    "troubleshooting",
+    "service"
+  ],
+  "keywords_bn": [
+    "কল",
+    "মনিটরিং",
+    "ও",
+    "মান",
+    "নিয়ন্ত্রণ",
+    "সাপোর্ট",
+    "সেটআপ",
+    "সমস্যা সমাধান",
+    "সেবা"
+  ],
+  "content_en": "## Define the workflow\nFor call monitoring and quality assurance, map the customer journey from the first incoming or outgoing call to completion. Identify departments, agent groups, business hours, overflow destination and escalation owner.\n\n## Configure and train\nUse the available PBX queue, extension and reporting settings confirmed for your service. Give each agent individual credentials and explain sign-in, call handling, transfer and break procedures.\n\n## Measure and improve\nReview missed calls, wait time, abandoned calls and resolution outcomes where reporting is available. Adjust staffing and routing based on observed busy periods rather than assumptions.\n\n## Protect customer information\nLimit access to call recordings and customer data to authorized staff. Follow applicable consent, retention and telecom requirements.",
+  "content_bn": "## কাজের ধারা নির্ধারণ\nCall monitoring and quality assurance বাস্তবায়নের আগে প্রথম ইনকামিং বা আউটগোয়িং কল থেকে কাজ শেষ হওয়া পর্যন্ত গ্রাহকের যাত্রাপথ নির্ধারণ করুন। বিভাগ, এজেন্ট গ্রুপ, অফিস সময়, বিকল্প গন্তব্য ও দায়িত্বপ্রাপ্ত ব্যক্তিকে চিহ্নিত করুন।\n\n## কনফিগার ও প্রশিক্ষণ\nআপনার সেবায় নিশ্চিতভাবে পাওয়া PBX কিউ, এক্সটেনশন ও রিপোর্টিং সেটিংস ব্যবহার করুন। প্রত্যেক এজেন্টকে আলাদা ক্রেডেনশিয়াল দিন এবং লগইন, কল গ্রহণ, ট্রান্সফার ও বিরতির নিয়ম শেখান।\n\n## পরিমাপ ও উন্নয়ন\nরিপোর্টিং সুবিধা থাকলে মিসড কল, অপেক্ষার সময়, মাঝপথে ছেড়ে দেওয়া কল ও সমাধানের ফলাফল পর্যালোচনা করুন। অনুমানের বদলে ব্যস্ত সময়ের বাস্তব তথ্য অনুযায়ী জনবল ও রাউটিং সমন্বয় করুন।\n\n## গ্রাহকের তথ্য সুরক্ষা\nকল রেকর্ডিং ও গ্রাহকের তথ্য শুধু অনুমোদিত কর্মীদের জন্য সীমাবদ্ধ রাখুন। প্রযোজ্য সম্মতি, সংরক্ষণ ও টেলিকম নিয়ম মেনে চলুন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm it is part of your current service and account permissions.",
+      "The result differs from the expected behavior → note the time, affected service and exact error, then contact support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → এটি আপনার বর্তমান সেবা ও অ্যাকাউন্ট অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রত্যাশিত ফল পাওয়া যাচ্ছে না → সময়, প্রভাবিত সেবা ও সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "security-019",
+  "category_id": "security",
+  "slug": "secure-database-credentials-and-remote-access",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Secure website database credentials and remote access",
+  "title_bn": "ওয়েবসাইট ডেটাবেসের ক্রেডেনশিয়াল ও Remote Access সুরক্ষা",
+  "summary_en": "Restrict database access and protect credentials used by web applications.",
+  "summary_bn": "ডেটাবেস অ্যাক্সেস সীমিত করুন এবং ওয়েব অ্যাপ্লিকেশনের ব্যবহৃত ক্রেডেনশিয়াল সুরক্ষিত রাখুন।",
+  "keywords_en": [
+    "database security",
+    "database user",
+    "remote access",
+    "SQL credentials",
+    "network restriction"
+  ],
+  "keywords_bn": [
+    "ডেটাবেস নিরাপত্তা",
+    "ডেটাবেস ইউজার",
+    "Remote Access",
+    "SQL ক্রেডেনশিয়াল",
+    "নেটওয়ার্ক সীমাবদ্ধতা"
+  ],
+  "content_en": "## Create dedicated database users\nAvoid using a database superuser for routine website operations. Create an application-specific user and grant only the permissions the application requires. Keep administrative and application credentials separate.\n\n## Restrict network exposure\nDisable public database access unless there is a documented need. Where remote access is required, use provider-supported allowlists, private networking or secure tunnels, and limit access to known source systems. Do not expose database ports broadly to the internet.\n\n## Protect credentials and data\nStore database passwords outside public web roots and source repositories. Use encrypted connections when supported and required by the environment. Avoid placing credentials in screenshots, logs or support messages.\n\n## Review and rotate\nRemove unused database accounts, review grants periodically and rotate credentials after suspected exposure or personnel changes. Test the application after changes and keep a verified backup before altering database access.",
+  "content_bn": "## আলাদা Database User তৈরি করুন\nওয়েবসাইটের দৈনন্দিন কাজের জন্য Database Superuser ব্যবহার করবেন না। অ্যাপ্লিকেশনের জন্য আলাদা User তৈরি করুন এবং প্রয়োজনীয় Permission-ই দিন। প্রশাসনিক ও অ্যাপ্লিকেশন ক্রেডেনশিয়াল পৃথক রাখুন।\n\n## নেটওয়ার্ক এক্সপোজার সীমিত করুন\nনথিভুক্ত প্রয়োজন না থাকলে Public Database Access বন্ধ রাখুন। Remote Access দরকার হলে সেবাদাতার সমর্থিত Allowlist, Private Networking বা Secure Tunnel ব্যবহার করুন এবং পরিচিত Source System-এ সীমাবদ্ধ রাখুন। Database Port পুরো ইন্টারনেটের জন্য উন্মুক্ত করবেন না।\n\n## ক্রেডেনশিয়াল ও ডেটা সুরক্ষা\nDatabase Password Public Web Root ও Source Repository-এর বাইরে রাখুন। পরিবেশ সমর্থন করলে ও প্রয়োজন হলে Encrypted Connection ব্যবহার করুন। স্ক্রিনশট, লগ বা সাপোর্ট মেসেজে ক্রেডেনশিয়াল প্রকাশ করবেন না।\n\n## পর্যালোচনা ও পরিবর্তন\nঅব্যবহৃত Database Account সরিয়ে ফেলুন, নিয়মিত Grant যাচাই করুন এবং ক্রেডেনশিয়াল ফাঁসের সন্দেহ বা কর্মী পরিবর্তনের পর তা পরিবর্তন করুন। পরিবর্তনের পর অ্যাপ্লিকেশন পরীক্ষা করুন এবং Database Access বদলানোর আগে যাচাইকৃত Backup রাখুন।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

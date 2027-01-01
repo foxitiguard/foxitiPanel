@@ -1,0 +1,42 @@
+{
+  "id": "security-011",
+  "category_id": "security",
+  "slug": "multi-factor-authentication-for-administrative-accounts",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Enable multi-factor authentication for administrative accounts",
+  "title_bn": "অ্যাডমিন অ্যাকাউন্টে মাল্টি-ফ্যাক্টর অথেনটিকেশন চালু করা",
+  "summary_en": "Protect administrator logins with an additional verification factor and recovery planning.",
+  "summary_bn": "অতিরিক্ত যাচাইকরণ ও রিকভারি পরিকল্পনার মাধ্যমে অ্যাডমিন লগইন সুরক্ষিত রাখুন।",
+  "keywords_en": [
+    "MFA",
+    "2FA",
+    "administrator",
+    "login",
+    "authentication"
+  ],
+  "keywords_bn": [
+    "MFA",
+    "2FA",
+    "অ্যাডমিন",
+    "লগইন",
+    "যাচাইকরণ"
+  ],
+  "content_en": "## Why use an additional factor\nA password can be exposed through phishing, reuse or a compromised device. Multi-factor authentication (MFA) adds another proof of identity and reduces the impact of a stolen password.\n\n## Roll it out carefully\nStart with privileged accounts such as hosting, CMS, domain and server administrators. Use an authenticator app or hardware security key where supported. Store recovery codes in an approved secure location and assign more than one trusted recovery contact where the service permits it.\n\n## Test recovery\nBefore enforcing a new policy for a team, test sign-in and account recovery with an authorized test account. Remove access for staff who no longer need it. Never share one-time codes with support or colleagues.\n\n## If locked out\nUse the provider's official recovery process and be ready to verify account ownership. Do not disable MFA for everyone as a first response.",
+  "content_bn": "## অতিরিক্ত যাচাইকরণ কেন প্রয়োজন\nফিশিং, একই পাসওয়ার্ড একাধিক স্থানে ব্যবহার বা ডিভাইস আক্রান্ত হওয়ার কারণে পাসওয়ার্ড ফাঁস হতে পারে। Multi-factor authentication (MFA) পরিচয়ের আরেকটি প্রমাণ যোগ করে এবং চুরি হওয়া পাসওয়ার্ডের ঝুঁকি কমায়।\n\n## পরিকল্পিতভাবে চালু করুন\nপ্রথমে হোস্টিং, CMS, ডোমেইন ও সার্ভারের মতো উচ্চ-অনুমতিসম্পন্ন অ্যাকাউন্টে MFA চালু করুন। সমর্থিত হলে অথেনটিকেটর অ্যাপ বা হার্ডওয়্যার সিকিউরিটি কী ব্যবহার করুন। রিকভারি কোড অনুমোদিত নিরাপদ স্থানে রাখুন এবং সেবা অনুমতি দিলে একাধিক বিশ্বস্ত রিকভারি যোগাযোগ নির্ধারণ করুন।\n\n## রিকভারি পরীক্ষা করুন\nটিমের জন্য নতুন নীতি বাধ্যতামূলক করার আগে অনুমোদিত পরীক্ষামূলক অ্যাকাউন্ট দিয়ে লগইন ও অ্যাকাউন্ট রিকভারি পরীক্ষা করুন। যাদের আর প্রয়োজন নেই তাদের অ্যাক্সেস বাতিল করুন। OTP সহকর্মী বা সাপোর্টের সঙ্গে শেয়ার করবেন না।\n\n## অ্যাক্সেস বন্ধ হয়ে গেলে\nসেবাদাতার অফিসিয়াল রিকভারি পদ্ধতি অনুসরণ করুন এবং অ্যাকাউন্টের মালিকানা যাচাইয়ের প্রস্তুতি রাখুন। প্রথম পদক্ষেপ হিসেবে সবার MFA বন্ধ করবেন না।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

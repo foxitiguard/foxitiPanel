@@ -1,0 +1,46 @@
+{
+  "id": "hosting-004",
+  "category_id": "hosting",
+  "slug": "shared-hosting-features-and-limits",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "What is included in Foxitiguard Shared Hosting?",
+  "title_bn": "Foxitiguard Shared Hosting-এ কী কী সুবিধা অন্তর্ভুক্ত?",
+  "summary_en": "Understand the control panel, SSL, backups, PHP support and plan-specific resource limits.",
+  "summary_bn": "Control Panel, SSL, Backup, PHP Support এবং প্যাকেজভিত্তিক রিসোর্স সীমা সম্পর্কে জানুন।",
+  "keywords_en": [
+    "shared hosting features",
+    "FoxitiPanel",
+    "SSL",
+    "daily backup",
+    "PHP version",
+    "email accounts",
+    "MySQL databases",
+    "hosting limits"
+  ],
+  "keywords_bn": [
+    "শেয়ার্ড হোস্টিং সুবিধা",
+    "FoxitiPanel",
+    "এসএসএল",
+    "দৈনিক ব্যাকআপ",
+    "PHP ভার্সন",
+    "ইমেইল অ্যাকাউন্ট",
+    "MySQL ডাটাবেস",
+    "হোস্টিং সীমা"
+  ],
+  "content_en": "## Control panel and website management\nThe published shared hosting plans list FoxitiPanel as the control panel. It is used to manage website files and common hosting features through a web interface.\n\n## SSL and backups\nThe plan data lists a free SSL certificate and free daily backup for each shared hosting tier. Review the service panel or ask support for the available restore process and backup retention details; those details are not specified in the package table.\n\n## PHP and databases\nThe plans list PHP 8.x support. MySQL database limits differ by package: 1, 5, 10, 25 and Unlimited from FOXITI-GO through FOXITI-PLATINUM. Email account limits are 30, 30, 50, 100 and Unlimited respectively.\n\n## Resource limits matter\nStorage, bandwidth, RAM, CPU and allowed website count vary by plan. Select a plan based on the actual needs of your websites. Do not assume that a feature or limit is unlimited unless it is explicitly listed for your selected plan.\n\nFor exact current availability and order terms, check the hosting order page or contact Foxitiguard support.",
+  "content_bn": "## Control Panel ও ওয়েবসাইট ব্যবস্থাপনা\nপ্রকাশিত Shared Hosting প্যাকেজগুলোতে FoxitiPanel Control Panel উল্লেখ আছে। ওয়েব ইন্টারফেসের মাধ্যমে ওয়েবসাইটের ফাইল ও সাধারণ হোস্টিং ফিচার পরিচালনা করা যায়।\n\n## SSL ও Backup\nপ্রতিটি Shared Hosting Tier-এর প্যাকেজ ডেটায় Free SSL Certificate এবং Free Daily Backup উল্লেখ আছে। Backup Restore কীভাবে হবে এবং কতদিনের Backup রাখা হয়—এসব বিস্তারিত প্যাকেজ টেবিলে উল্লেখ নেই; প্রয়োজনে সাপোর্টে নিশ্চিত করুন।\n\n## PHP ও Database\nপ্যাকেজগুলোতে PHP 8.x Support উল্লেখ আছে। FOXITI-GO থেকে FOXITI-PLATINUM পর্যন্ত MySQL Database সীমা যথাক্রমে ১, ৫, ১০, ২৫ ও Unlimited। Email Account সীমা যথাক্রমে ৩০, ৩০, ৫০, ১০০ ও Unlimited।\n\n## রিসোর্স সীমা গুরুত্বপূর্ণ\nStorage, Bandwidth, RAM, CPU এবং কতটি Website রাখা যাবে—এসব প্যাকেজভেদে আলাদা। আপনার ওয়েবসাইটের প্রকৃত চাহিদা অনুযায়ী প্যাকেজ বেছে নিন। নির্বাচিত প্যাকেজে স্পষ্টভাবে Unlimited লেখা না থাকলে কোনো ফিচারকে Unlimited ধরে নেবেন না।\n\nবর্তমান প্রাপ্যতা ও অর্ডারের শর্ত জানতে Hosting Order Page দেখুন অথবা Foxitiguard Support-এ যোগাযোগ করুন।",
+  "related": [
+    "hosting-003",
+    "hosting-001"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A feature is not visible in the panel → confirm whether it is included in your selected package."
+    ],
+    "bn": [
+      "প্যানেলে কোনো ফিচার দেখা না গেলে → আপনার নির্বাচিত প্যাকেজে সেটি অন্তর্ভুক্ত কি না নিশ্চিত করুন।"
+    ]
+  }
+}

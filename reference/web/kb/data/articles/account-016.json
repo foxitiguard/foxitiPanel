@@ -1,0 +1,43 @@
+{
+  "id": "account-016",
+  "category_id": "account",
+  "slug": "update-company-billing-details",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Update company billing details",
+  "title_bn": "প্রতিষ্ঠানের বিলিং তথ্য হালনাগাদ",
+  "summary_en": "Learn which company details to prepare when requesting a correction to the billing profile or invoice information.",
+  "summary_bn": "বিলিং প্রোফাইল বা ইনভয়েসের প্রতিষ্ঠানের তথ্য সংশোধনের অনুরোধে কী কী তথ্য প্রস্তুত রাখবেন তা জানুন।",
+  "keywords_en": [
+    "company billing details",
+    "billing profile",
+    "legal name",
+    "billing address"
+  ],
+  "keywords_bn": [
+    "কোম্পানি বিলিং তথ্য",
+    "বিলিং প্রোফাইল",
+    "আইনি নাম",
+    "বিলিং ঠিকানা"
+  ],
+  "content_en": "## Details to review\nCheck the organization’s legal or registered name, billing address, country, tax or registration identifiers where applicable, and the email address used for billing communication. Use the spelling and format shown in your organization’s official records.\n\n## Request a correction\nContact billing support from an authorized account contact. Include the client or account ID, the affected invoice number if an issued invoice needs review, the exact current value, and the corrected value. Explain whether the correction is for future invoices, the account profile, or a previously issued invoice.\n\n## Supporting documents\nSupport may request reasonable evidence to verify the organization’s details or the requester’s authority. Send only the documents requested and use an official, secure submission channel. Do not include unrelated personal information.\n\n## Important distinction\nChanging a billing profile does not necessarily amend an invoice that has already been issued. Ask support to confirm what can be corrected and whether any formal process applies. Do not assume tax treatment or invoice requirements; consult your accountant for tax advice.",
+  "content_bn": "## যে তথ্যগুলো যাচাই করবেন\nপ্রতিষ্ঠানের আইনি বা নিবন্ধিত নাম, বিলিং ঠিকানা, দেশ, প্রযোজ্য হলে ট্যাক্স বা নিবন্ধন নম্বর এবং বিলিং যোগাযোগের ইমেইল পরীক্ষা করুন। প্রতিষ্ঠানের অফিসিয়াল নথিতে যেভাবে নাম ও ঠিকানা লেখা আছে, সেই বানান ও বিন্যাস ব্যবহার করুন।\n\n## সংশোধনের অনুরোধ\nঅনুমোদিত অ্যাকাউন্ট কন্টাক্টের মাধ্যমে বিলিং সাপোর্টে যোগাযোগ করুন। ক্লায়েন্ট বা অ্যাকাউন্ট আইডি, সংশ্লিষ্ট ইনভয়েস আগে ইস্যু হয়ে থাকলে তার নম্বর, বর্তমানে থাকা সঠিক তথ্য এবং সংশোধিত তথ্য দিন। সংশোধনটি ভবিষ্যতের ইনভয়েস, অ্যাকাউন্ট প্রোফাইল নাকি আগে ইস্যু হওয়া ইনভয়েসের জন্য তা পরিষ্কার করুন।\n\n## সহায়ক নথি\nপ্রতিষ্ঠানের তথ্য বা অনুরোধকারীর অনুমতি যাচাই করতে সাপোর্ট যুক্তিসংগত প্রমাণ চাইতে পারে। শুধু চাওয়া নথি অফিসিয়াল ও নিরাপদ চ্যানেলে পাঠান। অপ্রাসঙ্গিক ব্যক্তিগত তথ্য দেবেন না।\n\n## গুরুত্বপূর্ণ পার্থক্য\nবিলিং প্রোফাইল পরিবর্তন করলেই আগে ইস্যু হওয়া ইনভয়েস স্বয়ংক্রিয়ভাবে সংশোধিত হয় না। কী সংশোধন করা সম্ভব এবং কোনো আনুষ্ঠানিক প্রক্রিয়া আছে কি না সাপোর্টের কাছ থেকে নিশ্চিত করুন। ট্যাক্সের নিয়ম বা ইনভয়েসের আইনগত শর্ত অনুমান করবেন না; কর-সংক্রান্ত পরামর্শের জন্য হিসাবরক্ষকের সঙ্গে কথা বলুন।",
+  "related": [
+    "account-003",
+    "account-004",
+    "account-009"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Confirm that you are using the correct client account and the latest available account information.",
+      "Keep the relevant account ID, service ID, invoice number, or transaction reference ready before contacting support.",
+      "Use an official Foxitiguard support channel and never share passwords, PINs, CVVs, or one-time verification codes."
+    ],
+    "bn": [
+      "সঠিক ক্লায়েন্ট অ্যাকাউন্ট এবং সর্বশেষ অ্যাকাউন্ট তথ্য ব্যবহার করছেন কি না নিশ্চিত করুন।",
+      "সাপোর্টে যোগাযোগের আগে সংশ্লিষ্ট অ্যাকাউন্ট আইডি, সার্ভিস আইডি, ইনভয়েস নম্বর বা ট্রানজেকশন রেফারেন্স প্রস্তুত রাখুন।",
+      "Foxitiguard-এর অফিসিয়াল সাপোর্ট চ্যানেল ব্যবহার করুন এবং পাসওয়ার্ড, PIN, CVV বা একবার ব্যবহারযোগ্য যাচাইকরণ কোড শেয়ার করবেন না।"
+    ]
+  }
+}

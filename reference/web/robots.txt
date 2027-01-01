@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /includes/
+Disallow: /data/
+Disallow: /whmcs-helper/
+Disallow: /domain-check.php
+Disallow: /domain-sync.php
+Disallow: /pids-sync.php
+Disallow: /subscribe.php
+Disallow: /policy-layout.php
+Disallow: /*?cur=
+
+Sitemap: https://www.foxitiguard.com/sitemap.xml

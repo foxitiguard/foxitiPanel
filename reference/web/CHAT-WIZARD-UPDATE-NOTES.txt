@@ -1,0 +1,26 @@
+FOXITIGUARD CHAT WIZARD UPDATE
+
+Changed files:
+- assets/js/chat-wizard.js: bilingual flow, contact capture once per browser, service selection and free-text questions.
+- assets/css/style.css: contact form and service message cards.
+- includes/footer.php: customer-facing chat subtitle.
+- kb/api-search.php: category-scoped search and selected-language responses.
+- kb/includes/search.php: optional category filter.
+- kb/api-contact.php: validates contact details and emails support@foxitiguard.com.
+
+IMPORTANT DEPLOYMENT REQUIREMENT:
+The contact endpoint uses PHP mail(). The hosting server must have working outbound mail configured. If mail() is disabled or not delivering, configure authenticated SMTP before going live; the browser will show a retry message if the endpoint reports failure.
+
+Contact fields name, email and mobile are mandatory. Marketing consent is optional and unchecked by default. Contact details are stored in browser localStorage after successful submission so closing/reopening the chat does not ask again on that browser. A new browser/device or cleared site data will ask again.
+
+The server stores a protected JSONL lead log under kb/leads/ to prevent duplicate notification by submission token. Apache protection is installed in that directory. Confirm PHP can write to kb/leads/.
+
+TEST CHECKLIST:
+1. Open chat in a fresh browser session; choose Bangla and submit valid contact details.
+2. Verify the notification arrives at support@foxitiguard.com.
+3. Close and reopen chat; the contact form must not reappear.
+4. Select Web Hosting; no article answer should appear until a question is typed.
+5. Ask a hosting question; only hosting-category articles may match.
+6. Switch service only through a future explicit service-change control (not currently exposed).
+7. Repeat in English.
+8. Test mail failure and confirm the form can be resubmitted.

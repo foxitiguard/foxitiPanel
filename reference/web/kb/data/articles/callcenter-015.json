@@ -1,0 +1,42 @@
+{
+  "id": "callcenter-015",
+  "category_id": "callcenter",
+  "slug": "escalate-complex-customer-complaints",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Escalate complex customer complaints effectively",
+  "title_bn": "জটিল গ্রাহক অভিযোগ যথাযথভাবে এসকেলেট করা",
+  "summary_en": "Use a structured hand-off for complaints that cannot be resolved by the first agent, preserving context and clear ownership.",
+  "summary_bn": "প্রথম এজেন্ট সমাধান করতে না পারলে প্রাসঙ্গিক তথ্য ও দায়িত্ব স্পষ্ট রেখে অভিযোগটি সঠিক টিমে পাঠান।",
+  "keywords_en": [
+    "complaint escalation",
+    "complex complaint",
+    "supervisor handoff",
+    "case ownership",
+    "customer resolution"
+  ],
+  "keywords_bn": [
+    "অভিযোগ এসকেলেশন",
+    "জটিল অভিযোগ",
+    "সুপারভাইজারে পাঠানো",
+    "কেসের দায়িত্ব",
+    "গ্রাহক সমাধান"
+  ],
+  "content_en": "## Identify when escalation is needed\nEscalate when the issue is outside the agent’s authority, requires a specialist, involves repeated unresolved contact or presents a security, privacy or service-impact concern. Follow your internal urgent-incident path where applicable.\n\n## Prepare a complete hand-off\nInclude the customer reference, concise issue summary, timeline, steps already attempted, relevant error messages and the specific decision or action requested. Do not include passwords or unnecessary sensitive data.\n\n## Tell the customer what happens next\nExplain that the issue is being referred, identify the next contact channel and give a response estimate only if the receiving team has confirmed one. Do not blame another team or promise an outcome you cannot control.\n\n## Track until ownership is accepted\nConfirm that the receiving team has the case and record the hand-off. If no acknowledgement arrives within your internal process, follow up with the escalation owner.",
+  "content_bn": "## কখন এসকেলেট করবেন বুঝুন\nসমস্যাটি এজেন্টের সিদ্ধান্তের ক্ষমতার বাইরে হলে, বিশেষজ্ঞের প্রয়োজন হলে, একই সমস্যা বারবার অমীমাংসিত থাকলে অথবা নিরাপত্তা, গোপনীয়তা বা সেবায় প্রভাবের ঝুঁকি থাকলে এসকেলেট করুন। প্রযোজ্য ক্ষেত্রে প্রতিষ্ঠানের জরুরি ইনসিডেন্ট প্রক্রিয়া অনুসরণ করুন।\n\n## সম্পূর্ণ তথ্যসহ হস্তান্তর\nগ্রাহক রেফারেন্স, সংক্ষিপ্ত সমস্যা বিবরণ, ঘটনার সময়ক্রম, ইতিমধ্যে নেওয়া পদক্ষেপ, প্রাসঙ্গিক এরর এবং কী সিদ্ধান্ত বা কাজ প্রয়োজন তা যুক্ত করুন। পাসওয়ার্ড বা অপ্রয়োজনীয় সংবেদনশীল তথ্য দেবেন না।\n\n## গ্রাহককে পরবর্তী ধাপ জানান\nসমস্যাটি সংশ্লিষ্ট টিমে পাঠানো হচ্ছে তা ব্যাখ্যা করুন, পরবর্তী যোগাযোগের মাধ্যম জানান এবং গ্রহণকারী টিম নিশ্চিত করলেই কেবল উত্তর দেওয়ার সময়সীমা দিন। অন্য টিমকে দোষ দেবেন না বা নিজের নিয়ন্ত্রণের বাইরে থাকা ফলাফলের প্রতিশ্রুতি দেবেন না।\n\n## দায়িত্ব গ্রহণ নিশ্চিত হওয়া পর্যন্ত অনুসরণ\nগ্রহণকারী টিম কেসটি পেয়েছে কি না নিশ্চিত করে হস্তান্তর নথিভুক্ত করুন। প্রতিষ্ঠানের নির্ধারিত প্রক্রিয়ায় স্বীকৃতি না এলে এসকেলেশন দায়িত্বপ্রাপ্ত ব্যক্তির সঙ্গে যোগাযোগ করুন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

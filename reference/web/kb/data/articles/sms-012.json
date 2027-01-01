@@ -1,0 +1,40 @@
+{
+  "id": "sms-012",
+  "category_id": "sms",
+  "slug": "troubleshoot-sms-api-errors",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Troubleshooting common Bulk SMS API errors",
+  "title_bn": "বাল্ক এসএমএস API-এর সাধারণ ত্রুটি সমাধান",
+  "summary_en": "Diagnose authentication, validation, balance, rate-limit and server-response errors without exposing credentials.",
+  "summary_bn": "ক্রেডেনশিয়াল প্রকাশ না করে অথেনটিকেশন, ভ্যালিডেশন, ব্যালেন্স, রেট-লিমিট ও সার্ভার রেসপন্সের সমস্যা শনাক্ত করুন।",
+  "keywords_en": [
+    "API error",
+    "authentication failed",
+    "invalid parameter",
+    "rate limit"
+  ],
+  "keywords_bn": [
+    "এপিআই এরর",
+    "অথেনটিকেশন ব্যর্থ",
+    "ভুল প্যারামিটার",
+    "রেট লিমিট"
+  ],
+  "content_en": "## Authentication errors\nConfirm that the credential is active, copied without extra spaces and sent in the documented header or field. If a key may have been exposed, request rotation and update the application securely. Never include the full key in a support ticket.\n\n## Validation errors\nCompare the request with the current API specification. Check required fields, phone-number format, sender ID, message encoding and parameter names. A successful HTTP connection does not mean the request data is valid.\n\n## Balance and rate limits\nCheck available SMS credit and any account-level sending limits. If the API reports throttling, follow the documented retry interval and reduce request frequency. Do not repeatedly resend the same request without checking whether it was already accepted.\n\n## What to send support\nProvide the timestamp with timezone, endpoint path, HTTP status, sanitized response body and a request reference. Remove API keys, passwords and full recipient lists.",
+  "content_bn": "## অথেনটিকেশন ত্রুটি\nক্রেডেনশিয়াল সক্রিয় কি না, কপি করার সময় অতিরিক্ত স্পেস যুক্ত হয়েছে কি না এবং ডকুমেন্টেশনে নির্ধারিত Header বা Field-এ পাঠানো হচ্ছে কি না যাচাই করুন। Key ফাঁস হওয়ার আশঙ্কা থাকলে নতুন Key নিয়ে অ্যাপ্লিকেশন নিরাপদভাবে আপডেট করুন। সাপোর্ট টিকিটে সম্পূর্ণ Key দেবেন না।\n\n## ভ্যালিডেশন ত্রুটি\nরিকোয়েস্ট বর্তমান API Specification-এর সঙ্গে মিলিয়ে দেখুন। Required Field, ফোন নম্বরের ফরম্যাট, Sender ID, Message Encoding এবং Parameter Name পরীক্ষা করুন। HTTP Connection সফল হলেই Request Data সঠিক—এমন নয়।\n\n## ব্যালেন্স ও রেট লিমিট\nSMS Credit এবং অ্যাকাউন্টের Sending Limit পরীক্ষা করুন। Throttling দেখালে ডকুমেন্টেশনের Retry Interval মেনে রিকোয়েস্টের হার কমান। আগের রিকোয়েস্ট Accepted হয়েছিল কি না না দেখে একই রিকোয়েস্ট বারবার পাঠাবেন না।\n\n## সাপোর্টে যা দেবেন\nTimezone-সহ সময়, Endpoint Path, HTTP Status, সংবেদনশীল তথ্য বাদ দেওয়া Response Body এবং Request Reference দিন। API Key, Password ও সম্পূর্ণ Recipient List সরিয়ে দিন।",
+  "related": [
+    "sms-011",
+    "sms-009"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

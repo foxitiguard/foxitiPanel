@@ -1,0 +1,11 @@
+FOXITIGUARD — WHMCS INVOICE / PAYMENT DISCLOSURE
+================================================
+
+বাংলা:
+Foxitiguard Technologies Bangladesh একটি একক মালিকানাধীন (Sole Proprietorship) প্রতিষ্ঠান এবং মূল নিবন্ধিত প্রতিষ্ঠান ও মার্চেন্ট/পেমেন্ট গ্রহণকারী পরিচয়। আপনার ব্যাংক স্টেটমেন্ট, পেমেন্ট গেটওয়ে বা রিফান্ড রেকর্ডে Foxitiguard Technologies Bangladesh নামটি দেখা যেতে পারে। পেমেন্টের আগে ইনভয়েস নম্বর, সেবা, পরিমাণ ও মার্চেন্ট পরিচয় যাচাই করুন।
+
+English:
+Foxitiguard Technologies Bangladesh is a sole proprietorship and the principal registered entity and merchant/payment-collection identity. This merchant name may appear on your bank statement, payment gateway record or refund record. Before payment, verify the invoice number, service, amount and merchant identity.
+
+IMPLEMENTATION NOTE:
+This file is copy for the WHMCS invoice PDF/footer and checkout/payment instructions. The WHMCS installation and gateway descriptor are external to this website ZIP and have not been modified. Confirm the exact licensed business name and legal wording with the relevant adviser before publishing.

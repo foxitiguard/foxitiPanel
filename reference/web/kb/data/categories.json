@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "updated": "2026-12-07",
+  "categories": [
+    {
+      "id": "hosting",
+      "slug": "web-hosting-domain",
+      "name_en": "Web Hosting & Domain",
+      "name_bn": "ওয়েব হোস্টিং ও ডোমেইন",
+      "desc_en": "Shared hosting, VPS, domain registration, DNS and email accounts.",
+      "desc_bn": "শেয়ার্ড হোস্টিং, VPS, ডোমেইন রেজিস্ট্রেশন, DNS এবং ইমেইল অ্যাকাউন্ট।",
+      "icon": "hosting",
+      "article_count": 10
+    },
+    {
+      "id": "pbx",
+      "slug": "cloud-pbx-voip",
+      "name_en": "Cloud PBX & VoIP",
+      "name_bn": "ক্লাউড PBX ও VoIP",
+      "desc_en": "Cloud phone system, extensions, IVR, call channels and softphone.",
+      "desc_bn": "ক্লাউড ফোন সিস্টেম, এক্সটেনশন, IVR, কল চ্যানেল এবং সফটফোন।",
+      "icon": "pbx",
+      "article_count": 10
+    },
+    {
+      "id": "did",
+      "slug": "business-ip-number",
+      "name_en": "Business IP Number & DID",
+      "name_bn": "বিজনেস IP নাম্বার ও DID",
+      "desc_en": "Professional IP numbers, DID connectivity and number management.",
+      "desc_bn": "প্রফেশনাল IP নাম্বার, DID সংযোগ এবং নাম্বার ব্যবস্থাপনা।",
+      "icon": "number",
+      "article_count": 10
+    },
+    {
+      "id": "callcenter",
+      "slug": "call-center",
+      "name_en": "Call Center Solutions",
+      "name_bn": "কল সেন্টার সলিউশন",
+      "desc_en": "Inbound and outbound call center setup, queues and agent tools.",
+      "desc_bn": "ইনবাউন্ড ও আউটবাউন্ড কল সেন্টার সেটআপ, কিউ এবং এজেন্ট টুলস।",
+      "icon": "callcenter",
+      "article_count": 10
+    },
+    {
+      "id": "security",
+      "slug": "cybersecurity",
+      "name_en": "Cybersecurity",
+      "name_bn": "সাইবারসিকিউরিটি",
+      "desc_en": "DDoS protection, WAF, server hardening, SIP security and backups.",
+      "desc_bn": "DDoS প্রটেকশন, WAF, সার্ভার হার্ডেনিং, SIP সিকিউরিটি এবং ব্যাকআপ।",
+      "icon": "security",
+      "article_count": 10
+    },
+    {
+      "id": "sms",
+      "slug": "bulk-sms",
+      "name_en": "Bulk SMS",
+      "name_bn": "বাল্ক এসএমএস",
+      "desc_en": "OTP, alerts, promotional messaging and SMS credit management.",
+      "desc_bn": "OTP, অ্যালার্ট, প্রমোশনাল মেসেজিং এবং SMS ক্রেডিট ব্যবস্থাপনা।",
+      "icon": "sms",
+      "article_count": 10
+    },
+    {
+      "id": "account",
+      "slug": "account-billing",
+      "name_en": "Account, Billing & Portal",
+      "name_bn": "অ্যাকাউন্ট, বিলিং ও পোর্টাল",
+      "desc_en": "Client portal login, invoices, payments, renewals and tickets.",
+      "desc_bn": "ক্লায়েন্ট পোর্টাল লগইন, ইনভয়েস, পেমেন্ট, নবায়ন এবং টিকিট।",
+      "icon": "dashboard",
+      "article_count": 10
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sms-002",
+  "category_id": "sms",
+  "slug": "sms-delivery-reports-and-balance",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Checking SMS balance and delivery reports",
+  "title_bn": "SMS ব্যালেন্স এবং ডেলিভারি রিপোর্ট চেক করা",
+  "summary_en": "Where to view remaining credit, message history and basic reasons for failed delivery.",
+  "summary_bn": "অবশিষ্ট ক্রেডিট, মেসেজ হিস্ট্রি এবং ব্যর্থ ডেলিভারির সাধারণ কারণ কোথায় দেখবেন।",
+  "keywords_en": ["sms balance", "delivery report", "failed sms", "sms history", "credit remaining"],
+  "keywords_bn": ["এসএমএস ব্যালেন্স", "ডেলিভারি রিপোর্ট", "ফেইলড এসএমএস", "এসএমএস হিস্ট্রি", "ক্রেডিট অবশিষ্ট"],
+  "content_en": "## Balance\nLog in to the client portal and open the Bulk SMS product. Remaining credit is shown on the dashboard.\n\n## History and reports\nMost portals provide a message log with status (submitted, delivered, failed). Export options may be available for larger volumes.\n\n## Common failure reasons\n- Invalid or inactive mobile number\n- Operator filtering or DND\n- Insufficient credit at send time\n- Unapproved sender ID\n\n## Top-up\nWhen credit is low, purchase additional credit from the same store page. Credits from different orders are usually combined automatically.",
+  "content_bn": "## ব্যালেন্স\nক্লায়েন্ট পোর্টালে লগইন করে Bulk SMS প্রোডাক্ট খুলুন। ড্যাশবোর্ডে অবশিষ্ট ক্রেডিট দেখা যায়।\n\n## হিস্ট্রি ও রিপোর্ট\nঅধিকাংশ পোর্টালে মেসেজ লগ থাকে যেখানে স্ট্যাটাস (সাবমিটেড, ডেলিভার্ড, ফেইলড) দেখা যায়। বড় ভলিউমের জন্য এক্সপোর্ট অপশন থাকতে পারে।\n\n## ব্যর্থতার সাধারণ কারণ\n- অবৈধ বা ইনঅ্যাক্টিভ মোবাইল নাম্বার\n- অপারেটর ফিল্টারিং বা DND\n- পাঠানোর সময় অপর্যাপ্ত ক্রেডিট\n- অনুমোদিত নয় এমন Sender ID\n\n## টপ-আপ\nক্রেডিট কম হলে একই স্টোর পেজ থেকে অতিরিক্ত ক্রেডিট কিনুন। আলাদা অর্ডারের ক্রেডিট সাধারণত স্বয়ংক্রিয়ভাবে যোগ হয়।",
+  "related": ["sms-001", "account-002"],
+  "troubleshooting": {
+    "en": ["Balance not updating after payment → wait a few minutes and refresh; if still wrong, open a ticket with the invoice number.", "All messages failing to one operator → report to support with sample numbers and timestamps."],
+    "bn": ["পেমেন্টের পর ব্যালেন্স আপডেট হচ্ছে না → কয়েক মিনিট অপেক্ষা করে রিফ্রেশ করুন; তারপরও ভুল থাকলে ইনভয়েস নম্বরসহ টিকিট খুলুন।", "এক অপারেটরে সব মেসেজ ফেইল → নমুনা নাম্বার ও সময়সহ সাপোর্টে রিপোর্ট করুন।"]
+  }
+}

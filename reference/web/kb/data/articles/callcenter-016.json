@@ -1,0 +1,42 @@
+{
+  "id": "callcenter-016",
+  "category_id": "callcenter",
+  "slug": "define-call-center-supervisor-responsibilities",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Define call-center supervisor responsibilities",
+  "title_bn": "কল সেন্টার সুপারভাইজারের দায়িত্ব নির্ধারণ",
+  "summary_en": "Clarify supervisory duties and access boundaries so daily operations remain accountable and customer information stays protected.",
+  "summary_bn": "দৈনন্দিন কার্যক্রমের জবাবদিহি ও গ্রাহকের তথ্যের সুরক্ষা নিশ্চিত করতে সুপারভাইজারের দায়িত্ব এবং অ্যাক্সেসের সীমা স্পষ্ট করুন।",
+  "keywords_en": [
+    "call center supervisor",
+    "supervisor responsibilities",
+    "team oversight",
+    "access permissions",
+    "shift management"
+  ],
+  "keywords_bn": [
+    "কল সেন্টার সুপারভাইজার",
+    "সুপারভাইজারের দায়িত্ব",
+    "টিম তদারকি",
+    "অ্যাক্সেস অনুমতি",
+    "শিফট পরিচালনা"
+  ],
+  "content_en": "## Set operational responsibilities\nDefine who manages shift readiness, workload distribution, escalations, coaching and operational hand-offs. Make clear which decisions require a manager or service owner.\n\n## Apply least-privilege access\nGive supervisors only the system permissions needed for their role. Access to recordings, customer records, exports and configuration changes should be separately controlled where the platform allows it.\n\n## Establish a daily routine\nUse a short shift checklist: confirm staffing, review unresolved escalations, identify service notices, check hand-over notes and assign follow-up owners. Record significant operational decisions.\n\n## Protect fairness and privacy\nUse consistent criteria when reviewing agent work. Avoid sharing recordings or customer details in informal channels, and follow approved procedures for coaching, complaints and staff access changes.",
+  "content_bn": "## কার্যক্রমের দায়িত্ব নির্ধারণ\nশিফট প্রস্তুতি, কাজ বণ্টন, এসকেলেশন, কোচিং এবং অপারেশনাল হ্যান্ডওভার কে পরিচালনা করবেন তা নির্ধারণ করুন। কোন সিদ্ধান্তের জন্য ম্যানেজার বা সার্ভিস ওনারের অনুমোদন প্রয়োজন তা স্পষ্ট করুন।\n\n## প্রয়োজনসীমিত অ্যাক্সেস দিন\nসুপারভাইজারকে তার কাজের জন্য প্রয়োজনীয় সিস্টেম অনুমতিই দিন। প্ল্যাটফর্মে সুবিধা থাকলে রেকর্ডিং, গ্রাহক রেকর্ড, ডেটা এক্সপোর্ট এবং কনফিগারেশন পরিবর্তনের অনুমতি আলাদাভাবে নিয়ন্ত্রণ করুন।\n\n## দৈনিক রুটিন তৈরি\nসংক্ষিপ্ত শিফট চেকলিস্ট ব্যবহার করুন: জনবল নিশ্চিত করা, অমীমাংসিত এসকেলেশন দেখা, সার্ভিস নোটিশ জানা, হ্যান্ডওভার নোট পড়া এবং ফলোআপের দায়িত্ব দেওয়া। গুরুত্বপূর্ণ অপারেশনাল সিদ্ধান্ত নথিভুক্ত করুন।\n\n## ন্যায্যতা ও গোপনীয়তা রক্ষা\nএজেন্টের কাজ পর্যালোচনায় একই মানদণ্ড ব্যবহার করুন। অনানুষ্ঠানিক মাধ্যমে রেকর্ডিং বা গ্রাহকের তথ্য শেয়ার করবেন না। কোচিং, অভিযোগ ও কর্মীদের অ্যাক্সেস পরিবর্তনে অনুমোদিত পদ্ধতি অনুসরণ করুন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

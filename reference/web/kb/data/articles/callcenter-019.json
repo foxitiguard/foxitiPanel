@@ -1,0 +1,42 @@
+{
+  "id": "callcenter-019",
+  "category_id": "callcenter",
+  "slug": "prepare-call-center-business-continuity",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Prepare a call-center business continuity plan",
+  "title_bn": "কল সেন্টারের কার্যক্রম সচল রাখার ধারাবাহিকতা পরিকল্পনা",
+  "summary_en": "Plan how the team will communicate and prioritize essential calls during connectivity, power, staffing or platform disruptions.",
+  "summary_bn": "ইন্টারনেট, বিদ্যুৎ, জনবল বা প্ল্যাটফর্মে বিঘ্ন ঘটলে জরুরি কল কীভাবে পরিচালনা ও যোগাযোগ বজায় থাকবে তা পরিকল্পনা করুন।",
+  "keywords_en": [
+    "business continuity",
+    "call center outage",
+    "fallback procedure",
+    "disaster recovery",
+    "service disruption"
+  ],
+  "keywords_bn": [
+    "ব্যবসায়িক ধারাবাহিকতা",
+    "কল সেন্টার বিভ্রাট",
+    "বিকল্প পদ্ধতি",
+    "দুর্যোগ পুনরুদ্ধার",
+    "সেবা বিঘ্ন"
+  ],
+  "content_en": "## Identify likely disruptions\nConsider internet or power loss, unavailable agents, office access problems and a telephony or CRM outage. Identify which customer services and call types are most time-critical.\n\n## Define approved fallback steps\nDocument who declares an incident, how staff are notified and which approved alternate contact or routing methods may be used. Do not assume that a particular failover feature or alternate number is included; confirm availability with the service provider.\n\n## Protect data and customer trust\nUse approved devices and secure networks. Do not move customer lists or recordings to personal accounts or unapproved messaging groups. If calls cannot be answered, publish a clear customer notice through an authorized channel.\n\n## Test and update the plan\nRun a short exercise, record gaps and assign owners for fixes. Review the plan after major system changes, staffing changes or an actual disruption.",
+  "content_bn": "## সম্ভাব্য বিঘ্ন চিহ্নিত করুন\nইন্টারনেট বা বিদ্যুৎ বন্ধ, এজেন্ট অনুপস্থিতি, অফিসে প্রবেশের সমস্যা এবং টেলিফোনি বা CRM অচল হওয়ার বিষয় বিবেচনা করুন। কোন গ্রাহকসেবা ও কলের ধরন সবচেয়ে জরুরি তা নির্ধারণ করুন।\n\n## অনুমোদিত বিকল্প পদ্ধতি নির্ধারণ\nকে ইনসিডেন্ট ঘোষণা করবেন, কর্মীদের কীভাবে জানানো হবে এবং কোন অনুমোদিত বিকল্প যোগাযোগ বা রাউটিং পদ্ধতি ব্যবহার করা যাবে তা লিখুন। নির্দিষ্ট ফেইলওভার সুবিধা বা বিকল্প নম্বর অন্তর্ভুক্ত আছে ধরে নেবেন না; সেবা প্রদানকারীর কাছ থেকে প্রাপ্যতা নিশ্চিত করুন।\n\n## তথ্য ও গ্রাহকের আস্থা রক্ষা\nঅনুমোদিত ডিভাইস ও নিরাপদ নেটওয়ার্ক ব্যবহার করুন। গ্রাহকের তালিকা বা রেকর্ডিং ব্যক্তিগত অ্যাকাউন্ট বা অননুমোদিত মেসেজিং গ্রুপে স্থানান্তর করবেন না। কল গ্রহণ সম্ভব না হলে অনুমোদিত মাধ্যমে গ্রাহককে স্পষ্ট নোটিশ দিন।\n\n## পরিকল্পনা পরীক্ষা ও হালনাগাদ\nসংক্ষিপ্ত মহড়া চালান, ঘাটতি লিখুন এবং সংশোধনের দায়িত্ব দিন। বড় সিস্টেম পরিবর্তন, জনবল পরিবর্তন বা বাস্তব বিঘ্নের পর পরিকল্পনা পর্যালোচনা করুন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "hosting-019",
+  "category_id": "hosting",
+  "slug": "troubleshoot-website-500-503-errors",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Troubleshoot HTTP 500 and 503 Website Errors",
+  "title_bn": "ওয়েবসাইটের HTTP 500 ও 503 Error সমাধানের প্রাথমিক ধাপ",
+  "summary_en": "Identify common causes of HTTP 500 and 503 errors and collect useful diagnostics.",
+  "summary_bn": "HTTP 500 ও 503 Error-এর সাধারণ কারণ শনাক্ত এবং প্রয়োজনীয় Diagnostic তথ্য সংগ্রহ করুন।",
+  "keywords_en": [
+    "HTTP 500",
+    "HTTP 503",
+    "internal server error",
+    "service unavailable",
+    "website error log"
+  ],
+  "keywords_bn": [
+    "HTTP 500",
+    "HTTP 503",
+    "Internal Server Error",
+    "Service Unavailable",
+    "Website Error Log"
+  ],
+  "content_en": "## What these errors mean\nHTTP 500 is a general server-side error: the request reached the server, but it could not complete successfully. HTTP 503 means the service is temporarily unable to handle the request. The status code alone does not identify the exact cause.\n\n## First checks\n1. Test the site from another browser or network and note the exact URL and time.\n2. Check whether the issue affects the whole site or only one page or action.\n3. Review the application and hosting error logs around the failure time.\n4. If a recent plugin, theme, code or configuration change preceded the issue, identify that change and prepare a safe rollback.\n5. Check available resource indicators and whether a maintenance or service notice has been published.\n\n## Common causes\nA 500 error may be associated with application exceptions, invalid configuration, incompatible PHP code, missing files or incorrect permissions. A 503 may occur during maintenance, temporary overload, exhausted resource limits or an unavailable upstream service. These are possibilities, not a diagnosis.\n\n## Avoid making the incident worse\nDo not repeatedly refresh a resource-intensive operation, delete logs, change many settings at once or disable security controls without evidence. Preserve the relevant log entries and backups.\n\n## Contact support with useful details\nSend the domain, exact URL, HTTP status, time and timezone, whether the issue is consistent, recent changes and a sanitized error-log excerpt. Do not include passwords, API keys, session cookies or customer data. If the site is business-critical, state the impact and whether a safe rollback is available.",
+  "content_bn": "## এই Error দুটির অর্থ\nHTTP 500 হলো সাধারণ Server-side Error—Request Server-এ পৌঁছেছে, কিন্তু Server সফলভাবে সম্পন্ন করতে পারেনি। HTTP 503 বোঝায় Service সাময়িকভাবে Request Handle করতে পারছে না। শুধু Status Code দেখে নির্দিষ্ট কারণ নিশ্চিত করা যায় না।\n\n## প্রথমে যা পরীক্ষা করবেন\n১. অন্য Browser বা Network থেকে Site Test করুন এবং সঠিক URL ও সময় লিখে রাখুন।\n২. পুরো Site নাকি শুধু একটি Page/Action আক্রান্ত তা দেখুন।\n৩. সমস্যার সময়ের কাছাকাছি Application ও Hosting Error Log পরীক্ষা করুন।\n৪. সাম্প্রতিক Plugin, Theme, Code বা Configuration Change-এর পর সমস্যা শুরু হলে সেটি শনাক্ত করে নিরাপদ Rollback প্রস্তুত করুন।\n৫. পাওয়া গেলে Resource Indicator এবং Maintenance/Service Notice পরীক্ষা করুন।\n\n## সাধারণ সম্ভাব্য কারণ\n500 Error-এর সঙ্গে Application Exception, ভুল Configuration, PHP Code-এর অসামঞ্জস্য, File অনুপস্থিতি বা Permission সমস্যা যুক্ত থাকতে পারে। Maintenance, সাময়িক Overload, Resource Limit শেষ হওয়া অথবা Upstream Service বন্ধ থাকলে 503 হতে পারে। এগুলো সম্ভাব্য কারণ, নিশ্চিত Diagnosis নয়।\n\n## সমস্যা আরও না বাড়ানোর উপায়\nResource-intensive Operation বারবার Refresh করবেন না, Log Delete করবেন না, একসঙ্গে অনেক Setting পরিবর্তন করবেন না এবং প্রমাণ ছাড়া Security Control বন্ধ করবেন না। প্রাসঙ্গিক Log ও Backup সংরক্ষণ করুন।\n\n## Support-এ যে তথ্য দেবেন\nDomain, সঠিক URL, HTTP Status, সময় ও Timezone, সমস্যা নিয়মিত হচ্ছে কি না, সাম্প্রতিক পরিবর্তন এবং Sensitive তথ্য বাদ দেওয়া Error Log দিন। Password, API Key, Session Cookie বা Customer Data দেবেন না। ব্যবসার জন্য জরুরি Site হলে প্রভাব এবং নিরাপদ Rollback সম্ভব কি না জানান।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

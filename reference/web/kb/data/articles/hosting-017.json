@@ -1,0 +1,40 @@
+{
+  "id": "hosting-017",
+  "category_id": "hosting",
+  "slug": "website-file-permissions-security",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Set Safe Website File and Folder Permissions",
+  "title_bn": "ওয়েবসাইটের ফাইল ও ফোল্ডারের নিরাপদ Permission নির্ধারণ",
+  "summary_en": "Understand file permissions and avoid insecure writable website directories.",
+  "summary_bn": "File Permission বুঝুন এবং ওয়েবসাইটের Directory অযথা Writable রাখা থেকে বিরত থাকুন।",
+  "keywords_en": [
+    "file permissions",
+    "chmod",
+    "website security",
+    "writable directory",
+    "403 forbidden"
+  ],
+  "keywords_bn": [
+    "File Permission",
+    "chmod",
+    "ওয়েবসাইট নিরাপত্তা",
+    "Writable Directory",
+    "403 Forbidden"
+  ],
+  "content_en": "## What permissions control\nFile and folder permissions determine which users or processes can read, write or execute website resources. Incorrect permissions may expose sensitive files or prevent an application from working.\n\n## Use least privilege\nGrant only the access required by the application. Avoid setting every file and folder to fully writable permissions such as 777. Configuration files containing database credentials should not be publicly downloadable and should have restrictive access appropriate to the hosting environment.\n\nA common starting point on many Unix-like hosting systems is 644 for ordinary files and 755 for directories, but this is not universal. Some applications need specific writable cache, upload or session directories. Follow the application and hosting provider’s documented requirements rather than applying one value everywhere.\n\n## Safe change procedure\n1. Back up the affected files and record their current permissions.\n2. Identify the exact file or directory reported by the application or error log.\n3. Change only that path and grant the minimum required access.\n4. Test the relevant page, upload or application function.\n5. Revert the change if it creates new exposure or does not solve the problem.\n\n## Troubleshooting 403 or write errors\nA 403 response may result from permissions, ownership, access rules, missing index files or security policy—not just one permission number. A failed upload may also be caused by quota or ownership. Share the exact path and error with support, but remove private filenames or credentials where necessary. Do not recursively change permissions across the whole account without guidance.",
+  "content_bn": "## Permission কী নিয়ন্ত্রণ করে\nFile ও Folder Permission নির্ধারণ করে কোন User বা Process Website Resource Read, Write অথবা Execute করতে পারবে। ভুল Permission দিলে Sensitive File প্রকাশ পেতে পারে অথবা Application কাজ বন্ধ করতে পারে।\n\n## প্রয়োজনীয় সর্বনিম্ন Access দিন\nApplication যতটুকু Access চায়, শুধু ততটুকুই দিন। সব File ও Folder-এ 777-এর মতো সম্পূর্ণ Writable Permission দেবেন না। Database Credential থাকা Configuration File Publicly Download করা যাবে না এবং Hosting Environment অনুযায়ী সীমিত Access থাকতে হবে।\n\nঅনেক Unix-ভিত্তিক Hosting System-এ সাধারণ File-এর জন্য 644 এবং Directory-এর জন্য 755 একটি প্রচলিত প্রাথমিক মান; তবে এটি সর্বত্র প্রযোজ্য নয়। কিছু Application-এর নির্দিষ্ট Cache, Upload বা Session Directory Writable হওয়া প্রয়োজন। সব জায়গায় একই মান না দিয়ে Application ও Hosting Provider-এর নির্দেশনা অনুসরণ করুন।\n\n## নিরাপদে Permission পরিবর্তন\n১. সংশ্লিষ্ট File Backup নিন এবং বর্তমান Permission লিখে রাখুন।\n২. Application বা Error Log-এ উল্লেখ করা নির্দিষ্ট File/Directory শনাক্ত করুন।\n৩. শুধু সেই Path পরিবর্তন করে সর্বনিম্ন প্রয়োজনীয় Access দিন।\n৪. সংশ্লিষ্ট Page, Upload বা Application Function পরীক্ষা করুন।\n৫. নতুন Security Risk তৈরি হলে বা সমস্যা না মিটলে পরিবর্তন ফিরিয়ে নিন।\n\n## 403 বা Write Error হলে\n403 Error শুধু Permission Number-এর কারণে হয় না; Ownership, Access Rule, Index File অনুপস্থিতি বা Security Policy-ও কারণ হতে পারে। Upload ব্যর্থ হলে Quota বা Ownership সমস্যা হতে পারে। Support-এ সঠিক Path ও Error দিন; প্রয়োজন না হলে ব্যক্তিগত File Name বা Credential প্রকাশ করবেন না। নির্দেশনা ছাড়া পুরো Account-এর Permission Recursiveভাবে পরিবর্তন করবেন না।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

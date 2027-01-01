@@ -1,0 +1,44 @@
+{
+  "id": "did-011",
+  "category_id": "did",
+  "slug": "understand-did-number-formats-and-international-dialing",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Understand DID number formats and international dialing",
+  "title_bn": "DID নাম্বারের ফরম্যাট ও আন্তর্জাতিক ডায়ালিং বুঝুন",
+  "summary_en": "Explains country codes, area codes and consistent number formatting when documenting or sharing a business DID.",
+  "summary_bn": "বিজনেস DID সংরক্ষণ বা শেয়ার করার সময় কান্ট্রি কোড, এরিয়া কোড ও সঠিক নাম্বার ফরম্যাট ব্যবহারের নির্দেশনা।",
+  "keywords_en": [
+    "DID number format",
+    "E.164",
+    "country code",
+    "area code",
+    "international dialing",
+    "number formatting"
+  ],
+  "keywords_bn": [
+    "DID নাম্বার ফরম্যাট",
+    "E.164",
+    "কান্ট্রি কোড",
+    "এরিয়া কোড",
+    "আন্তর্জাতিক ডায়ালিং",
+    "নাম্বার লেখা"
+  ],
+  "content_en": "## Use the complete international format\nWhen recording a DID for configuration, support or business documents, use the full international format where possible: a plus sign, country calling code and national number. The exact format depends on the country’s numbering plan.\n\n## Avoid ambiguous local formats\nA local number may be interpreted differently outside its home area. Do not remove digits or add prefixes based on guesswork. Confirm the correct format with the number provider or the destination country’s numbering guidance.\n\n## Keep formats consistent\nUse one agreed format in contact lists, CRM records, call-routing instructions and support requests. If a form rejects the number, record the exact validation message and ask support to confirm the expected format.\n\n## Before sharing the number\nCheck that the published number matches the assigned DID and that any country or area-code information is accurate.",
+  "content_bn": "## পূর্ণ আন্তর্জাতিক ফরম্যাট ব্যবহার করুন\nDID নাম্বার কনফিগারেশন, সাপোর্ট বা ব্যবসায়িক নথিতে সংরক্ষণের সময় সম্ভব হলে পূর্ণ আন্তর্জাতিক ফরম্যাট ব্যবহার করুন: প্লাস চিহ্ন, দেশের কলিং কোড এবং জাতীয় নাম্বার। সঠিক ফরম্যাট সংশ্লিষ্ট দেশের নাম্বারিং পরিকল্পনার ওপর নির্ভর করে।\n\n## অনুমান করে স্থানীয় ফরম্যাট বদলাবেন না\nনিজ দেশের স্থানীয় ফরম্যাট অন্য দেশ থেকে ডায়াল করলে ভিন্নভাবে ব্যাখ্যা হতে পারে। অনুমান করে কোনো ডিজিট বাদ দেবেন না বা প্রিফিক্স যোগ করবেন না। সঠিক ফরম্যাট নাম্বার প্রদানকারীর কাছে নিশ্চিত করুন।\n\n## সব জায়গায় একই ফরম্যাট রাখুন\nকন্টাক্ট লিস্ট, CRM, কল রাউটিং নির্দেশনা এবং সাপোর্ট অনুরোধে একই ফরম্যাট ব্যবহার করুন। কোনো ফর্ম নাম্বার গ্রহণ না করলে সঠিক validation message সংরক্ষণ করে সাপোর্টের কাছে প্রত্যাশিত ফরম্যাট জেনে নিন।\n\n## নাম্বার প্রকাশের আগে\nপ্রকাশিত নাম্বারটি বরাদ্দকৃত DID-এর সঙ্গে মেলে এবং দেশের কোড বা এরিয়া কোড সঠিক আছে কি না যাচাই করুন।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

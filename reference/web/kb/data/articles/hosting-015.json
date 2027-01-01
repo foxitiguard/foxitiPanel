@@ -1,0 +1,38 @@
+{
+  "id": "hosting-015",
+  "category_id": "hosting",
+  "slug": "choose-and-test-php-version",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Choose and Test a Compatible PHP Version",
+  "title_bn": "সামঞ্জস্যপূর্ণ PHP Version নির্বাচন ও পরীক্ষা",
+  "summary_en": "Check application compatibility before changing the PHP version used by a website.",
+  "summary_bn": "ওয়েবসাইটের PHP Version পরিবর্তনের আগে Application Compatibility যাচাই করুন।",
+  "keywords_en": [
+    "PHP version",
+    "change PHP version",
+    "PHP compatibility",
+    "PHP extensions"
+  ],
+  "keywords_bn": [
+    "PHP Version",
+    "PHP পরিবর্তন",
+    "PHP Compatibility",
+    "PHP Extension"
+  ],
+  "content_en": "## Why PHP compatibility matters\nA website’s code, themes and plugins may require particular PHP versions or extensions. Changing the runtime can improve compatibility with maintained software, but an unsupported version can cause warnings, blank pages or fatal errors.\n\n## Check before switching\n1. Read the application and plugin vendor requirements.\n2. Check the currently installed PHP version and required extensions.\n3. Review recent error logs and note the current setting.\n4. Take a complete file and database backup.\n5. If possible, test the change on a staging copy before production.\n\n## Change and verify\nUse the hosting control panel’s PHP selector if your service exposes one. Select only a version supported by both the application and hosting environment. After changing it, test the homepage, admin login, forms, uploads, payment flow and scheduled tasks. Review logs for deprecation notices and fatal errors.\n\n## If the site fails\nIf the website becomes unavailable, use the panel to return to the previous supported version if that option is available. Restore from backup only if needed and avoid repeatedly switching versions without reviewing the error. Contact support with the domain, previous and new PHP versions, timestamp and sanitized error log.\n\nDo not assume every PHP extension or version is available on every plan; confirm current availability with the service documentation or support.",
+  "content_bn": "## PHP Compatibility কেন জরুরি\nWebsite-এর Code, Theme এবং Plugin নির্দিষ্ট PHP Version বা Extension দাবি করতে পারে। Runtime পরিবর্তন করলে Updated Software-এর সঙ্গে Compatibility বাড়তে পারে; তবে Unsupported Version ব্যবহার করলে Warning, Blank Page বা Fatal Error হতে পারে।\n\n## Version পরিবর্তনের আগে\n১. Application ও Plugin Vendor-এর Requirement পড়ুন।\n২. বর্তমানে ব্যবহৃত PHP Version এবং প্রয়োজনীয় Extension যাচাই করুন।\n৩. সাম্প্রতিক Error Log দেখুন এবং বর্তমান Setting লিখে রাখুন।\n৪. File ও Database-এর পূর্ণ Backup নিন।\n৫. সম্ভব হলে Production-এর আগে Staging Copy-তে পরীক্ষা করুন।\n\n## পরিবর্তন ও যাচাই\nHosting Control Panel-এ PHP Selector থাকলে সেটি ব্যবহার করুন। Application এবং Hosting Environment—দুটির সমর্থিত Version নির্বাচন করুন। পরিবর্তনের পর Homepage, Admin Login, Form, Upload, Payment Flow এবং Scheduled Task পরীক্ষা করুন। Deprecation Notice ও Fatal Error-এর জন্য Log দেখুন।\n\n## সাইট কাজ না করলে\nWebsite বন্ধ হয়ে গেলে Panel-এ আগের Supported Version-এ ফেরার সুবিধা থাকলে সেটি ব্যবহার করুন। প্রয়োজন না হলে Backup Restore করবেন না এবং Error না দেখে বারবার Version পরিবর্তন করবেন না। Domain, আগের ও নতুন PHP Version, পরিবর্তনের সময় এবং Sensitive তথ্য বাদ দেওয়া Error Log দিয়ে Support-এ যোগাযোগ করুন।\n\nসব Hosting Plan-এ সব PHP Extension বা Version পাওয়া যাবে—এমন ধরে নেবেন না। বর্তমান সুবিধা Documentation বা Support থেকে নিশ্চিত করুন।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

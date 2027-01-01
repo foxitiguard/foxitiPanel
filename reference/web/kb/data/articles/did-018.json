@@ -1,0 +1,42 @@
+{
+  "id": "did-018",
+  "category_id": "did",
+  "slug": "understand-emergency-calling-limitations-for-business-dids",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Understand emergency-calling limitations for business DIDs",
+  "title_bn": "বিজনেস DID-এর জরুরি কল সংক্রান্ত সীমাবদ্ধতা বুঝুন",
+  "summary_en": "A safety-focused explanation that emergency calling availability and location handling must be confirmed for the specific DID service and jurisdiction.",
+  "summary_bn": "নির্দিষ্ট DID সার্ভিস ও দেশের নিয়ম অনুযায়ী জরুরি কলের সুবিধা এবং অবস্থান শনাক্তকরণ নিশ্চিত করার নিরাপত্তামূলক নির্দেশনা।",
+  "keywords_en": [
+    "emergency calling",
+    "DID limitations",
+    "VoIP emergency service",
+    "location information",
+    "telephony safety"
+  ],
+  "keywords_bn": [
+    "জরুরি কল",
+    "DID সীমাবদ্ধতা",
+    "VoIP জরুরি সেবা",
+    "অবস্থানের তথ্য",
+    "টেলিফোনি নিরাপত্তা"
+  ],
+  "content_en": "## Do not assume emergency calling is supported\nA business DID or internet-based voice service may not provide emergency calling in the same way as a traditional local telephone line. Availability, routing and location handling depend on the provider, service design and local regulations.\n\n## Confirm the arrangement before relying on it\nAsk the provider in writing whether emergency calls are supported for your specific number and where calls would be routed. Confirm what registered service address or location information is required and how changes must be reported.\n\n## Maintain an alternative\nKeep an appropriate locally available emergency-calling method and make sure staff know how to use it. Do not use test calls to emergency services unless the relevant authority and provider explicitly arrange a test.\n\n## Communicate limitations\nDocument the confirmed limitations for employees and remote users. Recheck the arrangement when the service, office location or applicable rules change.",
+  "content_bn": "## জরুরি কল সুবিধা আছে ধরে নেবেন না\nবিজনেস DID বা ইন্টারনেটভিত্তিক ভয়েস সার্ভিস প্রচলিত স্থানীয় টেলিফোন লাইনের মতো জরুরি কল সুবিধা নাও দিতে পারে। সুবিধা, কল রাউটিং এবং অবস্থান শনাক্তকরণ প্রদানকারী, সার্ভিসের নকশা ও স্থানীয় আইনের ওপর নির্ভর করে।\n\n## নির্ভর করার আগে ব্যবস্থা নিশ্চিত করুন\nআপনার নির্দিষ্ট নাম্বারে জরুরি কল সমর্থিত কি না এবং কল কোথায় রাউট হবে তা প্রদানকারীর কাছে লিখিতভাবে জেনে নিন। নিবন্ধিত সার্ভিস ঠিকানা বা অবস্থানের কী তথ্য প্রয়োজন এবং পরিবর্তন কীভাবে জানাতে হবে তা নিশ্চিত করুন।\n\n## বিকল্প ব্যবস্থা রাখুন\nস্থানীয়ভাবে গ্রহণযোগ্য একটি বিকল্প জরুরি কল পদ্ধতি রাখুন এবং কর্মীদের সেটি ব্যবহারের নিয়ম জানান। সংশ্লিষ্ট কর্তৃপক্ষ ও প্রদানকারী স্পষ্টভাবে পরীক্ষার ব্যবস্থা না করলে জরুরি সেবায় টেস্ট কল করবেন না।\n\n## সীমাবদ্ধতা সবাইকে জানান\nকর্মী ও রিমোট ব্যবহারকারীদের জন্য নিশ্চিত সীমাবদ্ধতা লিখে রাখুন। সার্ভিস, অফিসের অবস্থান বা প্রযোজ্য নিয়ম পরিবর্তন হলে ব্যবস্থাটি আবার যাচাই করুন।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

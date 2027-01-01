@@ -1,0 +1,42 @@
+{
+  "id": "did-020",
+  "category_id": "did",
+  "slug": "retire-an-unused-did-safely-when-a-business-no-longer-needs-it",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Retire an unused DID safely when a business no longer needs it",
+  "title_bn": "ব্যবসায় আর প্রয়োজন না হলে অব্যবহৃত DID নিরাপদে বন্ধের প্রস্তুতি",
+  "summary_en": "A checklist for reviewing dependencies, customer communications and confirmation before requesting disconnection of an unused DID.",
+  "summary_bn": "অব্যবহৃত DID বন্ধের অনুরোধের আগে নির্ভরশীলতা, গ্রাহককে জানানো এবং চূড়ান্ত নিশ্চিতকরণের চেকলিস্ট।",
+  "keywords_en": [
+    "retire DID",
+    "unused number",
+    "number disconnection",
+    "customer notice",
+    "service dependencies"
+  ],
+  "keywords_bn": [
+    "DID বন্ধ",
+    "অব্যবহৃত নাম্বার",
+    "নাম্বার বিচ্ছিন্ন",
+    "গ্রাহককে জানানো",
+    "সার্ভিস নির্ভরশীলতা"
+  ],
+  "content_en": "## Find every place the DID is used\nReview websites, advertisements, email signatures, printed materials, customer records, CRM entries and third-party listings. Identify integrations or workflows that may still depend on calls to this number.\n\n## Plan customer communication\nIf customers still use the number, publish an alternative contact method before requesting disconnection. Allow time for printed materials and external listings to be updated.\n\n## Check account and service dependencies\nConfirm whether the DID is linked to a PBX route, queue, IVR, campaign or another service. Ask support about the applicable notice period, final charges and whether the number can be recovered after disconnection. Do not assume it can be restored.\n\n## Request and verify closure\nSubmit the request through an authorized account contact and retain the confirmation. After the confirmed disconnection date, check that internal records and public contact details no longer direct customers to the retired number.",
+  "content_bn": "## DID কোথায় কোথায় ব্যবহার হচ্ছে খুঁজে বের করুন\nওয়েবসাইট, বিজ্ঞাপন, ইমেইল সিগনেচার, মুদ্রিত প্রচারসামগ্রী, গ্রাহক রেকর্ড, CRM এবং তৃতীয় পক্ষের তালিকা পরীক্ষা করুন। এই নাম্বারের ওপর নির্ভরশীল কোনো ইন্টিগ্রেশন বা কাজের ধাপ আছে কি না শনাক্ত করুন।\n\n## গ্রাহককে জানানোর পরিকল্পনা করুন\nগ্রাহকরা এখনও নাম্বারটি ব্যবহার করলে বিচ্ছিন্ন করার অনুরোধের আগে বিকল্প যোগাযোগ পদ্ধতি প্রকাশ করুন। মুদ্রিত উপকরণ ও বাইরের তালিকা আপডেট করার জন্য যথেষ্ট সময় রাখুন।\n\n## অ্যাকাউন্ট ও সার্ভিসের নির্ভরশীলতা যাচাই করুন\nDID কোনো PBX রুট, কিউ, IVR, ক্যাম্পেইন বা অন্য সার্ভিসের সঙ্গে যুক্ত কি না নিশ্চিত করুন। প্রযোজ্য নোটিশ সময়, চূড়ান্ত চার্জ এবং বিচ্ছিন্ন হওয়ার পর নাম্বার পুনরুদ্ধার করা যাবে কি না সাপোর্টকে জিজ্ঞাসা করুন। পুনরায় চালু করা যাবে ধরে নেবেন না।\n\n## বন্ধের অনুরোধ ও নিশ্চিতকরণ সংরক্ষণ করুন\nঅনুমোদিত অ্যাকাউন্ট যোগাযোগ ব্যক্তির মাধ্যমে অনুরোধ জমা দিন এবং কনফার্মেশন সংরক্ষণ করুন। নিশ্চিত বিচ্ছিন্নতার তারিখের পর অভ্যন্তরীণ রেকর্ড ও পাবলিক যোগাযোগের তথ্য পরীক্ষা করুন, যাতে গ্রাহকরা বন্ধ নাম্বারে নির্দেশিত না হন।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

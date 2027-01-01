@@ -1,0 +1,42 @@
+{
+  "id": "hosting-016",
+  "category_id": "hosting",
+  "slug": "hosting-email-deliverability-basics",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Improve Email Delivery from Your Hosting Domain",
+  "title_bn": "হোস্টিং ডোমেইন থেকে ইমেইল ডেলিভারি উন্নত করুন",
+  "summary_en": "Review sender authentication, mailbox reputation and common reasons hosting email may not arrive.",
+  "summary_bn": "Sender Authentication, Mailbox Reputation এবং Hosting Email না পৌঁছানোর সাধারণ কারণ যাচাই করুন।",
+  "keywords_en": [
+    "hosting email",
+    "email deliverability",
+    "SPF",
+    "DKIM",
+    "DMARC",
+    "mail not received"
+  ],
+  "keywords_bn": [
+    "হোস্টিং ইমেইল",
+    "ইমেইল ডেলিভারি",
+    "SPF",
+    "DKIM",
+    "DMARC",
+    "মেইল পৌঁছায় না"
+  ],
+  "content_en": "## Delivery is more than mailbox creation\nCreating a mailbox does not guarantee that every recipient will accept its messages. Delivery depends on correct DNS authentication, sender reputation, recipient filtering, message content and server policy.\n\n## Authentication records\n- **SPF** identifies which sending systems are authorized for a domain. Publish one correctly maintained SPF record; multiple conflicting SPF records can cause lookup failures.\n- **DKIM** adds a cryptographic signature to outgoing messages when supported and configured by the mail service.\n- **DMARC** tells receiving systems how to handle messages that fail alignment checks and provides reporting options. Start with a monitoring policy before enforcing stricter handling, after reviewing legitimate senders.\n\nUse the exact record values supplied by the mail service. Do not copy generic DNS values from an unrelated provider.\n\n## Good sending practices\nUse a valid From address, accurate subject and expected content. Send only to people who expect your messages. Remove invalid addresses and honor unsubscribe requests for applicable bulk communications. Avoid sudden high-volume sending from a new domain or mailbox.\n\n## Troubleshooting\nCheck spam/junk folders, mailbox quota, recipient address spelling and any bounce message. A bounce code can help identify whether the issue is a rejected recipient, authentication failure, policy block or temporary server problem. Test with more than one recipient provider.\n\nIf the issue continues, provide support with the sending address, recipient provider, time sent and the complete bounce text with private content redacted. Never share mailbox passwords.",
+  "content_bn": "## Email Delivery শুধু Mailbox তৈরির ওপর নির্ভর করে না\nMailbox তৈরি করলেই সব Recipient-এর কাছে Email পৌঁছাবে—এমন নিশ্চয়তা নেই। DNS Authentication, Sender Reputation, Recipient Filtering, Message Content এবং Server Policy-এর ওপর Delivery নির্ভর করে।\n\n## Authentication Record\n- **SPF:** কোন Sending System Domain-এর হয়ে Email পাঠাতে পারবে তা নির্ধারণ করে। সঠিকভাবে রক্ষণাবেক্ষণ করা একটি SPF Record রাখুন; একাধিক পরস্পরবিরোধী SPF Record Lookup Error তৈরি করতে পারে।\n- **DKIM:** Mail Service সমর্থন ও Configure করলে Outgoing Email-এ Cryptographic Signature যোগ করে।\n- **DMARC:** SPF/DKIM Alignment ব্যর্থ হলে Receiving System কী করবে এবং Report কীভাবে দেবে তা নির্ধারণ করে। বৈধ Sender যাচাই করে প্রথমে Monitoring Policy দিয়ে শুরু করুন; পরে প্রয়োজন হলে কঠোর Policy দিন।\n\nMail Service যে Record Value দিয়েছে সেটিই ব্যবহার করুন। অন্য Provider-এর Generic DNS Value কপি করবেন না।\n\n## ভালো Sending Practice\nসঠিক From Address, প্রাসঙ্গিক Subject এবং প্রত্যাশিত Content ব্যবহার করুন। যারা Email পাওয়ার সম্মতি দিয়েছেন বা প্রত্যাশা করেন তাদেরই পাঠান। Invalid Address বাদ দিন এবং প্রযোজ্য Bulk Communication-এ Unsubscribe Request মানুন। নতুন Domain বা Mailbox থেকে হঠাৎ অনেক Email পাঠাবেন না।\n\n## সমস্যা সমাধান\nSpam/Junk Folder, Mailbox Quota, Recipient Address-এর বানান এবং Bounce Message পরীক্ষা করুন। Bounce Code থেকে Recipient Rejection, Authentication Failure, Policy Block অথবা সাময়িক Server Problem বোঝা যেতে পারে। একাধিক Email Provider-এ Test করুন।\n\nসমস্যা চলতে থাকলে Sending Address, Recipient Provider, পাঠানোর সময় এবং ব্যক্তিগত Content মুছে দেওয়া সম্পূর্ণ Bounce Text Support-এ দিন। Mailbox Password শেয়ার করবেন না।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "pbx-002",
+  "category_id": "pbx",
+  "slug": "ivr-and-call-queue-setup",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Setting up IVR menus and call queues",
+  "title_bn": "IVR মেনু এবং কল কিউ সেটআপ করা",
+  "summary_en": "Create auto-attendant menus and queues so callers can reach the right department or wait for an available agent.",
+  "summary_bn": "অটো-অ্যাটেনডেন্ট মেনু এবং কিউ তৈরি করে কলারকে সঠিক ডিপার্টমেন্টে পাঠান বা এজেন্ট ফ্রি হওয়া পর্যন্ত অপেক্ষা করান।",
+  "keywords_en": ["IVR", "auto attendant", "call queue", "ring group", "pbx menu", "department routing"],
+  "keywords_bn": ["আইভিআর", "অটো অ্যাটেনডেন্ট", "কল কিউ", "রিং গ্রুপ", "পিবিএক্স মেনু", "ডিপার্টমেন্ট রাউটিং"],
+  "content_en": "## IVR (Auto Attendant)\nIn the PBX panel create an IVR. Upload or record a greeting. Map digits (1, 2, 3…) to extensions, ring groups or other IVRs. Set a timeout action if the caller does not press a key.\n\n## Call queues\nCreate a queue and add agent extensions as members. Choose ring strategy (ring all, longest idle, round-robin). Optionally enable hold music and position announcements.\n\n## Ring groups\nFor simple simultaneous ringing of several extensions without queue features, use a ring group.\n\n## Test thoroughly\nCall the main number from an external phone and walk through every menu option and queue path before going live.",
+  "content_bn": "## IVR (অটো অ্যাটেনডেন্ট)\nPBX প্যানেলে একটি IVR তৈরি করুন। গ্রিটিং আপলোড বা রেকর্ড করুন। ডিজিট (১, ২, ৩…) এক্সটেনশন, রিং গ্রুপ বা অন্য IVR-এ ম্যাপ করুন। কলার কোনো কী না চাপলে টাইমআউট অ্যাকশন সেট করুন।\n\n## কল কিউ\nএকটি কিউ তৈরি করে এজেন্ট এক্সটেনশনগুলো মেম্বার হিসেবে যোগ করুন। রিং স্ট্র্যাটেজি বেছে নিন (ring all, longest idle, round-robin)। হোল্ড মিউজিক এবং পজিশন অ্যানাউন্সমেন্ট চালু করতে পারেন।\n\n## রিং গ্রুপ\nকিউ ফিচার ছাড়াই কয়েকটি এক্সটেনশনে একসাথে রিং করাতে চাইলে রিং গ্রুপ ব্যবহার করুন।\n\n## ভালোভাবে টেস্ট করুন\nএকটি এক্সটার্নাল ফোন থেকে মেইন নাম্বারে কল করে লাইভ করার আগে প্রতিটি মেনু অপশন এবং কিউ পাথ চেক করুন।",
+  "related": ["pbx-001", "callcenter-001"],
+  "troubleshooting": {
+    "en": ["IVR greeting not playing → check audio file format (usually WAV) and that the IVR is assigned to the inbound route.", "Callers stuck in queue → ensure at least one agent is logged in and available.", "Wrong department reached → re-check digit-to-destination mapping in the IVR."],
+    "bn": ["IVR গ্রিটিং বাজছে না → অডিও ফাইল ফরম্যাট (সাধারণত WAV) এবং ইনবাউন্ড রুটে IVR অ্যাসাইন আছে কিনা দেখুন।", "কলার কিউতে আটকে আছে → অন্তত একজন এজেন্ট লগইন ও অ্যাভেইলেবল আছে কিনা নিশ্চিত করুন।", "ভুল ডিপার্টমেন্টে যাচ্ছে → IVR-এ ডিজিট-টু-ডেস্টিনেশন ম্যাপিং আবার চেক করুন।"]
+  }
+}

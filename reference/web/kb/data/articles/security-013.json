@@ -1,0 +1,42 @@
+{
+  "id": "security-013",
+  "category_id": "security",
+  "slug": "protect-api-keys-and-application-secrets",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Protect API keys and application secrets",
+  "title_bn": "API Key ও অ্যাপ্লিকেশন সিক্রেট সুরক্ষিত রাখা",
+  "summary_en": "Keep API credentials, tokens and private configuration values out of public code and logs.",
+  "summary_bn": "API ক্রেডেনশিয়াল, টোকেন ও গোপন কনফিগারেশন পাবলিক কোড ও লগের বাইরে রাখুন।",
+  "keywords_en": [
+    "API key",
+    "secret",
+    "token",
+    "environment variables",
+    "credentials"
+  ],
+  "keywords_bn": [
+    "API Key",
+    "সিক্রেট",
+    "টোকেন",
+    "এনভায়রনমেন্ট ভ্যারিয়েবল",
+    "ক্রেডেনশিয়াল"
+  ],
+  "content_en": "## Keep secrets out of source code\nDo not hard-code API keys, database passwords, signing secrets or private tokens in public repositories, browser-side JavaScript or downloadable files. Use the application's supported secret store or protected environment configuration.\n\n## Limit and rotate credentials\nCreate separate credentials for development, testing and production where possible. Grant only the required scopes and restrict allowed origins or IP addresses when the provider supports it. Rotate a key after suspected exposure, staff departure or an access-policy change.\n\n## Check deployment and logs\nEnsure secrets are not included in error messages, debug output, backups shared publicly or source-control history. Mask sensitive values in support tickets and screenshots.\n\n## If a key is exposed\nRevoke or disable the exposed key at its issuing service, create a replacement, update dependent applications and review usage logs for unexpected activity. Deleting the key from the latest code alone does not invalidate a leaked credential.",
+  "content_bn": "## সোর্স কোডে সিক্রেট রাখবেন না\nপাবলিক রিপোজিটরি, ব্রাউজারের JavaScript বা ডাউনলোডযোগ্য ফাইলে API Key, ডেটাবেস পাসওয়ার্ড, সাইনিং সিক্রেট বা প্রাইভেট টোকেন সরাসরি লিখবেন না। অ্যাপ্লিকেশনের সমর্থিত সিক্রেট স্টোর বা সুরক্ষিত এনভায়রনমেন্ট কনফিগারেশন ব্যবহার করুন।\n\n## ক্রেডেনশিয়াল সীমিত ও পরিবর্তন করুন\nসম্ভব হলে ডেভেলপমেন্ট, টেস্টিং ও প্রোডাকশনের জন্য আলাদা ক্রেডেনশিয়াল তৈরি করুন। প্রয়োজনীয় Scope-ই দিন এবং সেবাদাতা সমর্থন করলে অনুমোদিত Origin বা IP সীমিত করুন। সিক্রেট ফাঁসের সন্দেহ, কর্মী বিদায় বা অ্যাক্সেস নীতি পরিবর্তনের পর Key পরিবর্তন করুন।\n\n## ডিপ্লয়মেন্ট ও লগ পরীক্ষা\nএরর মেসেজ, Debug Output, প্রকাশ্য ব্যাকআপ বা সোর্স-কন্ট্রোল ইতিহাসে সিক্রেট চলে যাচ্ছে কি না নিশ্চিত করুন। সাপোর্ট টিকিট ও স্ক্রিনশটে সংবেদনশীল মান ঢেকে দিন।\n\n## Key ফাঁস হলে\nযে সেবা Key ইস্যু করেছে সেখানে সেটি বাতিল করুন, নতুন Key তৈরি করুন, নির্ভরশীল অ্যাপ্লিকেশন আপডেট করুন এবং অস্বাভাবিক ব্যবহারের জন্য লগ পরীক্ষা করুন। শুধু সর্বশেষ কোড থেকে Key মুছে ফেললে ফাঁস হওয়া Key অকার্যকর হয় না।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

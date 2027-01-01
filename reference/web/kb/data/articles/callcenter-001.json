@@ -1,0 +1,21 @@
+{
+  "id": "callcenter-001",
+  "category_id": "callcenter",
+  "slug": "call-center-basic-setup",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Basic call center setup with Foxitiguard",
+  "title_bn": "Foxitiguard দিয়ে বেসিক কল সেন্টার সেটআপ",
+  "summary_en": "Outline of the components needed for a small inbound or outbound calling team using Cloud PBX and DID.",
+  "summary_bn": "ক্লাউড PBX এবং DID ব্যবহার করে ছোট ইনবাউন্ড বা আউটবাউন্ড কলিং টিমের জন্য প্রয়োজনীয় উপাদান।",
+  "keywords_en": ["call center setup", "inbound team", "outbound dialing", "agents", "queue", "call center pbx"],
+  "keywords_bn": ["কল সেন্টার সেটআপ", "ইনবাউন্ড টিম", "আউটবাউন্ড ডায়ালিং", "এজেন্ট", "কিউ", "কল সেন্টার পিবিএক্স"],
+  "content_en": "## Core components\n1. Cloud PBX plan with enough extensions and channels\n2. One or more Business IP Numbers (DIDs)\n3. IVR and/or queues for routing\n4. Softphones or headsets for agents\n5. Optional call recording (available on higher plans)\n\n## Typical inbound flow\nCustomer dials DID → IVR greets → caller chooses department → queue → available agent answers.\n\n## Outbound notes\nAgents use their softphone to dial out. Ensure talk-time or calling credit is sufficient. Follow local regulations for outbound campaigns.\n\n## Training agents\nGive each agent their extension credentials, a short softphone guide and the queue login procedure if required.",
+  "content_bn": "## মূল উপাদান\n1. পর্যাপ্ত এক্সটেনশন ও চ্যানেলসহ Cloud PBX প্ল্যান\n2. এক বা একাধিক Business IP নাম্বার (DID)\n3. রাউটিংয়ের জন্য IVR এবং/অথবা কিউ\n4. এজেন্টদের জন্য সফটফোন বা হেডসেট\n5. অপশনাল কল রেকর্ডিং (উচ্চতর প্ল্যানে)\n\n## সাধারণ ইনবাউন্ড ফ্লো\nগ্রাহক DID ডায়াল করে → IVR গ্রিটিং → কলার ডিপার্টমেন্ট বেছে নেয় → কিউ → ফ্রি এজেন্ট উত্তর দেয়।\n\n## আউটবাউন্ড নোট\nএজেন্ট সফটফোন দিয়ে আউটবাউন্ড কল করে। টক-টাইম বা কলিং ক্রেডিট যথেষ্ট আছে কিনা দেখুন। আউটবাউন্ড ক্যাম্পেইনের জন্য স্থানীয় নিয়ম মেনে চলুন।\n\n## এজেন্ট ট্রেনিং\nপ্রতিটি এজেন্টকে এক্সটেনশন ক্রেডেনশিয়াল, সংক্ষিপ্ত সফটফোন গাইড এবং প্রয়োজন হলে কিউ লগইন পদ্ধতি দিন।",
+  "related": ["callcenter-002", "pbx-002"],
+  "troubleshooting": {
+    "en": ["Agents hear no ring → confirm they are logged into the queue and the softphone is registered.", "Too many abandoned calls → increase agents or review queue timeout and messaging."],
+    "bn": ["এজেন্টদের রিং শোনা যাচ্ছে না → তারা কিউতে লগইন আছে এবং সফটফোন রেজিস্টার্ড কিনা নিশ্চিত করুন।", "অনেক অ্যাবান্ডন্ড কল → এজেন্ট সংখ্যা বাড়ান বা কিউ টাইমআউট ও মেসেজিং পর্যালোচনা করুন।"]
+  }
+}

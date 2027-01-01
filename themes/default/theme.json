@@ -1,0 +1,13 @@
+{
+    "name": "Default Theme",
+    "version": "1.0.0",
+    "author": "FoxitiPortal",
+    "description": "Default FoxitiPortal theme with red/black branding",
+    "layouts": {
+        "app": "layouts/app.php"
+    },
+    "assets": {
+        "css": ["assets/css/main.css"],
+        "js": ["assets/js/main.js"]
+    }
+}

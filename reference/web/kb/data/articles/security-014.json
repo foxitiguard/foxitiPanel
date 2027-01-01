@@ -1,0 +1,42 @@
+{
+  "id": "security-014",
+  "category_id": "security",
+  "slug": "spf-dkim-dmarc-email-domain-security",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Improve email domain protection with SPF DKIM and DMARC",
+  "title_bn": "SPF, DKIM ও DMARC দিয়ে ইমেইল ডোমেইন সুরক্ষা",
+  "summary_en": "Understand sender authentication records that help receiving systems assess whether email is authorized.",
+  "summary_bn": "প্রেরিত ইমেইল অনুমোদিত কি না গ্রহণকারী সিস্টেমকে বুঝতে সাহায্যকারী অথেনটিকেশন রেকর্ড সম্পর্কে জানুন।",
+  "keywords_en": [
+    "SPF",
+    "DKIM",
+    "DMARC",
+    "email spoofing",
+    "DNS records"
+  ],
+  "keywords_bn": [
+    "SPF",
+    "DKIM",
+    "DMARC",
+    "ইমেইল স্পুফিং",
+    "DNS রেকর্ড"
+  ],
+  "content_en": "## Understand the three controls\nSPF identifies mail servers authorized to send for a domain. DKIM adds a cryptographic signature that receiving systems can verify. DMARC tells receivers how to handle messages that fail alignment checks and can provide reports. These controls work together but do not guarantee inbox placement.\n\n## Plan before changing DNS\nInventory every legitimate sender, including website forms, helpdesk platforms, marketing tools and transactional mail services. Obtain the exact DNS values from each provider. Publish one correctly consolidated SPF record; multiple SPF records for the same hostname can cause evaluation errors.\n\n## Deploy in stages\nEnable DKIM for each sender that supports it. Start DMARC with a monitoring policy, review aggregate reports and identify legitimate sources that fail alignment. Tighten enforcement only after validating all senders.\n\n## Troubleshoot carefully\nDNS changes may take time to propagate. Check the authoritative DNS zone and message headers. Do not copy record values from an unrelated domain or publish a strict policy before mapping all mail sources.",
+  "content_bn": "## তিনটি নিয়ন্ত্রণ বুঝে নিন\nSPF নির্ধারণ করে কোন মেইল সার্ভার ডোমেইনের পক্ষ থেকে ইমেইল পাঠাতে পারবে। DKIM ক্রিপ্টোগ্রাফিক স্বাক্ষর যোগ করে, যা গ্রহণকারী সিস্টেম যাচাই করতে পারে। DMARC Alignment পরীক্ষায় ব্যর্থ মেসেজ কীভাবে সামলানো হবে তা জানায় এবং রিপোর্ট দিতে পারে। এগুলো একসঙ্গে কাজ করলেও ইনবক্সে পৌঁছানোর নিশ্চয়তা দেয় না।\n\n## DNS পরিবর্তনের আগে পরিকল্পনা\nওয়েবসাইট ফর্ম, হেল্পডেস্ক, মার্কেটিং টুল ও ট্রানজ্যাকশনাল মেইলসহ সব বৈধ প্রেরকের তালিকা করুন। প্রতিটি সেবাদাতার কাছ থেকে সঠিক DNS মান নিন। একই Hostname-এর জন্য একাধিক SPF Record না রেখে একটি সমন্বিত সঠিক রেকর্ড প্রকাশ করুন।\n\n## ধাপে ধাপে চালু করুন\nসমর্থিত প্রতিটি প্রেরকের জন্য DKIM চালু করুন। প্রথমে পর্যবেক্ষণমূলক DMARC Policy ব্যবহার করুন, Aggregate Report পর্যালোচনা করুন এবং কোন বৈধ উৎস Alignment-এ ব্যর্থ হচ্ছে তা শনাক্ত করুন। সব প্রেরক যাচাইয়ের পরই কঠোর Policy দিন।\n\n## সতর্কভাবে সমস্যা সমাধান\nDNS পরিবর্তন কার্যকর হতে সময় লাগতে পারে। Authoritative DNS Zone ও মেসেজ Header পরীক্ষা করুন। অন্য ডোমেইনের রেকর্ড কপি করবেন না এবং সব মেইল উৎস শনাক্ত করার আগে কঠোর Policy প্রকাশ করবেন না।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

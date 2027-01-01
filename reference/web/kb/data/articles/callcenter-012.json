@@ -1,0 +1,41 @@
+{
+  "id": "callcenter-012",
+  "category_id": "callcenter",
+  "slug": "maintain-customer-interaction-history",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Maintain a useful customer interaction history",
+  "title_bn": "গ্রাহকের যোগাযোগের ইতিহাস সঠিকভাবে সংরক্ষণ",
+  "summary_en": "Create a consistent method for recording previous calls and follow-up context so customers do not need to repeat the same information.",
+  "summary_bn": "আগের কল ও পরবর্তী যোগাযোগের প্রাসঙ্গিক তথ্য একই নিয়মে সংরক্ষণ করুন, যাতে গ্রাহককে বারবার একই কথা বলতে না হয়।",
+  "keywords_en": [
+    "customer interaction history",
+    "call notes",
+    "customer context",
+    "follow-up records",
+    "case history"
+  ],
+  "keywords_bn": [
+    "গ্রাহক যোগাযোগের ইতিহাস",
+    "কল নোট",
+    "গ্রাহকের তথ্য",
+    "ফলোআপ রেকর্ড"
+  ],
+  "content_en": "## Record facts, not assumptions\nAfter an interaction, record the date and time, customer reference, reason for contact, agreed action, owner and expected follow-up date. Separate confirmed facts from an agent’s interpretation.\n\n## Keep notes concise and useful\nUse a consistent format and avoid unnecessary personal details, payment credentials or sensitive information. Never place passwords, full card details or authentication codes in call notes.\n\n## Make ownership clear\nIf another team must act, identify the receiving team and the next action. Keep the request open until the hand-off is acknowledged or the customer has been updated according to your process.\n\n## Review access and retention\nAllow only authorized staff to view customer histories. Follow your organization’s retention policy and applicable privacy requirements when storing or deleting records.",
+  "content_bn": "## অনুমান নয়, তথ্য লিখুন\nপ্রতিটি যোগাযোগের পর তারিখ ও সময়, গ্রাহক রেফারেন্স, যোগাযোগের কারণ, সম্মত পদক্ষেপ, দায়িত্বপ্রাপ্ত ব্যক্তি এবং সম্ভাব্য ফলোআপের তারিখ লিখুন। নিশ্চিত তথ্য ও এজেন্টের ব্যাখ্যা আলাদা রাখুন।\n\n## সংক্ষিপ্ত ও কার্যকর নোট রাখুন\nএকটি নির্দিষ্ট ফরম্যাট অনুসরণ করুন। অপ্রয়োজনীয় ব্যক্তিগত তথ্য, পেমেন্টের গোপন তথ্য বা সংবেদনশীল ডেটা লিখবেন না। পাসওয়ার্ড, সম্পূর্ণ কার্ড নম্বর বা অথেনটিকেশন কোড কখনো কল নোটে রাখবেন না।\n\n## দায়িত্ব স্পষ্ট করুন\nঅন্য টিমের কাজ প্রয়োজন হলে কোন টিম কাজটি নেবে এবং পরবর্তী পদক্ষেপ কী তা উল্লেখ করুন। আপনার প্রক্রিয়া অনুযায়ী দায়িত্ব হস্তান্তর নিশ্চিত হওয়া বা গ্রাহককে আপডেট দেওয়া পর্যন্ত অনুরোধটি খোলা রাখুন।\n\n## অ্যাক্সেস ও সংরক্ষণ পর্যালোচনা\nশুধু অনুমোদিত কর্মীদের গ্রাহকের ইতিহাস দেখার সুযোগ দিন। রেকর্ড সংরক্ষণ বা মুছে ফেলার ক্ষেত্রে প্রতিষ্ঠানের নীতি ও প্রযোজ্য গোপনীয়তা বিধি অনুসরণ করুন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

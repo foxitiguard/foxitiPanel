@@ -1,0 +1,42 @@
+{
+  "id": "pbx-017",
+  "category_id": "pbx",
+  "slug": "cloud-pbx-remote-worker-setup",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Preparing Cloud PBX for remote and hybrid workers",
+  "title_bn": "Remote ও Hybrid কর্মীদের জন্য Cloud PBX প্রস্তুতি",
+  "summary_en": "Plan secure and reliable PBX access for staff working away from the office without exposing credentials or weakening network controls.",
+  "summary_bn": "অফিসের বাইরে কাজ করা কর্মীদের জন্য নিরাপদ ও নির্ভরযোগ্য PBX Access প্রস্তুত করুন; Credential প্রকাশ বা Network Security দুর্বল করবেন না।",
+  "keywords_en": [
+    "remote workers",
+    "hybrid work",
+    "remote extension",
+    "softphone",
+    "security"
+  ],
+  "keywords_bn": [
+    "রিমোট কর্মী",
+    "হাইব্রিড কাজ",
+    "রিমোট এক্সটেনশন",
+    "সফটফোন",
+    "নিরাপত্তা"
+  ],
+  "content_en": "## Confirm supported remote access\nAsk your administrator which remote phone or softphone methods are supported for your service. Obtain configuration details only through approved company channels. Do not expose PBX management interfaces directly to the public internet or reuse personal passwords.\n\n## Prepare the user's environment\nUse a trusted, updated device and a reliable network. Prefer a private network over public Wi-Fi; if company policy requires a VPN or other security control, follow that policy. Use a headset where practical and keep the device operating system and calling application updated.\n\n## Test before relying on the setup\nTest registration, inbound and outbound calls, two-way audio and the expected caller identity. Repeat tests from the location where the employee normally works. Confirm what to do if internet access fails, such as using an approved alternate contact method.\n\n## Protect the account\nUse unique credentials, enable available multi-factor protections and report lost devices or suspected credential exposure promptly. Never send passwords or provisioning secrets in ordinary support messages.",
+  "content_bn": "## সমর্থিত Remote Access নিশ্চিত করুন\nআপনার সার্ভিসে কোন Remote Phone বা Softphone পদ্ধতি সমর্থিত তা Administrator-এর কাছে জেনে নিন। অনুমোদিত Company Channel থেকেই Configuration Details সংগ্রহ করুন। PBX Management Interface সরাসরি Public Internet-এ উন্মুক্ত করবেন না বা ব্যক্তিগত Password পুনরায় ব্যবহার করবেন না।\n\n## ব্যবহারকারীর Environment প্রস্তুত করুন\nবিশ্বস্ত ও আপডেটেড Device এবং নির্ভরযোগ্য Network ব্যবহার করুন। Public Wi-Fi-এর বদলে Private Network অগ্রাধিকার দিন; প্রতিষ্ঠানের Policy-তে VPN বা অন্য Security Control বাধ্যতামূলক হলে তা অনুসরণ করুন। সম্ভব হলে Headset ব্যবহার করুন এবং Device Operating System ও Calling Application আপডেট রাখুন।\n\n## নির্ভর করার আগে পরীক্ষা করুন\nRegistration, Inbound ও Outbound Call, দুই দিকের Audio এবং প্রত্যাশিত Caller Identity পরীক্ষা করুন। কর্মী যে জায়গা থেকে সাধারণত কাজ করেন সেখান থেকেও Test করুন। Internet বন্ধ হলে অনুমোদিত বিকল্প যোগাযোগ পদ্ধতি কী হবে তা নিশ্চিত করুন।\n\n## অ্যাকাউন্ট সুরক্ষিত রাখুন\nপ্রতিটি অ্যাকাউন্টে আলাদা Credential ব্যবহার করুন, উপলভ্য Multi-factor Protection চালু করুন এবং Device হারালে বা Credential ফাঁসের সন্দেহ হলে দ্রুত জানান। সাধারণ Support Message-এ Password বা Provisioning Secret পাঠাবেন না।",
+  "related": [
+    "pbx-001",
+    "pbx-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm that it is included in your current service and enabled for the relevant extension.",
+      "The behavior differs from the documented procedure → record the device, extension, time and exact result, then contact your administrator or support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → আপনার বর্তমান সার্ভিসে এটি অন্তর্ভুক্ত এবং সংশ্লিষ্ট Extension-এর জন্য চালু আছে কি না নিশ্চিত করুন।",
+      "নির্দেশনার সঙ্গে আচরণ মিলছে না → Device, Extension, সময় ও সঠিক ফলাফল লিখে Administrator বা Support-এর সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

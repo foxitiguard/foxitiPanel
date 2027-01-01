@@ -1,0 +1,21 @@
+{
+  "id": "pbx-001",
+  "category_id": "pbx",
+  "slug": "cloud-pbx-getting-started",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Getting started with Cloud PBX",
+  "title_bn": "ক্লাউড PBX শুরু করার গাইড",
+  "summary_en": "How to activate your Cloud PBX plan, create extensions and make your first test call.",
+  "summary_bn": "ক্লাউড PBX প্ল্যান সক্রিয় করা, এক্সটেনশন তৈরি এবং প্রথম টেস্ট কল করার পদ্ধতি।",
+  "keywords_en": ["cloud pbx", "voip setup", "create extension", "softphone", "first call", "pbx activation"],
+  "keywords_bn": ["ক্লাউড পিবিএক্স", "ভয়েপ সেটআপ", "এক্সটেনশন তৈরি", "সফটফোন", "প্রথম কল", "পিবিএক্স সক্রিয়"],
+  "content_en": "## After order activation\nOnce payment is confirmed, your Cloud PBX service appears in the client portal. You receive the main account credentials and the IP/DID number assigned to the plan.\n\n## Create extensions\nLog in to the PBX control panel (link provided in the portal). Create one extension per user or device. Note the extension number, password and server address.\n\n## Configure a softphone or desk phone\nInstall a SIP softphone (or use a hardware IP phone). Enter the server, extension and password. Enable the account and register.\n\n## Test calls\nCall another extension internally first. Then place an outbound call using the provided talk-time or credit. Check call quality and recording (if included in your plan).",
+  "content_bn": "## অর্ডার সক্রিয় হওয়ার পর\nপেমেন্ট নিশ্চিত হলে ক্লায়েন্ট পোর্টালে Cloud PBX সেবা দেখা যাবে। মেইন অ্যাকাউন্ট ক্রেডেনশিয়াল এবং প্ল্যানের সাথে অ্যাসাইন করা IP/DID নাম্বার পাবেন।\n\n## এক্সটেনশন তৈরি\nPBX কন্ট্রোল প্যানেলে (পোর্টালে লিংক দেওয়া থাকে) লগইন করুন। প্রতিটি ইউজার বা ডিভাইসের জন্য এক্সটেনশন তৈরি করুন। এক্সটেনশন নম্বর, পাসওয়ার্ড এবং সার্ভার অ্যাড্রেস নোট রাখুন।\n\n## সফটফোন বা ডেস্ক ফোন কনফিগার\nSIP সফটফোন ইনস্টল করুন (বা হার্ডওয়্যার IP ফোন ব্যবহার করুন)। সার্ভার, এক্সটেনশন ও পাসওয়ার্ড দিন। অ্যাকাউন্ট এনাবল করে রেজিস্টার করুন।\n\n## টেস্ট কল\nপ্রথমে অন্য এক্সটেনশনে ইন্টারনাল কল করুন। তারপর দেওয়া টক-টাইম বা ক্রেডিট দিয়ে আউটবাউন্ড কল করুন। কল কোয়ালিটি এবং রেকর্ডিং (প্ল্যানে থাকলে) চেক করুন।",
+  "related": ["pbx-002", "did-001"],
+  "troubleshooting": {
+    "en": ["Extension not registering → check server address, port, and that the password has no extra spaces.", "No dial tone / cannot call out → verify talk-time balance and that outbound routes are enabled.", "One-way audio → check firewall/NAT settings on the softphone or router."],
+    "bn": ["এক্সটেনশন রেজিস্টার হচ্ছে না → সার্ভার অ্যাড্রেস, পোর্ট এবং পাসওয়ার্ডে অতিরিক্ত স্পেস আছে কিনা দেখুন।", "ডায়াল টোন নেই / আউটবাউন্ড কল যাচ্ছে না → টক-টাইম ব্যালেন্স এবং আউটবাউন্ড রুট এনাবল আছে কিনা যাচাই করুন।", "ওয়ান-ওয়ে অডিও → সফটফোন বা রাউটারের ফায়ারওয়াল/NAT সেটিংস চেক করুন।"]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "account-017",
+  "category_id": "account",
+  "slug": "request-payment-receipt",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Request or locate a payment receipt",
+  "title_bn": "পেমেন্ট রসিদ খুঁজে পাওয়া বা সংগ্রহের অনুরোধ",
+  "summary_en": "Learn how to locate available payment confirmation records and what information to provide if you need assistance.",
+  "summary_bn": "পেমেন্ট নিশ্চিতকরণের রেকর্ড কোথায় খুঁজবেন এবং সহায়তা প্রয়োজন হলে কী তথ্য দেবেন তা জানুন।",
+  "keywords_en": [
+    "payment receipt",
+    "payment confirmation",
+    "receipt copy",
+    "transaction proof"
+  ],
+  "keywords_bn": [
+    "পেমেন্ট রসিদ",
+    "পেমেন্ট নিশ্চিতকরণ",
+    "রসিদের কপি",
+    "লেনদেনের প্রমাণ"
+  ],
+  "content_en": "## Check your available records\nReview the client portal’s invoice or transaction area, your registered email inbox, and the payment provider’s confirmation message. The document available may be an invoice, payment confirmation, or provider-generated receipt; these records are not always interchangeable.\n\n## If you cannot find the record\nContact support with the invoice number, transaction reference, payment date, amount, and the email address associated with the account. State which document you need and whether it is for internal accounting or another purpose.\n\n## Verify the details\nWhen you receive a record, compare its amount, currency, date, transaction reference, and invoice association with your own payment record. If any detail appears incorrect, request a review rather than editing the document yourself.\n\n## Protect financial information\nDo not send full card details, banking passwords, wallet PINs, or one-time codes. Share only the minimum transaction information needed to identify the payment.",
+  "content_bn": "## আপনার কাছে থাকা রেকর্ড পরীক্ষা করুন\nক্লায়েন্ট পোর্টালের ইনভয়েস বা ট্রানজেকশন অংশ, নিবন্ধিত ইমেইল ইনবক্স এবং পেমেন্ট প্রদানকারীর নিশ্চিতকরণ বার্তা দেখুন। পাওয়া নথিটি ইনভয়েস, পেমেন্ট কনফার্মেশন বা প্রদানকারীর তৈরি রসিদ হতে পারে; এগুলো সবসময় একই ধরনের নথি নয়।\n\n## রেকর্ড খুঁজে না পেলে\nইনভয়েস নম্বর, ট্রানজেকশন রেফারেন্স, পেমেন্টের তারিখ, পরিমাণ এবং অ্যাকাউন্টের ইমেইল দিয়ে সাপোর্টে যোগাযোগ করুন। কোন নথিটি প্রয়োজন এবং সেটি অভ্যন্তরীণ হিসাব নাকি অন্য কাজে লাগবে তা জানান।\n\n## তথ্য মিলিয়ে দেখুন\nনথি পাওয়ার পর পরিমাণ, মুদ্রা, তারিখ, ট্রানজেকশন রেফারেন্স এবং সংশ্লিষ্ট ইনভয়েস আপনার পেমেন্ট রেকর্ডের সঙ্গে মিলিয়ে নিন। কোনো তথ্য ভুল মনে হলে নিজে নথি সম্পাদনা না করে যাচাইয়ের অনুরোধ করুন।\n\n## আর্থিক তথ্য সুরক্ষিত রাখুন\nসম্পূর্ণ কার্ডের তথ্য, ব্যাংকিং পাসওয়ার্ড, ওয়ালেট PIN বা একবার ব্যবহারযোগ্য কোড পাঠাবেন না। পেমেন্ট শনাক্ত করার জন্য যতটুকু তথ্য প্রয়োজন শুধু ততটুকুই দিন।",
+  "related": [
+    "account-004",
+    "account-005",
+    "account-007"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Confirm that you are using the correct client account and the latest available account information.",
+      "Keep the relevant account ID, service ID, invoice number, or transaction reference ready before contacting support.",
+      "Use an official Foxitiguard support channel and never share passwords, PINs, CVVs, or one-time verification codes."
+    ],
+    "bn": [
+      "সঠিক ক্লায়েন্ট অ্যাকাউন্ট এবং সর্বশেষ অ্যাকাউন্ট তথ্য ব্যবহার করছেন কি না নিশ্চিত করুন।",
+      "সাপোর্টে যোগাযোগের আগে সংশ্লিষ্ট অ্যাকাউন্ট আইডি, সার্ভিস আইডি, ইনভয়েস নম্বর বা ট্রানজেকশন রেফারেন্স প্রস্তুত রাখুন।",
+      "Foxitiguard-এর অফিসিয়াল সাপোর্ট চ্যানেল ব্যবহার করুন এবং পাসওয়ার্ড, PIN, CVV বা একবার ব্যবহারযোগ্য যাচাইকরণ কোড শেয়ার করবেন না।"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "sms-013",
+  "category_id": "sms",
+  "slug": "schedule-bulk-sms-campaigns",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Schedule Bulk SMS campaigns safely",
+  "title_bn": "নিরাপদভাবে বাল্ক এসএমএস ক্যাম্পেইন শিডিউল করা",
+  "summary_en": "Plan campaign timing, time zones, recipient windows and a small pre-send verification.",
+  "summary_bn": "ক্যাম্পেইনের সময়, টাইমজোন, প্রাপকের উপযুক্ত সময় এবং পাঠানোর আগে ছোট পরিসরে যাচাই পরিকল্পনা করুন।",
+  "keywords_en": [
+    "schedule SMS",
+    "campaign timing",
+    "timezone",
+    "bulk messaging"
+  ],
+  "keywords_bn": [
+    "এসএমএস শিডিউল",
+    "ক্যাম্পেইনের সময়",
+    "টাইমজোন",
+    "বাল্ক মেসেজিং"
+  ],
+  "content_en": "## Choose the correct time\nConfirm the time zone used by the portal or API before scheduling. Convert the intended send time carefully when recipients are in different regions. Avoid sending promotional messages at inappropriate local hours and follow applicable messaging rules.\n\n## Prepare the audience\nUse a current, permission-based recipient list. Remove duplicates, invalid numbers and contacts who have opted out. Separate audiences when message content or permitted sending windows differ.\n\n## Review the schedule\nCheck the campaign date, time, time zone, sender ID, message text, recipient count and estimated credit. If the platform offers a test or preview, use it before scheduling the full campaign.\n\n## Changes and cancellation\nCheck whether a scheduled campaign can be edited or cancelled and note the cutoff time. If the portal does not clearly show the status, contact support before creating a second campaign, to avoid duplicate sends.",
+  "content_bn": "## সঠিক সময় নির্বাচন\nশিডিউল করার আগে পোর্টাল বা API কোন Time Zone ব্যবহার করে তা নিশ্চিত করুন। বিভিন্ন অঞ্চলের প্রাপকদের জন্য সময় নির্ধারণ করলে Time Conversion সতর্কভাবে করুন। অনুপযুক্ত স্থানীয় সময়ে Promotional SMS পাঠাবেন না এবং প্রযোজ্য Messaging Rule অনুসরণ করুন।\n\n## প্রাপকের তালিকা প্রস্তুত\nহালনাগাদ ও সম্মতিপ্রাপ্ত Recipient List ব্যবহার করুন। Duplicate, ভুল নম্বর এবং Opt-out করা Contact বাদ দিন। মেসেজের বিষয় বা অনুমোদিত পাঠানোর সময় আলাদা হলে Audience আলাদা করুন।\n\n## শিডিউল যাচাই\nCampaign Date, Time, Time Zone, Sender ID, Message Text, Recipient Count এবং সম্ভাব্য Credit পরীক্ষা করুন। Platform-এ Test বা Preview থাকলে পুরো ক্যাম্পেইন শিডিউল করার আগে ব্যবহার করুন।\n\n## পরিবর্তন ও বাতিল\nশিডিউল করা ক্যাম্পেইন Edit বা Cancel করা যায় কি না এবং শেষ সময় কখন তা জেনে নিন। পোর্টালে Status স্পষ্ট না হলে দ্বিতীয় ক্যাম্পেইন তৈরি করার আগে সাপোর্টে যোগাযোগ করুন, যাতে একই মেসেজ দুইবার না যায়।",
+  "related": [
+    "sms-004",
+    "sms-007"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

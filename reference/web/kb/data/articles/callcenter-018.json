@@ -1,0 +1,42 @@
+{
+  "id": "callcenter-018",
+  "category_id": "callcenter",
+  "slug": "coach-agents-using-actionable-feedback",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Coach agents with actionable feedback",
+  "title_bn": "কার্যকর ফিডব্যাকের মাধ্যমে এজেন্টদের দক্ষতা উন্নয়ন",
+  "summary_en": "Turn call reviews into specific coaching actions rather than relying only on scores or general comments.",
+  "summary_bn": "শুধু স্কোর বা সাধারণ মন্তব্যের বদলে কল পর্যালোচনাকে নির্দিষ্ট উন্নয়নমূলক পদক্ষেপে রূপান্তর করুন।",
+  "keywords_en": [
+    "agent coaching",
+    "actionable feedback",
+    "call review",
+    "performance improvement",
+    "coaching plan"
+  ],
+  "keywords_bn": [
+    "এজেন্ট কোচিং",
+    "কার্যকর ফিডব্যাক",
+    "কল পর্যালোচনা",
+    "কর্মদক্ষতা উন্নয়ন",
+    "কোচিং পরিকল্পনা"
+  ],
+  "content_en": "## Choose one observable behavior\nBase coaching on a specific example, such as whether the agent confirmed the customer’s request or explained the next step. Avoid vague feedback like “be better” or conclusions based on a single unusual call.\n\n## Explain the impact\nDescribe how the behavior affected customer understanding, accuracy, compliance or call flow. Balance improvement points with practices the agent handled well.\n\n## Agree on a measurable action\nSet one or two realistic actions for the next review period, such as using a confirmation question or summarizing the agreed next step. Provide a script or practice scenario when useful.\n\n## Follow up consistently\nReview a suitable sample after the coaching session and discuss progress privately. Keep coaching notes limited to authorized personnel and follow internal employment and privacy policies.",
+  "content_bn": "## পর্যবেক্ষণযোগ্য একটি আচরণ বেছে নিন\nনির্দিষ্ট উদাহরণের ভিত্তিতে কোচিং দিন—যেমন এজেন্ট গ্রাহকের অনুরোধ নিশ্চিত করেছেন কি না বা পরবর্তী ধাপ ব্যাখ্যা করেছেন কি না। “আরও ভালো হতে হবে” ধরনের অস্পষ্ট মন্তব্য বা একটি অস্বাভাবিক কলের ভিত্তিতে সিদ্ধান্ত এড়িয়ে চলুন।\n\n## প্রভাব ব্যাখ্যা করুন\nআচরণটি গ্রাহকের বোঝাপড়া, তথ্যের নির্ভুলতা, নিয়ম মেনে চলা বা কলের ধারায় কী প্রভাব ফেলেছে তা বলুন। উন্নতির জায়গার পাশাপাশি এজেন্টের ভালো কাজও উল্লেখ করুন।\n\n## পরিমাপযোগ্য পদক্ষেপে একমত হন\nপরবর্তী পর্যালোচনা সময়ের জন্য এক বা দুটি বাস্তবসম্মত পদক্ষেপ ঠিক করুন—যেমন নিশ্চিতকরণমূলক প্রশ্ন করা বা সম্মত পরবর্তী পদক্ষেপের সারাংশ বলা। প্রয়োজন হলে স্ক্রিপ্ট বা অনুশীলনের পরিস্থিতি দিন।\n\n## ধারাবাহিকভাবে ফলোআপ\nকোচিংয়ের পর উপযুক্ত নমুনা কল পর্যালোচনা করুন এবং অগ্রগতি ব্যক্তিগতভাবে আলোচনা করুন। কোচিং নোট শুধু অনুমোদিত ব্যক্তিদের জন্য রাখুন এবং প্রতিষ্ঠানের কর্মী ও গোপনীয়তা নীতি অনুসরণ করুন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "callcenter-013",
+  "category_id": "callcenter",
+  "slug": "standardize-call-disposition-codes",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Standardize call disposition codes",
+  "title_bn": "কলের ফলাফল চিহ্নিত করার কোড একীভূত করা",
+  "summary_en": "Use clear outcome labels after calls to improve follow-up ownership and reporting consistency.",
+  "summary_bn": "কল শেষে স্পষ্ট ফলাফল লেবেল ব্যবহার করে ফলোআপের দায়িত্ব ও রিপোর্টের ধারাবাহিকতা উন্নত করুন।",
+  "keywords_en": [
+    "call disposition",
+    "call outcome",
+    "wrap-up codes",
+    "contact result",
+    "call center reporting"
+  ],
+  "keywords_bn": [
+    "কল ডিসপোজিশন",
+    "কলের ফলাফল",
+    "র‍্যাপ-আপ কোড",
+    "যোগাযোগের ফল",
+    "কল সেন্টার রিপোর্ট"
+  ],
+  "content_en": "## Define a small, clear set\nCreate outcome labels that match real business actions, such as resolved, follow-up required, no answer, wrong contact or escalated. Avoid overlapping labels that agents interpret differently.\n\n## Write definitions and examples\nFor every label, document when it should be used and what action follows. For example, “follow-up required” should include an owner and due date; it should not be used as a generic option for every unfinished call.\n\n## Train and calibrate\nShow agents sample scenarios and ask supervisors to review early usage. If two labels are repeatedly confused, clarify their definitions or consolidate them.\n\n## Use the data carefully\nCompare outcomes over consistent periods and consider call type, operating hours and campaign context. A disposition code alone does not prove service quality or agent performance.",
+  "content_bn": "## অল্প ও স্পষ্ট কোড নির্ধারণ\nবাস্তব কাজের সঙ্গে মেলে এমন ফলাফল লেবেল তৈরি করুন—যেমন সমাধান হয়েছে, ফলোআপ প্রয়োজন, উত্তর পাওয়া যায়নি, ভুল যোগাযোগ বা অন্য টিমে পাঠানো হয়েছে। এজেন্টরা ভিন্নভাবে ব্যাখ্যা করতে পারেন এমন কাছাকাছি লেবেল এড়িয়ে চলুন।\n\n## সংজ্ঞা ও উদাহরণ লিখুন\nপ্রতিটি লেবেল কখন ব্যবহার হবে এবং এরপর কী কাজ করতে হবে তা লিখুন। যেমন, “ফলোআপ প্রয়োজন” নির্বাচন করলে দায়িত্বপ্রাপ্ত ব্যক্তি ও শেষ তারিখ থাকতে হবে; প্রতিটি অসমাপ্ত কলের সাধারণ লেবেল হিসেবে এটি ব্যবহার করা উচিত নয়।\n\n## প্রশিক্ষণ ও সমন্বয়\nএজেন্টদের নমুনা পরিস্থিতি দেখান এবং সুপারভাইজারদের দিয়ে শুরুর দিকের ব্যবহার পর্যালোচনা করান। দুটি লেবেল বারবার গুলিয়ে ফেললে সংজ্ঞা পরিষ্কার করুন অথবা একত্র করুন।\n\n## তথ্য সতর্কভাবে ব্যবহার\nএকই ধরনের সময়সীমা, কলের ধরন, অফিস সময় ও ক্যাম্পেইনের প্রেক্ষাপট বিবেচনা করে ফলাফল তুলনা করুন। শুধু একটি ডিসপোজিশন কোড দিয়ে সেবার মান বা এজেন্টের দক্ষতা প্রমাণ হয় না।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "did-014",
+  "category_id": "did",
+  "slug": "prepare-a-did-test-checklist-before-publishing-the-number",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Prepare a DID test checklist before publishing the number",
+  "title_bn": "নাম্বার প্রকাশের আগে DID পরীক্ষার চেকলিস্ট",
+  "summary_en": "A go-live checklist covering number format, destination readiness, caller experience, logging and support contacts.",
+  "summary_bn": "DID চালুর আগে নাম্বার ফরম্যাট, কলের গন্তব্য, কলারের অভিজ্ঞতা, লগ এবং সাপোর্ট যোগাযোগ যাচাইয়ের তালিকা।",
+  "keywords_en": [
+    "DID go live",
+    "launch checklist",
+    "number validation",
+    "call flow test",
+    "business number"
+  ],
+  "keywords_bn": [
+    "DID চালু",
+    "লঞ্চ চেকলিস্ট",
+    "নাম্বার যাচাই",
+    "কল ফ্লো পরীক্ষা",
+    "বিজনেস নাম্বার"
+  ],
+  "content_en": "## Confirm the assigned number\nCompare the DID in the service confirmation with the number configured in the receiving system. Check the international format and ensure that public materials do not contain an outdated test number.\n\n## Verify the receiving destination\nConfirm that the intended extension, queue or IVR is active and that authorized staff know how to answer or redirect calls. Test during the business hours you plan to publish.\n\n## Test the caller experience\nMake controlled test calls and listen for unexpected announcements, dead air, incorrect language prompts or loops. Check the result on more than one suitable device.\n\n## Keep a launch record\nDocument the test date, test caller, result, configuration owner and support contact. If any test fails, postpone publishing the number until the issue is understood.",
+  "content_bn": "## বরাদ্দকৃত নাম্বার নিশ্চিত করুন\nসার্ভিস কনফার্মেশনে থাকা DID এবং গ্রহণকারী সিস্টেমে কনফিগার করা নাম্বার মিলিয়ে দেখুন। আন্তর্জাতিক ফরম্যাট যাচাই করুন এবং প্রকাশিত প্রচারণায় পুরোনো টেস্ট নাম্বার আছে কি না নিশ্চিত করুন।\n\n## কল গ্রহণের গন্তব্য যাচাই করুন\nনির্ধারিত এক্সটেনশন, কিউ বা IVR সক্রিয় আছে কি না এবং অনুমোদিত কর্মীরা কীভাবে কল ধরবেন বা অন্যত্র পাঠাবেন তা জানেন কি না নিশ্চিত করুন। প্রকাশ করতে চাওয়া অফিস সময়েও পরীক্ষা করুন।\n\n## কলারের অভিজ্ঞতা পরীক্ষা করুন\nপরিকল্পিত টেস্ট কল করে অপ্রত্যাশিত ঘোষণা, নীরবতা, ভুল ভাষার নির্দেশনা বা বারবার একই মেনুতে ফিরে যাওয়ার সমস্যা আছে কি না শুনুন। একাধিক উপযুক্ত ডিভাইসে ফলাফল যাচাই করুন।\n\n## চালুর রেকর্ড রাখুন\nপরীক্ষার তারিখ, পরীক্ষাকারী, ফলাফল, কনফিগারেশনের দায়িত্বপ্রাপ্ত ব্যক্তি এবং সাপোর্ট যোগাযোগ লিখে রাখুন। কোনো পরীক্ষা ব্যর্থ হলে কারণ বোঝার আগে নাম্বার প্রকাশ স্থগিত রাখুন।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

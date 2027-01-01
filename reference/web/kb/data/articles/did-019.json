@@ -1,0 +1,42 @@
+{
+  "id": "did-019",
+  "category_id": "did",
+  "slug": "protect-business-did-access-and-prevent-unauthorized-changes",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Protect business DID access and prevent unauthorized changes",
+  "title_bn": "বিজনেস DID-এর অ্যাক্সেস সুরক্ষিত রাখা ও অননুমোদিত পরিবর্তন ঠেকানো",
+  "summary_en": "Operational security practices for protecting DID account access, routing-change requests and sensitive provisioning information.",
+  "summary_bn": "DID অ্যাকাউন্ট, রাউটিং পরিবর্তনের অনুরোধ এবং সংবেদনশীল সেটআপ তথ্য সুরক্ষার ব্যবহারিক নির্দেশনা।",
+  "keywords_en": [
+    "DID security",
+    "unauthorized changes",
+    "account access",
+    "routing security",
+    "social engineering"
+  ],
+  "keywords_bn": [
+    "DID নিরাপত্তা",
+    "অননুমোদিত পরিবর্তন",
+    "অ্যাকাউন্ট অ্যাক্সেস",
+    "রাউটিং নিরাপত্তা",
+    "সোশ্যাল ইঞ্জিনিয়ারিং"
+  ],
+  "content_en": "## Restrict who can request changes\nLimit DID provisioning and routing-change requests to named, authorized contacts. Keep the provider’s approved contact list current, especially when employees leave or responsibilities change.\n\n## Verify unusual requests\nTreat unexpected requests to redirect calls, replace account contacts or disclose configuration details as sensitive. Verify them through a known support channel rather than replying to an unfamiliar email or phone number.\n\n## Protect credentials and records\nUse unique passwords and multi-factor authentication where available. Do not share portal credentials in team chats, public tickets or spreadsheets. Store number assignments and service documents in access-controlled locations.\n\n## Review changes\nKeep a record of who requested and approved each change and when it was applied. If you notice an unexpected routing or account change, contact support promptly and preserve relevant timestamps and notifications.",
+  "content_bn": "## কারা পরিবর্তনের অনুরোধ করতে পারবেন তা সীমিত করুন\nDID সেটআপ ও রাউটিং পরিবর্তনের অনুরোধ শুধু নির্দিষ্ট অনুমোদিত যোগাযোগ ব্যক্তিদের মধ্যে সীমাবদ্ধ রাখুন। কর্মী চলে গেলে বা দায়িত্ব বদলালে প্রদানকারীর অনুমোদিত যোগাযোগ তালিকা আপডেট করুন।\n\n## অস্বাভাবিক অনুরোধ যাচাই করুন\nকল অন্যত্র পাঠানো, অ্যাকাউন্টের যোগাযোগ ব্যক্তি বদলানো বা কনফিগারেশন তথ্য চাওয়ার অপ্রত্যাশিত অনুরোধকে সংবেদনশীল হিসেবে বিবেচনা করুন। অপরিচিত ইমেইল বা ফোন নম্বরে উত্তর না দিয়ে আগে থেকে জানা সাপোর্ট চ্যানেলে যাচাই করুন।\n\n## লগইন তথ্য ও রেকর্ড সুরক্ষিত রাখুন\nআলাদা পাসওয়ার্ড ব্যবহার করুন এবং সুবিধা থাকলে মাল্টি-ফ্যাক্টর অথেনটিকেশন চালু করুন। টিম চ্যাট, পাবলিক টিকিট বা স্প্রেডশিটে পোর্টালের লগইন তথ্য শেয়ার করবেন না। নাম্বার বরাদ্দ ও সার্ভিস ডকুমেন্ট নিয়ন্ত্রিত অ্যাক্সেসের স্থানে রাখুন।\n\n## পরিবর্তন পর্যালোচনা করুন\nকে পরিবর্তনের অনুরোধ ও অনুমোদন করেছেন এবং কখন তা কার্যকর হয়েছে তার রেকর্ড রাখুন। অপ্রত্যাশিত রাউটিং বা অ্যাকাউন্ট পরিবর্তন দেখলে দ্রুত সাপোর্টে যোগাযোগ করুন এবং সংশ্লিষ্ট সময় ও নোটিফিকেশন সংরক্ষণ করুন।",
+  "related": [
+    "did-001",
+    "did-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Calls fail only from one network → record the caller network, time and dialed format, then contact support.",
+      "The number is shown incorrectly in public materials → verify the assigned DID and update every channel you control."
+    ],
+    "bn": [
+      "শুধু একটি নেটওয়ার্ক থেকে কল ব্যর্থ হলে → কলারের নেটওয়ার্ক, সময় ও ডায়াল করা ফরম্যাট লিখে সাপোর্টে যোগাযোগ করুন।",
+      "পাবলিক মাধ্যমে নাম্বার ভুল দেখালে → বরাদ্দকৃত DID যাচাই করে আপনার নিয়ন্ত্রণাধীন সব মাধ্যম আপডেট করুন।"
+    ]
+  }
+}

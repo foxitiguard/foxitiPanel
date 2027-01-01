@@ -1,0 +1,40 @@
+{
+  "id": "hosting-013",
+  "category_id": "hosting",
+  "slug": "secure-file-transfer-ftp-sftp",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Upload Website Files Safely Using FTP or SFTP",
+  "title_bn": "FTP বা SFTP দিয়ে নিরাপদে ওয়েবসাইটের ফাইল আপলোড",
+  "summary_en": "Learn the safe workflow for transferring website files and protecting hosting credentials.",
+  "summary_bn": "ওয়েবসাইটের ফাইল স্থানান্তর এবং Hosting Credential সুরক্ষিত রাখার নিয়ম জানুন।",
+  "keywords_en": [
+    "FTP",
+    "SFTP",
+    "upload website files",
+    "file transfer",
+    "FTP credentials"
+  ],
+  "keywords_bn": [
+    "FTP",
+    "SFTP",
+    "ওয়েবসাইট ফাইল আপলোড",
+    "ফাইল ট্রান্সফার",
+    "FTP তথ্য"
+  ],
+  "content_en": "## FTP and SFTP\nFTP and SFTP are methods for transferring files between your computer and a server. SFTP encrypts the connection; ordinary FTP does not protect credentials and data in the same way. Use SFTP when it is supported and the correct connection details are available.\n\n## Before connecting\nObtain the hostname, port, username and authentication method from your hosting panel or service instructions. Do not guess the port or reuse credentials from another service. If a dedicated file-transfer account is available, use one with only the required directory access.\n\n## Safe upload workflow\n1. Keep a local copy of the current website files.\n2. Connect using a trusted, updated client and verify the server identity when prompted.\n3. Open the correct website document root; confirm the path before uploading.\n4. Upload a small test file first, then transfer the required files.\n5. Preserve filenames and directory structure. Check that hidden configuration files are included when needed.\n6. Verify file sizes and permissions, then test the website.\n7. Remove temporary files and revoke credentials that are no longer needed.\n\n## Troubleshooting connection failures\nCheck hostname, port, username, authentication method and network restrictions. A timeout may indicate a firewall or network issue; an authentication error usually requires credential or account-permission review. Ask support to confirm the supported protocol and connection endpoint. Never send a password in a support request.",
+  "content_bn": "## FTP ও SFTP কী\nFTP এবং SFTP কম্পিউটার থেকে Server-এ File Transfer করার পদ্ধতি। SFTP Connection Encrypt করে; সাধারণ FTP একইভাবে Credential ও Data সুরক্ষা দেয় না। Hosting-এ SFTP সমর্থিত হলে সঠিক Connection Information নিয়ে এটি ব্যবহার করুন।\n\n## সংযোগের আগে\nHosting Panel বা Service Instruction থেকে Hostname, Port, Username এবং Authentication Method সংগ্রহ করুন। Port অনুমান করবেন না বা অন্য Service-এর Credential পুনরায় ব্যবহার করবেন না। আলাদা File Transfer Account থাকলে শুধু প্রয়োজনীয় Directory-তে সীমিত Access দিন।\n\n## নিরাপদ Upload পদ্ধতি\n১. বর্তমান Website File-এর Local Copy রাখুন।\n২. বিশ্বস্ত ও আপডেটেড Client দিয়ে Connect করুন। Server Identity যাচাইয়ের Prompt এলে সতর্কভাবে যাচাই করুন।\n৩. সঠিক Website Document Root খুলুন এবং Path নিশ্চিত করুন।\n৪. প্রথমে ছোট Test File Upload করুন, এরপর প্রয়োজনীয় File Transfer করুন।\n৫. File Name ও Directory Structure অপরিবর্তিত রাখুন। প্রয়োজন হলে Hidden Configuration File-ও অন্তর্ভুক্ত করুন।\n৬. File Size ও Permission যাচাই করে Website Test করুন।\n৭. Temporary File মুছে ফেলুন এবং অপ্রয়োজনীয় Credential বাতিল করুন।\n\n## সংযোগ ব্যর্থ হলে\nHostname, Port, Username, Authentication Method এবং Network Restriction পরীক্ষা করুন। Timeout হলে Firewall বা Network সমস্যা হতে পারে; Authentication Error হলে Credential বা Account Permission যাচাই প্রয়োজন। কোন Protocol ও Endpoint সমর্থিত তা Support-এ নিশ্চিত করুন। Support Request-এ Password পাঠাবেন না।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

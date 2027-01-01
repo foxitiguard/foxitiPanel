@@ -1,0 +1,40 @@
+{
+  "id": "hosting-014",
+  "category_id": "hosting",
+  "slug": "mysql-database-backup-export-import",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Manage and Back Up Your Website Database",
+  "title_bn": "ওয়েবসাইটের Database পরিচালনা ও Backup",
+  "summary_en": "Understand database access, exports, imports and safe practices for website data.",
+  "summary_bn": "ওয়েবসাইটের ডেটাবেস Access, Export, Import এবং নিরাপদ ব্যবস্থাপনার নিয়ম জানুন।",
+  "keywords_en": [
+    "MySQL database",
+    "database backup",
+    "export database",
+    "import SQL",
+    "phpMyAdmin"
+  ],
+  "keywords_bn": [
+    "MySQL Database",
+    "ডেটাবেস ব্যাকআপ",
+    "Database Export",
+    "SQL Import",
+    "phpMyAdmin"
+  ],
+  "content_en": "## Why the database matters\nMany content management systems and web applications store posts, users, settings and orders in a database. A file-only backup may not contain this information, so back up the database as well as website files.\n\n## Before making changes\nIdentify the correct database from the application configuration. Record its name and the application that uses it. Never edit a production database casually. Take a fresh export before schema changes, bulk edits or application upgrades.\n\n## Export and protect a backup\nUse the database tool provided by your hosting environment, if available, to export the required database. Store the export in a restricted location outside the public website directory. Treat SQL exports as confidential because they may contain personal information, password hashes or order data. Do not email an unprotected export.\n\n## Importing a database\nCreate or select the intended destination database and confirm that the import will not overwrite unrelated data. Import the SQL file using the supported tool. Update the application configuration with the correct database name, username, password and host. For a migrated site, review any domain-specific values that the application stores in the database.\n\n## Common problems\n- **Access denied:** verify the database username, password, host and assigned privileges.\n- **Import too large:** use a supported command-line or alternate import method through your administrator/support team.\n- **Character corruption:** confirm the export and destination use compatible character encoding, commonly UTF-8/utf8mb4 where supported.\n- **Missing tables:** confirm the correct database and that the full export completed.\n\nNever share database passwords or raw customer data in public channels.",
+  "content_bn": "## Database কেন গুরুত্বপূর্ণ\nঅনেক CMS ও Web Application-এর Post, User, Setting এবং Order Database-এ সংরক্ষিত থাকে। শুধু File Backup-এ এসব তথ্য নাও থাকতে পারে। তাই Website File-এর পাশাপাশি Database Backup নিন।\n\n## পরিবর্তনের আগে\nApplication Configuration দেখে সঠিক Database শনাক্ত করুন। Database Name এবং কোন Application এটি ব্যবহার করছে তা লিখে রাখুন। Production Database-এ হঠাৎ পরিবর্তন করবেন না। Schema Change, Bulk Edit বা Application Upgrade-এর আগে নতুন Export নিন।\n\n## Export ও Backup সুরক্ষা\nHosting Environment-এ দেওয়া Database Tool থাকলে সেটি দিয়ে প্রয়োজনীয় Database Export করুন। Export File Public Website Directory-এর বাইরে সীমিত Access-যুক্ত স্থানে রাখুন। SQL Export গোপনীয় হিসেবে বিবেচনা করুন, কারণ এতে ব্যক্তিগত তথ্য, Password Hash বা Order Data থাকতে পারে। সুরক্ষা ছাড়া Email-এ Export পাঠাবেন না।\n\n## Database Import\nউদ্দিষ্ট Destination Database তৈরি বা নির্বাচন করুন এবং Import করলে অন্য Data মুছে যাবে কি না নিশ্চিত করুন। সমর্থিত Tool দিয়ে SQL File Import করুন। Application Configuration-এ সঠিক Database Name, Username, Password ও Host দিন। Migration করা সাইটের ক্ষেত্রে Database-এ সংরক্ষিত Domain-সংক্রান্ত Value-ও পরীক্ষা করুন।\n\n## সাধারণ সমস্যা\n- **Access Denied:** Database Username, Password, Host এবং Privilege যাচাই করুন।\n- **Import File অনেক বড়:** Administrator বা Support Team-এর মাধ্যমে সমর্থিত Command-line বা বিকল্প Import পদ্ধতি ব্যবহার করুন।\n- **বাংলা/অক্ষর বিকৃত:** Export ও Destination-এর Character Encoding সামঞ্জস্যপূর্ণ কি না দেখুন; সমর্থিত হলে UTF-8/utf8mb4 ব্যবহার করুন।\n- **Table অনুপস্থিত:** সঠিক Database নির্বাচন এবং সম্পূর্ণ Export হয়েছে কি না নিশ্চিত করুন।\n\nDatabase Password বা গ্রাহকের Raw Data Public Channel-এ শেয়ার করবেন না।",
+  "related": [
+    "hosting-001",
+    "hosting-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the issue persists, record the exact error, affected domain, time and steps already attempted, then contact hosting support. Do not share passwords or secret keys."
+    ],
+    "bn": [
+      "সমস্যা চলতে থাকলে সঠিক Error, আক্রান্ত Domain, সময় এবং ইতিমধ্যে নেওয়া পদক্ষেপ লিখে Hosting Support-এ যোগাযোগ করুন। Password বা Secret Key শেয়ার করবেন না।"
+    ]
+  }
+}

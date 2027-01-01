@@ -1,0 +1,52 @@
+{
+  "id": "sms-004",
+  "category_id": "sms",
+  "slug": "prepare-and-upload-an-sms-contact-list",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Prepare and upload an SMS contact list",
+  "title_bn": "SMS কন্টাক্ট লিস্ট প্রস্তুত ও আপলোড",
+  "summary_en": "Practical guidance about prepare and upload an sms contact list, including preparation, configuration checks and when to contact support.",
+  "summary_bn": "SMS কন্টাক্ট লিস্ট প্রস্তুত ও আপলোড বিষয়ে প্রস্তুতি, কনফিগারেশন যাচাই এবং কখন সাপোর্টে যোগাযোগ করবেন তার ব্যবহারিক নির্দেশনা।",
+  "keywords_en": [
+    "prepare",
+    "and",
+    "upload",
+    "an",
+    "sms",
+    "contact",
+    "list",
+    "support",
+    "setup",
+    "troubleshooting",
+    "service"
+  ],
+  "keywords_bn": [
+    "কন্টাক্ট",
+    "লিস্ট",
+    "প্রস্তুত",
+    "ও",
+    "আপলোড",
+    "সাপোর্ট",
+    "সেটআপ",
+    "সমস্যা সমাধান",
+    "সেবা"
+  ],
+  "content_en": "## Prepare the campaign\nBefore prepare and upload an sms contact list, define the message purpose, audience, sender identity and expected delivery window. Use only contact records you are authorized to message and honor opt-outs.\n\n## Check content and recipient data\nValidate phone number format, remove duplicates and test the message with a small approved group. Keep the text clear and identify your organization where appropriate. Character encoding can affect how a message is segmented and billed.\n\n## Review delivery results\nUse the available delivery report to distinguish submitted, delivered, failed and pending messages. A submitted message is not necessarily confirmed as delivered.\n\n## Compliance\nFollow applicable telecom rules, consent requirements and Foxitiguard service terms. Confirm current sender ID rules, rates and delivery limitations with support.",
+  "content_bn": "## ক্যাম্পেইন প্রস্তুত করুন\nPrepare and upload an SMS contact list করার আগে মেসেজের উদ্দেশ্য, প্রাপক, প্রেরকের পরিচয় এবং প্রত্যাশিত পাঠানোর সময় নির্ধারণ করুন। যেসব নম্বরে যোগাযোগের অনুমতি আছে শুধু সেগুলো ব্যবহার করুন এবং অপ্ট-আউট অনুরোধ মানুন।\n\n## কনটেন্ট ও নম্বর যাচাই\nফোন নম্বরের ফরম্যাট যাচাই করুন, ডুপ্লিকেট বাদ দিন এবং অনুমোদিত ছোট একটি গ্রুপে পরীক্ষা করুন। মেসেজ পরিষ্কার রাখুন এবং প্রাসঙ্গিক ক্ষেত্রে প্রতিষ্ঠানের পরিচয় দিন। ক্যারেক্টার এনকোডিংয়ের কারণে মেসেজের অংশ ও বিলিং বদলাতে পারে।\n\n## ডেলিভারি ফলাফল দেখুন\nউপলভ্য রিপোর্টে submitted, delivered, failed ও pending অবস্থা আলাদা করে দেখুন। submitted মানেই মেসেজ পৌঁছেছে—এমন নয়।\n\n## নিয়মনীতি\nপ্রযোজ্য টেলিকম নিয়ম, সম্মতির শর্ত এবং Foxitiguard-এর সার্ভিস নীতি অনুসরণ করুন। Sender ID-এর বর্তমান নিয়ম, রেট ও ডেলিভারি সীমা সাপোর্টের কাছে নিশ্চিত করুন।",
+  "related": [
+    "sms-001",
+    "sms-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm it is part of your current service and account permissions.",
+      "The result differs from the expected behavior → note the time, affected service and exact error, then contact support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → এটি আপনার বর্তমান সেবা ও অ্যাকাউন্ট অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রত্যাশিত ফল পাওয়া যাচ্ছে না → সময়, প্রভাবিত সেবা ও সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

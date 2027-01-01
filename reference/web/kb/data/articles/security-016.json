@@ -1,0 +1,42 @@
+{
+  "id": "security-016",
+  "category_id": "security",
+  "slug": "safe-vulnerability-assessment-for-websites",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Plan a safe website vulnerability assessment",
+  "title_bn": "নিরাপদ ওয়েবসাইট দুর্বলতা মূল্যায়নের পরিকল্পনা",
+  "summary_en": "Prepare an authorized, scoped assessment that avoids unnecessary service disruption.",
+  "summary_bn": "অনুমোদিত ও সীমাবদ্ধ পরিসরে এমন মূল্যায়ন পরিকল্পনা করুন যাতে অপ্রয়োজনীয় সেবা বিঘ্ন না ঘটে।",
+  "keywords_en": [
+    "vulnerability assessment",
+    "security scan",
+    "authorization",
+    "scope",
+    "penetration testing"
+  ],
+  "keywords_bn": [
+    "দুর্বলতা মূল্যায়ন",
+    "সিকিউরিটি স্ক্যান",
+    "অনুমোদন",
+    "Scope",
+    "পেনিট্রেশন টেস্ট"
+  ],
+  "content_en": "## Obtain written authorization\nOnly assess systems you own or are explicitly authorized to test. Define domains, IP ranges, applications, test windows, excluded systems and emergency contacts. A third-party hosting or cloud provider may have separate testing rules.\n\n## Choose a proportionate method\nStart with passive checks and authenticated configuration reviews where possible. Aggressive scans, brute-force attempts, denial-of-service tests and exploit execution can affect availability or data; do not run them without explicit approval and a controlled plan.\n\n## Protect customer data\nUse test accounts and non-production data whenever possible. Avoid downloading, changing or exposing real customer records. Store findings securely and redact secrets from screenshots and reports.\n\n## Report and remediate\nPrioritize findings by exploitability and business impact. Record affected assets, evidence, recommended fixes and retest results. Share reports only with authorized stakeholders.",
+  "content_bn": "## লিখিত অনুমোদন নিন\nনিজের মালিকানাধীন বা স্পষ্টভাবে পরীক্ষা করার অনুমতি পাওয়া সিস্টেমই মূল্যায়ন করুন। ডোমেইন, IP Range, অ্যাপ্লিকেশন, পরীক্ষার সময়, বাদ দেওয়া সিস্টেম ও জরুরি যোগাযোগ নির্ধারণ করুন। তৃতীয় পক্ষের হোস্টিং বা ক্লাউড সেবাদাতার আলাদা পরীক্ষার নিয়ম থাকতে পারে।\n\n## ঝুঁকির সঙ্গে সামঞ্জস্যপূর্ণ পদ্ধতি বেছে নিন\nসম্ভব হলে Passive Check ও Authenticated Configuration Review দিয়ে শুরু করুন। Aggressive Scan, Brute-force Attempt, Denial-of-Service Test ও Exploit চালানো সেবার প্রাপ্যতা বা ডেটায় প্রভাব ফেলতে পারে; স্পষ্ট অনুমোদন ও নিয়ন্ত্রিত পরিকল্পনা ছাড়া এগুলো করবেন না।\n\n## গ্রাহকের ডেটা সুরক্ষিত রাখুন\nসম্ভব হলে Test Account ও Non-production Data ব্যবহার করুন। প্রকৃত গ্রাহকের রেকর্ড ডাউনলোড, পরিবর্তন বা প্রকাশ এড়িয়ে চলুন। Findings নিরাপদে সংরক্ষণ করুন এবং স্ক্রিনশট ও রিপোর্ট থেকে সিক্রেট ঢেকে দিন।\n\n## রিপোর্ট ও সংশোধন\nExploitability ও ব্যবসায়িক প্রভাব অনুযায়ী Findings অগ্রাধিকার দিন। প্রভাবিত Asset, প্রমাণ, প্রস্তাবিত সমাধান ও পুনঃপরীক্ষার ফল লিখুন। শুধু অনুমোদিত সংশ্লিষ্ট ব্যক্তিদের সঙ্গে রিপোর্ট শেয়ার করুন।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "A security option is unavailable → confirm the product, application and account support it before changing configuration.",
+      "A change causes unexpected behavior → restore the last known-good setting, review logs and contact the responsible provider with sanitized details."
+    ],
+    "bn": [
+      "নিরাপত্তা অপশনটি পাওয়া যাচ্ছে না → কনফিগারেশন বদলানোর আগে পণ্য, অ্যাপ্লিকেশন ও অ্যাকাউন্টে এটি সমর্থিত কি না নিশ্চিত করুন।",
+      "পরিবর্তনের পর অপ্রত্যাশিত সমস্যা হচ্ছে → সর্বশেষ কার্যকর সেটিং ফিরিয়ে আনুন, লগ পরীক্ষা করুন এবং সংবেদনশীল তথ্য বাদ দিয়ে সংশ্লিষ্ট সেবাদাতার সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

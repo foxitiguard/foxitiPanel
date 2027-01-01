@@ -1,0 +1,42 @@
+{
+  "id": "pbx-013",
+  "category_id": "pbx",
+  "slug": "cloud-pbx-conference-calling",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Setting up and managing conference calls",
+  "title_bn": "Cloud PBX-এ Conference Call পরিচালনা",
+  "summary_en": "Prepare participants, audio checks and meeting etiquette for conference calls using supported PBX features.",
+  "summary_bn": "সমর্থিত PBX ফিচার ব্যবহার করে Conference Call আয়োজনের আগে অংশগ্রহণকারী, অডিও পরীক্ষা ও মিটিং শিষ্টাচার প্রস্তুত করুন।",
+  "keywords_en": [
+    "conference call",
+    "audio conference",
+    "participants",
+    "meeting",
+    "cloud pbx"
+  ],
+  "keywords_bn": [
+    "কনফারেন্স কল",
+    "অডিও কনফারেন্স",
+    "অংশগ্রহণকারী",
+    "মিটিং",
+    "Cloud PBX"
+  ],
+  "content_en": "## Check the available conference option\nConference calling may be provided through a conference feature, a supported client or a separate meeting service. Confirm which method is enabled for your account and any participant or capacity limits before inviting people.\n\n## Prepare the meeting\nShare the dial-in or joining instructions only with intended participants. Choose a quiet room, test the microphone and speaker, and ask participants to mute when not speaking. Do not publish meeting access details on public channels.\n\n## Manage the live call\nStart on time, identify participants when appropriate and explain how people can request to speak. If the host controls include mute or participant removal, use them respectfully and only when needed. Avoid discussing sensitive information unless the meeting channel is approved for it.\n\n## Resolve common problems\nIf a participant cannot join, verify the instructions and whether the feature supports their device. If audio is unclear, check the active microphone and speaker and ask participants to avoid multiple nearby open microphones. Contact support with the meeting time and a description of the issue, not confidential meeting content.",
+  "content_bn": "## Conference অপশন যাচাই করুন\nConference Calling কোনো Conference Feature, সমর্থিত Client অথবা আলাদা Meeting Service-এর মাধ্যমে দেওয়া হতে পারে। আমন্ত্রণ পাঠানোর আগে আপনার অ্যাকাউন্টে কোন পদ্ধতি চালু আছে এবং অংশগ্রহণকারী বা ধারণক্ষমতার কোনো সীমা আছে কি না নিশ্চিত করুন।\n\n## মিটিং প্রস্তুত করুন\nশুধু নির্ধারিত অংশগ্রহণকারীদের Dial-in বা Join করার নির্দেশনা দিন। শান্ত জায়গা বেছে নিন, Microphone ও Speaker পরীক্ষা করুন এবং কথা না বলার সময় Microphone Mute রাখতে বলুন। মিটিংয়ের প্রবেশতথ্য পাবলিক চ্যানেলে প্রকাশ করবেন না।\n\n## চলমান কল পরিচালনা করুন\nসময়মতো শুরু করুন, প্রয়োজন অনুযায়ী অংশগ্রহণকারীদের পরিচয় নিশ্চিত করুন এবং কীভাবে কথা বলার অনুরোধ করতে হবে তা জানান। Host-এর Mute বা Participant Remove নিয়ন্ত্রণ থাকলে প্রয়োজন অনুযায়ী ও সম্মানজনকভাবে ব্যবহার করুন। অনুমোদিত নয় এমন Meeting Channel-এ সংবেদনশীল তথ্য আলোচনা করবেন না।\n\n## সাধারণ সমস্যা সমাধান\nকেউ Join করতে না পারলে নির্দেশনা এবং ফিচারটি তাঁর ডিভাইস সমর্থন করে কি না যাচাই করুন। অডিও অস্পষ্ট হলে সক্রিয় Microphone ও Speaker পরীক্ষা করুন এবং কাছাকাছি একাধিক Microphone খোলা না রাখতে বলুন। গোপন মিটিংয়ের বিষয়বস্তু না পাঠিয়ে মিটিংয়ের সময় ও সমস্যার বিবরণ দিয়ে সাপোর্টে যোগাযোগ করুন।",
+  "related": [
+    "pbx-001",
+    "pbx-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm that it is included in your current service and enabled for the relevant extension.",
+      "The behavior differs from the documented procedure → record the device, extension, time and exact result, then contact your administrator or support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → আপনার বর্তমান সার্ভিসে এটি অন্তর্ভুক্ত এবং সংশ্লিষ্ট Extension-এর জন্য চালু আছে কি না নিশ্চিত করুন।",
+      "নির্দেশনার সঙ্গে আচরণ মিলছে না → Device, Extension, সময় ও সঠিক ফলাফল লিখে Administrator বা Support-এর সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

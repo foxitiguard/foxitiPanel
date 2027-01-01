@@ -1,0 +1,46 @@
+{
+  "id": "hosting-005",
+  "category_id": "hosting",
+  "slug": "foxitiguard-vps-plans-and-prices",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Foxitiguard VPS Plans, Resources and Prices",
+  "title_bn": "Foxitiguard VPS প্যাকেজ, রিসোর্স ও মূল্য",
+  "summary_en": "Compare the four published KVM VPS configurations, monthly prices, setup fees and resources.",
+  "summary_bn": "প্রকাশিত চারটি KVM VPS কনফিগারেশনের মাসিক মূল্য, Setup Fee ও রিসোর্স তুলনা করুন।",
+  "keywords_en": [
+    "VPS price",
+    "VPS plans",
+    "FOXITI-VPS BASIC",
+    "FOXITI-VPS STARTING",
+    "FOXITI-VPS MEDIUM",
+    "FOXITI-VPS ADVANCED",
+    "KVM VPS",
+    "VPS setup fee"
+  ],
+  "keywords_bn": [
+    "VPS দাম",
+    "VPS প্যাকেজ",
+    "FOXITI-VPS BASIC",
+    "FOXITI-VPS STARTING",
+    "FOXITI-VPS MEDIUM",
+    "FOXITI-VPS ADVANCED",
+    "KVM VPS",
+    "VPS সেটআপ ফি"
+  ],
+  "content_en": "## Published VPS configurations\nFoxitiguard lists four KVM VPS configurations. The configured monthly prices are in USD. A one-time setup fee of $3.10 is listed for each configuration.\n\n| Plan | Monthly price | vCPU | RAM | NVMe | Traffic | IPv4 |\n|---|---:|---:|---:|---:|---:|---:|\n| FOXITI-VPS BASIC | $7.60 | 1 Core | 2 GB | 25 GB | 500 GB | 1 |\n| FOXITI-VPS STARTING | $14.34 | 2 Core | 4 GB | 50 GB | 1 TB | 1 |\n| FOXITI-VPS MEDIUM | $27.44 | 4 Core | 8 GB | 100 GB | 1.5 TB | 1 |\n| FOXITI-VPS ADVANCED | $50.62 | 6 Core | 12 GB | 150 GB | 2 TB | 1 |\n\n## Features listed across the plans\nAll four configurations list KVM virtualization, full root access, one IPv4 address, an IPv6 /64 subnet, free Anti-DDoS protection and a 99.9% uptime target. Snapshot frequency differs: weekly snapshot is listed for BASIC and STARTING; daily snapshot is listed for MEDIUM and ADVANCED.\n\n## Before ordering\nPrices are monthly and the listed setup fee is additional. Check the live order page for the current total, selected currency, VAT and availability before payment. The website may update package details.",
+  "content_bn": "## প্রকাশিত VPS কনফিগারেশন\nFoxitiguard ওয়েবসাইটে চারটি KVM VPS কনফিগারেশন রয়েছে। প্যাকেজ ডেটায় মাসিক মূল্য USD-তে দেওয়া আছে। প্রতিটি কনফিগারেশনের জন্য এককালীন $3.10 Setup Fee-ও তালিকাভুক্ত।\n\n| প্যাকেজ | মাসিক মূল্য | vCPU | RAM | NVMe | Traffic | IPv4 |\n|---|---:|---:|---:|---:|---:|---:|\n| FOXITI-VPS BASIC | $7.60 | 1 Core | 2 GB | 25 GB | 500 GB | 1 |\n| FOXITI-VPS STARTING | $14.34 | 2 Core | 4 GB | 50 GB | 1 TB | 1 |\n| FOXITI-VPS MEDIUM | $27.44 | 4 Core | 8 GB | 100 GB | 1.5 TB | 1 |\n| FOXITI-VPS ADVANCED | $50.62 | 6 Core | 12 GB | 150 GB | 2 TB | 1 |\n\n## সব প্যাকেজে উল্লেখিত সুবিধা\nচারটি কনফিগারেশনেই KVM Virtualization, Full Root Access, একটি IPv4 Address, IPv6 /64 Subnet, Free Anti-DDoS Protection এবং 99.9% Uptime Target উল্লেখ আছে। Snapshot-এর সময়সূচি আলাদা: BASIC ও STARTING-এ Weekly Snapshot; MEDIUM ও ADVANCED-এ Daily Snapshot উল্লেখ আছে।\n\n## অর্ডারের আগে\nমূল্যগুলো মাসিক এবং তালিকাভুক্ত Setup Fee অতিরিক্ত। পেমেন্টের আগে Live Order Page-এ বর্তমান মোট মূল্য, নির্বাচিত Currency, VAT এবং প্যাকেজের প্রাপ্যতা যাচাই করুন। ওয়েবসাইটে প্যাকেজের তথ্য পরিবর্তিত হতে পারে।",
+  "related": [
+    "hosting-006",
+    "hosting-007"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The checkout total is higher than the monthly price → check the one-time setup fee, billing period, currency and taxes."
+    ],
+    "bn": [
+      "চেকআউটের মূল্য মাসিক দামের চেয়ে বেশি হলে → এককালীন Setup Fee, Billing Period, Currency এবং Tax যাচাই করুন।"
+    ]
+  }
+}

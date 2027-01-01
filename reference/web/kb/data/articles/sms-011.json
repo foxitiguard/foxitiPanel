@@ -1,0 +1,40 @@
+{
+  "id": "sms-011",
+  "category_id": "sms",
+  "slug": "sms-api-integration-basics",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Bulk SMS API integration: getting started",
+  "title_bn": "Bulk SMS API ইন্টিগ্রেশন: শুরু করার নির্দেশনা",
+  "summary_en": "Connect an application to the SMS gateway using the provider’s API documentation, credentials and test workflow.",
+  "summary_bn": "প্রোভাইডারের API ডকুমেন্টেশন, ক্রেডেনশিয়াল ও পরীক্ষার ধাপ অনুসরণ করে অ্যাপ্লিকেশনকে SMS গেটওয়ের সঙ্গে যুক্ত করুন।",
+  "keywords_en": [
+    "SMS API",
+    "API integration",
+    "HTTP request",
+    "developer"
+  ],
+  "keywords_bn": [
+    "এসএমএস এপিআই",
+    "এপিআই ইন্টিগ্রেশন",
+    "HTTP রিকোয়েস্ট",
+    "ডেভেলপার"
+  ],
+  "content_en": "## Before integration\nObtain the current API documentation and credentials from the authorized client portal or support channel. Confirm the API base URL, authentication method, supported HTTP method, required parameters, sender ID rules and response format. Do not assume an endpoint or parameter from an old sample.\n\n## Build the request\nSend requests over HTTPS. Keep the API key or token on your server, not in browser JavaScript, mobile app source code or a public repository. Encode phone numbers and message text exactly as the documentation specifies. Use a unique request reference if the API supports one.\n\n## Handle responses\nCheck both the HTTP status and the API response body. Record the provider message ID and request reference so a delivery report can be matched later. Treat an accepted request as submitted, not necessarily delivered.\n\n## Test before launch\nUse an authorized test number and a small test volume. Verify successful submission, invalid-number handling, insufficient-credit behavior and timeout handling before enabling production traffic.",
+  "content_bn": "## ইন্টিগ্রেশনের আগে\nঅনুমোদিত ক্লায়েন্ট পোর্টাল বা সাপোর্ট চ্যানেল থেকে সর্বশেষ API ডকুমেন্টেশন ও ক্রেডেনশিয়াল সংগ্রহ করুন। API Base URL, অথেনটিকেশন পদ্ধতি, HTTP Method, প্রয়োজনীয় প্যারামিটার, Sender ID-এর নিয়ম এবং Response Format নিশ্চিত করুন। পুরোনো উদাহরণ দেখে কোনো Endpoint বা Parameter ধরে নেবেন না।\n\n## রিকোয়েস্ট তৈরি\nHTTPS ব্যবহার করে রিকোয়েস্ট পাঠান। API Key বা Token নিজের সার্ভারে রাখুন; Browser JavaScript, Mobile App Source Code বা Public Repository-তে রাখবেন না। ডকুমেন্টেশন অনুযায়ী ফোন নম্বর ও মেসেজ Encode করুন। API সমর্থন করলে প্রতিটি রিকোয়েস্টের জন্য আলাদা Reference ব্যবহার করুন।\n\n## রেসপন্স সামলানো\nHTTP Status এবং API Response Body—দুটিই পরীক্ষা করুন। Provider Message ID ও Request Reference সংরক্ষণ করুন, যাতে পরে Delivery Report মিলিয়ে দেখা যায়। রিকোয়েস্ট Accepted হওয়া মানেই মেসেজ Delivered হওয়া নয়।\n\n## চালুর আগে পরীক্ষা\nঅনুমোদিত টেস্ট নম্বরে অল্প কয়েকটি মেসেজ পাঠান। Production চালুর আগে সফল সাবমিশন, ভুল নম্বর, অপর্যাপ্ত ক্রেডিট এবং Timeout পরিস্থিতি পরীক্ষা করুন।",
+  "related": [
+    "sms-001",
+    "sms-009"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

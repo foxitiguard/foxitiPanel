@@ -1,0 +1,42 @@
+{
+  "id": "account-013",
+  "category_id": "account",
+  "slug": "manage-account-notifications",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Manage account and service notifications",
+  "title_bn": "অ্যাকাউন্ট ও সার্ভিস নোটিফিকেশন পরিচালনা",
+  "summary_en": "Learn how to review notification destinations and reduce the chance of missing important account or service messages.",
+  "summary_bn": "অ্যাকাউন্ট ও সার্ভিসের গুরুত্বপূর্ণ বার্তা যেন বাদ না পড়ে, সে জন্য নোটিফিকেশন পাওয়ার ঠিকানা পর্যালোচনার পদ্ধতি জানুন।",
+  "keywords_en": [
+    "account notifications",
+    "email alerts",
+    "service notices",
+    "notification settings"
+  ],
+  "keywords_bn": [
+    "অ্যাকাউন্ট নোটিফিকেশন",
+    "ইমেইল অ্যালার্ট",
+    "সার্ভিস নোটিশ",
+    "নোটিফিকেশন সেটিংস"
+  ],
+  "content_en": "## Identify the messages you need\nAccount-related messages can include billing reminders, service notices, ticket replies, verification messages, and operational announcements. The available notification controls depend on the client portal and the service.\n\n## Review your contact destinations\nSign in to the official client portal and look for profile, contact, or notification settings. Confirm that the listed email address and phone number are current and monitored. If the portal does not provide notification controls, ask support which destinations are used for each message type.\n\n## Use monitored team addresses carefully\nA shared mailbox can help a team maintain continuity, but access should be restricted to appropriate staff. Avoid using an employee’s personal mailbox as the only destination for critical company notices.\n\n## Troubleshoot missing messages\nCheck spam, junk, quarantine, mailbox rules, storage limits, and mail-server filtering. Search for the sender and subject keywords before requesting a resend. When contacting support, provide the notification type, approximate date and time, affected account, and destination address. Never include passwords or verification codes.",
+  "content_bn": "## কোন ধরনের বার্তা প্রয়োজন তা নির্ধারণ করুন\nঅ্যাকাউন্ট-সংক্রান্ত বার্তার মধ্যে বিলিং রিমাইন্ডার, সার্ভিস নোটিশ, টিকিটের উত্তর, যাচাইকরণ বার্তা এবং কার্যক্রমের ঘোষণা থাকতে পারে। কোন নোটিফিকেশন নিয়ন্ত্রণ করা যাবে তা ক্লায়েন্ট পোর্টাল ও সার্ভিসের ওপর নির্ভর করে।\n\n## যোগাযোগের ঠিকানা যাচাই করুন\nঅফিসিয়াল ক্লায়েন্ট পোর্টালে লগইন করে প্রোফাইল, কন্টাক্ট বা নোটিফিকেশন সেটিংস খুঁজুন। তালিকাভুক্ত ইমেইল ও ফোন নম্বর সচল এবং নিয়মিত দেখা হয় কি না নিশ্চিত করুন। পোর্টালে নোটিফিকেশন নিয়ন্ত্রণের ব্যবস্থা না থাকলে কোন ধরনের বার্তা কোথায় পাঠানো হয় তা সাপোর্টকে জিজ্ঞাসা করুন।\n\n## টিমের ইমেইল ব্যবহারে সতর্ক থাকুন\nশেয়ার্ড মেইলবক্স টিমের কাজের ধারাবাহিকতা বজায় রাখতে পারে, তবে শুধু দায়িত্বপ্রাপ্ত কর্মীদেরই এতে প্রবেশাধিকার দিন। প্রতিষ্ঠানের গুরুত্বপূর্ণ নোটিশের একমাত্র ঠিকানা হিসেবে কোনো কর্মীর ব্যক্তিগত ইমেইল ব্যবহার এড়িয়ে চলুন।\n\n## বার্তা না পেলে\nস্প্যাম, জাঙ্ক, কোয়ারেন্টাইন, মেইলবক্সের নিয়ম, স্টোরেজ সীমা এবং মেইল সার্ভারের ফিল্টার পরীক্ষা করুন। পুনরায় পাঠানোর অনুরোধের আগে প্রেরকের নাম ও বিষয় দিয়ে খুঁজুন। সাপোর্টে যোগাযোগের সময় বার্তার ধরন, আনুমানিক তারিখ-সময়, সংশ্লিষ্ট অ্যাকাউন্ট এবং গন্তব্য ঠিকানা দিন। পাসওয়ার্ড বা যাচাইকরণ কোড দেবেন না।",
+  "related": [
+    "account-003",
+    "account-007"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Confirm that you are using the correct client account and the latest available account information.",
+      "Keep the relevant account ID, service ID, invoice number, or transaction reference ready before contacting support.",
+      "Use an official Foxitiguard support channel and never share passwords, PINs, CVVs, or one-time verification codes."
+    ],
+    "bn": [
+      "সঠিক ক্লায়েন্ট অ্যাকাউন্ট এবং সর্বশেষ অ্যাকাউন্ট তথ্য ব্যবহার করছেন কি না নিশ্চিত করুন।",
+      "সাপোর্টে যোগাযোগের আগে সংশ্লিষ্ট অ্যাকাউন্ট আইডি, সার্ভিস আইডি, ইনভয়েস নম্বর বা ট্রানজেকশন রেফারেন্স প্রস্তুত রাখুন।",
+      "Foxitiguard-এর অফিসিয়াল সাপোর্ট চ্যানেল ব্যবহার করুন এবং পাসওয়ার্ড, PIN, CVV বা একবার ব্যবহারযোগ্য যাচাইকরণ কোড শেয়ার করবেন না।"
+    ]
+  }
+}

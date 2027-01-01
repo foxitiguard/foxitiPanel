@@ -1,0 +1,52 @@
+{
+  "id": "security-008",
+  "category_id": "security",
+  "slug": "backup-restore-and-disaster-recovery-planning",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Backup, restore and disaster recovery planning",
+  "title_bn": "ব্যাকআপ, রিস্টোর ও দুর্যোগ পুনরুদ্ধার পরিকল্পনা",
+  "summary_en": "Practical guidance about backup, restore and disaster recovery planning, including preparation, configuration checks and when to contact support.",
+  "summary_bn": "ব্যাকআপ, রিস্টোর ও দুর্যোগ পুনরুদ্ধার পরিকল্পনা বিষয়ে প্রস্তুতি, কনফিগারেশন যাচাই এবং কখন সাপোর্টে যোগাযোগ করবেন তার ব্যবহারিক নির্দেশনা।",
+  "keywords_en": [
+    "backup",
+    "restore",
+    "and",
+    "disaster",
+    "recovery",
+    "planning",
+    "support",
+    "setup",
+    "troubleshooting",
+    "service"
+  ],
+  "keywords_bn": [
+    "ব্যাকআপ",
+    "রিস্টোর",
+    "ও",
+    "দুর্যোগ",
+    "পুনরুদ্ধার",
+    "পরিকল্পনা",
+    "সাপোর্ট",
+    "সেটআপ",
+    "সমস্যা সমাধান",
+    "সেবা"
+  ],
+  "content_en": "## Assess the current exposure\nFor backup, restore and disaster recovery planning, identify the affected website, server, application, domain and business impact. Record when the issue began and any recent changes.\n\n## Apply a controlled response\nKeep software and plugins updated, restrict administrative access, use unique credentials and maintain a verified backup. Test security changes in a controlled way to avoid locking out legitimate users.\n\n## Monitor and document\nReview relevant logs, alerts and access history. Preserve evidence if an incident is suspected. Do not delete files or repeatedly reboot a suspected compromised server before collecting useful information.\n\n## Escalate safely\nContact support with timestamps, affected services and sanitized error details. Never send passwords, private keys or live authentication codes.",
+  "content_bn": "## বর্তমান ঝুঁকি নির্ধারণ\nBackup, restore and disaster recovery planning বিষয়ে কাজের আগে প্রভাবিত ওয়েবসাইট, সার্ভার, অ্যাপ্লিকেশন, ডোমেইন এবং ব্যবসায়িক প্রভাব চিহ্নিত করুন। সমস্যা কখন শুরু হয়েছে ও সাম্প্রতিক কী পরিবর্তন হয়েছে লিখে রাখুন।\n\n## নিয়ন্ত্রিতভাবে ব্যবস্থা নিন\nসফটওয়্যার ও প্লাগইন আপডেট রাখুন, অ্যাডমিন অ্যাক্সেস সীমিত করুন, আলাদা ক্রেডেনশিয়াল ব্যবহার করুন এবং যাচাইকৃত ব্যাকআপ রাখুন। বৈধ ব্যবহারকারী যেন অ্যাক্সেস হারিয়ে না ফেলেন, তাই নিয়ন্ত্রিতভাবে নিরাপত্তা পরিবর্তন পরীক্ষা করুন।\n\n## পর্যবেক্ষণ ও নথিবদ্ধ করুন\nপ্রাসঙ্গিক লগ, অ্যালার্ট ও অ্যাক্সেস ইতিহাস দেখুন। ইনসিডেন্ট সন্দেহ হলে প্রমাণ সংরক্ষণ করুন। দরকারি তথ্য সংগ্রহের আগে ফাইল মুছে ফেলবেন না বা আক্রান্ত সার্ভার বারবার রিবুট করবেন না।\n\n## নিরাপদে সাপোর্ট নিন\nসময়, প্রভাবিত সেবা ও সংবেদনশীল তথ্য বাদ দেওয়া এররসহ সাপোর্টে যোগাযোগ করুন। পাসওয়ার্ড, প্রাইভেট কী বা OTP পাঠাবেন না।",
+  "related": [
+    "security-001",
+    "security-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm it is part of your current service and account permissions.",
+      "The result differs from the expected behavior → note the time, affected service and exact error, then contact support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → এটি আপনার বর্তমান সেবা ও অ্যাকাউন্ট অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রত্যাশিত ফল পাওয়া যাচ্ছে না → সময়, প্রভাবিত সেবা ও সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

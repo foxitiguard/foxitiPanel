@@ -1,0 +1,40 @@
+{
+  "id": "sms-018",
+  "category_id": "sms",
+  "slug": "sms-opt-out-and-stop-requests",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Handle SMS opt-out and STOP requests",
+  "title_bn": "SMS Opt-out ও STOP Request সঠিকভাবে পরিচালনা",
+  "summary_en": "Maintain suppression records and stop promotional messages when a recipient withdraws consent.",
+  "summary_bn": "প্রাপক সম্মতি প্রত্যাহার করলে Promotional SMS বন্ধ করুন এবং Suppression Record সংরক্ষণ করুন।",
+  "keywords_en": [
+    "SMS opt out",
+    "STOP request",
+    "unsubscribe",
+    "suppression list"
+  ],
+  "keywords_bn": [
+    "এসএমএস অপ্ট-আউট",
+    "STOP রিকোয়েস্ট",
+    "আনসাবস্ক্রাইব",
+    "সাপ্রেশন লিস্ট"
+  ],
+  "content_en": "## Provide a clear opt-out path\nWhere required, include a clear and working way for recipients to stop promotional messages. Follow the applicable local rules, operator requirements and the campaign’s approved terms.\n\n## Record the request\nTreat a valid STOP or unsubscribe request as a withdrawal of permission for the relevant message type. Add the number to a suppression list promptly and record the request date and source.\n\n## Suppress future uploads\nCheck every new campaign list against the suppression list before sending. Do not assume that removing a contact from one spreadsheet prevents the number from being uploaded again later.\n\n## Separate message purposes\nPromotional and essential service messages may be treated differently under applicable rules. Do not use this distinction to bypass an opt-out; confirm the permitted scope with your compliance owner or provider.",
+  "content_bn": "## স্পষ্ট Opt-out পদ্ধতি রাখুন\nপ্রযোজ্য হলে Promotional Message বন্ধ করার জন্য প্রাপকদের স্পষ্ট ও কার্যকর পদ্ধতি দিন। স্থানীয় নিয়ম, Operator Requirement এবং Campaign-এর অনুমোদিত শর্ত অনুসরণ করুন।\n\n## Request সংরক্ষণ\nবৈধ STOP বা Unsubscribe Request-কে সংশ্লিষ্ট Message Type-এর সম্মতি প্রত্যাহার হিসেবে বিবেচনা করুন। দ্রুত নম্বরটি Suppression List-এ যোগ করুন এবং Request-এর তারিখ ও উৎস লিখে রাখুন।\n\n## পরবর্তী Upload-এ বাদ দিন\nপ্রতিটি নতুন Campaign List পাঠানোর আগে Suppression List-এর সঙ্গে মিলিয়ে নিন। একটি Spreadsheet থেকে Contact মুছে ফেললেই ভবিষ্যতে নম্বরটি আবার Upload হবে না—এমন ধরে নেবেন না।\n\n## মেসেজের উদ্দেশ্য আলাদা রাখুন\nপ্রযোজ্য নিয়মে Promotional ও জরুরি Service Message আলাদাভাবে বিবেচিত হতে পারে। Opt-out এড়িয়ে যাওয়ার জন্য এই পার্থক্য ব্যবহার করবেন না; অনুমোদিত সীমা Compliance দায়িত্বপ্রাপ্ত ব্যক্তি বা Provider-এর কাছে নিশ্চিত করুন।",
+  "related": [
+    "sms-007",
+    "sms-004"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

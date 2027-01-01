@@ -1,0 +1,24 @@
+FOXITIGUARD DOMAIN PRICING FULL UPDATE
+
+What this update changes:
+- Corrects WHMCS currency IDs in includes/config.php: USD=1, BDT=2.
+- Replaces public-page HTML scraping with WHMCS GetTLDPricing API.
+- API must return USD; non-USD responses are rejected and existing cache is preserved.
+- Adds force=1 support for a manual sync, subject to a 10-minute minimum interval.
+- Makes the 10 homepage popular-domain prices derive from the central synced price list.
+- Keeps the existing design, layout, and other website files unchanged.
+
+SETUP BEFORE UPLOADING:
+1. Back up the live website completely.
+2. In WHMCS, revoke/rotate the API credential whose secret was exposed in chat. Create a replacement credential with the GetTLDPricing permission.
+3. Open includes/whmcs-api-config.php and add the NEW Identifier and Secret. Do not share them in chat.
+4. Upload/replace the files in this ZIP, preserving directory structure. Do not overwrite includes/whmcs-api-config.php with a blank template after adding credentials.
+5. Run https://www.foxitiguard.com/domain-sync.php?json=1&force=1
+6. Expected response: ok=true, currency=USD, and the actual returned extensions count (expected around 1021 based on the previous successful BDT response).
+7. Check USD/BDT header switcher and compare sample prices against WHMCS.
+
+IMPORTANT:
+- The ZIP does not contain your live API credentials. The config file has placeholders by design.
+- This ZIP's upload cannot itself execute on your hosting account. Test the endpoint after upload.
+- The current site config uses a 129 BDT/USD display conversion. Confirm this matches the WHMCS exchange rate; it is preserved, not changed here.
+- If WHMCS does not accept GetTLDPricing for the assigned role or the response shape differs, sync will return a JSON error and preserve the old list.

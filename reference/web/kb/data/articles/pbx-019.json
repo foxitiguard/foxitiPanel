@@ -1,0 +1,42 @@
+{
+  "id": "pbx-019",
+  "category_id": "pbx",
+  "slug": "cloud-pbx-outbound-caller-id",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Managing outbound caller ID on Cloud PBX",
+  "title_bn": "Cloud PBX Outbound Caller ID পরিচালনা",
+  "summary_en": "Understand how the displayed outbound number is selected and what to verify when the recipient sees an unexpected caller ID.",
+  "summary_bn": "Outbound Call-এ কোন নম্বর প্রদর্শিত হবে এবং প্রাপক ভুল Caller ID দেখলে কী যাচাই করতে হবে তা জানুন।",
+  "keywords_en": [
+    "outbound caller id",
+    "CLI",
+    "calling number",
+    "business number",
+    "privacy"
+  ],
+  "keywords_bn": [
+    "আউটবাউন্ড কলার আইডি",
+    "CLI",
+    "কলিং নম্বর",
+    "ব্যবসায়িক নম্বর",
+    "গোপনীয়তা"
+  ],
+  "content_en": "## Understand caller ID selection\nThe number shown to a recipient may depend on the assigned service number, outbound route, user permissions and provider rules. Not every number can necessarily be presented. Use only numbers your organization is authorized to display and that your provider has approved for the service.\n\n## Define a consistent policy\nDecide which approved business number should represent each team or use case. Keep the policy consistent across extensions and communicate it to staff. Consider customer expectations and applicable local requirements before using a personal or shared number.\n\n## Test with different destinations\nPlace test calls to appropriate mobile and fixed-line destinations and record what number is displayed. Caller ID presentation can vary by receiving network, so one successful test does not guarantee identical display everywhere.\n\n## Correct an unexpected number\nCheck the extension's permitted caller ID setting and the outbound route configuration with your administrator. If the displayed number remains incorrect, provide support with the calling extension, destination type, time and displayed result. Do not attempt to spoof a number or bypass provider verification.",
+  "content_bn": "## Caller ID কীভাবে নির্ধারিত হয় বুঝুন\nপ্রাপক যে নম্বর দেখেন তা Assigned Service Number, Outbound Route, User Permission এবং Provider Rules-এর ওপর নির্ভর করতে পারে। সব নম্বর প্রদর্শনের অনুমতি নাও থাকতে পারে। শুধু সেই Business Number ব্যবহার করুন যা প্রদর্শনের জন্য আপনার প্রতিষ্ঠান অনুমোদিত এবং Provider Service-এর জন্য অনুমোদন করেছে।\n\n## ধারাবাহিক Policy নির্ধারণ করুন\nপ্রতিটি Team বা কাজের জন্য কোন অনুমোদিত Business Number দেখানো হবে তা ঠিক করুন। Extension জুড়ে Policy একই রাখুন এবং কর্মীদের জানান। Personal বা Shared Number ব্যবহারের আগে গ্রাহকের প্রত্যাশা ও প্রযোজ্য স্থানীয় নিয়ম বিবেচনা করুন।\n\n## বিভিন্ন Destination-এ পরীক্ষা করুন\nউপযুক্ত Mobile ও Fixed-line নম্বরে Test Call করে কী নম্বর দেখায় তা লিখে রাখুন। Receiving Network অনুযায়ী Caller ID প্রদর্শন ভিন্ন হতে পারে; তাই একটি পরীক্ষায় ঠিক দেখালেই সব জায়গায় একই হবে এমন নিশ্চয়তা নেই।\n\n## অপ্রত্যাশিত নম্বর দেখালে\nAdministrator-এর সঙ্গে Extension-এর অনুমোদিত Caller ID Setting এবং Outbound Route Configuration যাচাই করুন। তারপরও ভুল নম্বর দেখালে Calling Extension, Destination Type, সময় ও প্রদর্শিত ফলাফল দিয়ে সাপোর্টে যোগাযোগ করুন। Number Spoof বা Provider Verification এড়িয়ে যাওয়ার চেষ্টা করবেন না।",
+  "related": [
+    "pbx-001",
+    "pbx-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The option is not visible → confirm that it is included in your current service and enabled for the relevant extension.",
+      "The behavior differs from the documented procedure → record the device, extension, time and exact result, then contact your administrator or support."
+    ],
+    "bn": [
+      "অপশনটি দেখা যাচ্ছে না → আপনার বর্তমান সার্ভিসে এটি অন্তর্ভুক্ত এবং সংশ্লিষ্ট Extension-এর জন্য চালু আছে কি না নিশ্চিত করুন।",
+      "নির্দেশনার সঙ্গে আচরণ মিলছে না → Device, Extension, সময় ও সঠিক ফলাফল লিখে Administrator বা Support-এর সঙ্গে যোগাযোগ করুন।"
+    ]
+  }
+}

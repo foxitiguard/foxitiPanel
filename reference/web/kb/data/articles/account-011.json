@@ -1,0 +1,42 @@
+{
+  "id": "account-011",
+  "category_id": "account",
+  "slug": "create-client-account",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Create a Foxitiguard client account",
+  "title_bn": "Foxitiguard ক্লায়েন্ট অ্যাকাউন্ট তৈরি",
+  "summary_en": "Learn what information to prepare before registering a client account and how to avoid common registration mistakes.",
+  "summary_bn": "ক্লায়েন্ট অ্যাকাউন্ট খোলার আগে কী তথ্য প্রস্তুত রাখবেন এবং রেজিস্ট্রেশনের সাধারণ ভুল কীভাবে এড়াবেন তা জানুন।",
+  "keywords_en": [
+    "create account",
+    "client registration",
+    "new customer",
+    "sign up"
+  ],
+  "keywords_bn": [
+    "অ্যাকাউন্ট তৈরি",
+    "ক্লায়েন্ট রেজিস্ট্রেশন",
+    "নতুন গ্রাহক",
+    "সাইন আপ"
+  ],
+  "content_en": "## Before you begin\nPrepare a working email address that your organization can access, a reachable phone number, and the correct individual or company name. Use an email address that will remain available to the people responsible for managing the services.\n\n## Registration steps\n1. Open the official Foxitiguard website and use its client registration or account-creation link, if available.\n2. Enter the requested contact and organization details accurately.\n3. Create a unique password and store it in a trusted password manager.\n4. Complete any email or phone verification step shown on the registration screen.\n5. Keep the registration confirmation for your records.\n\n## If registration does not complete\nCheck required fields, spelling, email access, and whether the address is already associated with an account. Do not repeatedly submit the form if it displays an error. Save the exact error text and contact support through the official website.\n\n## Important\nNever send your password or one-time verification code to support staff. If an account already exists for your organization, ask the authorized account owner to add or guide you rather than creating a duplicate account.",
+  "content_bn": "## শুরু করার আগে\nএকটি সচল ইমেইল ঠিকানা, যোগাযোগযোগ্য মোবাইল নম্বর এবং ব্যক্তি বা প্রতিষ্ঠানের সঠিক নাম প্রস্তুত রাখুন। এমন ইমেইল ব্যবহার করুন যা ভবিষ্যতেও প্রতিষ্ঠানের দায়িত্বপ্রাপ্ত ব্যক্তিরা ব্যবহার করতে পারবেন।\n\n## রেজিস্ট্রেশনের ধাপ\n১. Foxitiguard-এর অফিসিয়াল ওয়েবসাইটে গিয়ে ক্লায়েন্ট রেজিস্ট্রেশন বা অ্যাকাউন্ট তৈরির লিংক থাকলে সেটি খুলুন।\n২. চাওয়া যোগাযোগ ও প্রতিষ্ঠানের তথ্য নির্ভুলভাবে লিখুন।\n৩. আলাদা ও শক্তিশালী পাসওয়ার্ড তৈরি করে নিরাপদ পাসওয়ার্ড ম্যানেজারে রাখুন।\n৪. স্ক্রিনে ইমেইল বা ফোন যাচাইয়ের ধাপ দেখালে তা সম্পন্ন করুন।\n৫. রেজিস্ট্রেশন নিশ্চিতকরণ বার্তা সংরক্ষণ করুন।\n\n## রেজিস্ট্রেশন সম্পন্ন না হলে\nবাধ্যতামূলক ঘর, বানান, ইমেইলে প্রবেশাধিকার এবং একই ইমেইলে আগে অ্যাকাউন্ট আছে কি না যাচাই করুন। ত্রুটি দেখালে বারবার সাবমিট করবেন না। ত্রুটির সঠিক লেখা সংরক্ষণ করে অফিসিয়াল ওয়েবসাইটের মাধ্যমে সাপোর্টে যোগাযোগ করুন।\n\n## গুরুত্বপূর্ণ\nপাসওয়ার্ড বা একবার ব্যবহারযোগ্য যাচাইকরণ কোড কাউকে দেবেন না। প্রতিষ্ঠানের আগে থেকেই অ্যাকাউন্ট থাকলে নতুন ডুপ্লিকেট অ্যাকাউন্ট না খুলে অনুমোদিত অ্যাকাউন্ট মালিকের সঙ্গে যোগাযোগ করুন।",
+  "related": [
+    "account-001",
+    "account-009"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Confirm that you are using the correct client account and the latest available account information.",
+      "Keep the relevant account ID, service ID, invoice number, or transaction reference ready before contacting support.",
+      "Use an official Foxitiguard support channel and never share passwords, PINs, CVVs, or one-time verification codes."
+    ],
+    "bn": [
+      "সঠিক ক্লায়েন্ট অ্যাকাউন্ট এবং সর্বশেষ অ্যাকাউন্ট তথ্য ব্যবহার করছেন কি না নিশ্চিত করুন।",
+      "সাপোর্টে যোগাযোগের আগে সংশ্লিষ্ট অ্যাকাউন্ট আইডি, সার্ভিস আইডি, ইনভয়েস নম্বর বা ট্রানজেকশন রেফারেন্স প্রস্তুত রাখুন।",
+      "Foxitiguard-এর অফিসিয়াল সাপোর্ট চ্যানেল ব্যবহার করুন এবং পাসওয়ার্ড, PIN, CVV বা একবার ব্যবহারযোগ্য যাচাইকরণ কোড শেয়ার করবেন না।"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "callcenter-020",
+  "category_id": "callcenter",
+  "slug": "complete-call-center-deployment-readiness-checklist",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Complete a call-center deployment readiness checklist",
+  "title_bn": "কল সেন্টার চালুর প্রস্তুতি যাচাই তালিকা",
+  "summary_en": "Use a final readiness review to confirm people, call flows, access, customer messaging and support ownership before launch.",
+  "summary_bn": "চালুর আগে জনবল, কলের ধারা, অ্যাক্সেস, গ্রাহক বার্তা এবং সাপোর্টের দায়িত্ব নিশ্চিত করতে চূড়ান্ত প্রস্তুতি যাচাই করুন।",
+  "keywords_en": [
+    "deployment readiness",
+    "call center launch",
+    "go live checklist",
+    "call flow testing",
+    "implementation checklist"
+  ],
+  "keywords_bn": [
+    "চালুর প্রস্তুতি",
+    "কল সেন্টার চালু",
+    "গো-লাইভ চেকলিস্ট",
+    "কল ফ্লো পরীক্ষা",
+    "বাস্তবায়ন যাচাই"
+  ],
+  "content_en": "## Confirm scope and ownership\nDocument the departments, operating hours, inbound and outbound call types, agent groups and escalation contacts included in the launch. Assign an owner for each configuration and approval.\n\n## Verify people and access\nConfirm that agents and supervisors have the correct individual accounts, role permissions and training. Remove test users and review any temporary access granted during setup.\n\n## Test end-to-end scenarios\nPlace test calls for normal hours, after-hours handling, busy or unavailable agents, transfers, voicemail and escalation paths where configured. Check audio in both directions and record the result of each test.\n\n## Prepare customer and support communications\nApprove greetings and service notices, tell staff how to report a fault and identify the support contact and information to provide. Keep a rollback or pause decision owner available for launch.\n\n## Sign off and monitor\nRecord open issues, accepted limitations and sign-off from the responsible owner. Monitor early operations and collect feedback before making controlled adjustments.",
+  "content_bn": "## পরিধি ও দায়িত্ব নিশ্চিত\nচালুর মধ্যে কোন বিভাগ, অফিস সময়, ইনবাউন্ড ও আউটবাউন্ড কল, এজেন্ট গ্রুপ এবং এসকেলেশন যোগাযোগ থাকবে তা লিখুন। প্রতিটি কনফিগারেশন ও অনুমোদনের জন্য দায়িত্বপ্রাপ্ত ব্যক্তি নির্ধারণ করুন।\n\n## জনবল ও অ্যাক্সেস যাচাই\nএজেন্ট ও সুপারভাইজারদের সঠিক ব্যক্তিগত অ্যাকাউন্ট, ভূমিকা অনুযায়ী অনুমতি এবং প্রশিক্ষণ আছে কি না নিশ্চিত করুন। সেটআপের সময় তৈরি পরীক্ষামূলক ব্যবহারকারী সরান এবং অস্থায়ী অ্যাক্সেস পর্যালোচনা করুন।\n\n## শুরু থেকে শেষ পর্যন্ত পরীক্ষা\nকনফিগার করা থাকলে স্বাভাবিক অফিস সময়, অফিস-পরবর্তী সময়, ব্যস্ত বা অনুপস্থিত এজেন্ট, ট্রান্সফার, ভয়েসমেইল এবং এসকেলেশন পথের পরীক্ষামূলক কল করুন। দুই দিকের অডিও পরীক্ষা করে প্রতিটি পরীক্ষার ফল লিখুন।\n\n## গ্রাহক ও সাপোর্ট যোগাযোগ প্রস্তুত\nঅভিবাদন বার্তা ও সার্ভিস নোটিশ অনুমোদন করুন, সমস্যা জানাতে কর্মীদের পদ্ধতি শেখান এবং সাপোর্ট যোগাযোগ ও কী তথ্য দিতে হবে তা নির্ধারণ করুন। চালুর সময় প্রয়োজনে কার্যক্রম থামানো বা আগের অবস্থায় ফেরানোর সিদ্ধান্তের দায়িত্বপ্রাপ্ত ব্যক্তি উপলব্ধ রাখুন।\n\n## অনুমোদন ও পর্যবেক্ষণ\nঅমীমাংসিত সমস্যা, গ্রহণ করা সীমাবদ্ধতা এবং দায়িত্বপ্রাপ্ত ব্যক্তির অনুমোদন নথিভুক্ত করুন। শুরুর কার্যক্রম পর্যবেক্ষণ করুন এবং নিয়ন্ত্রিত পরিবর্তনের আগে মতামত সংগ্রহ করুন।",
+  "related": [
+    "callcenter-001",
+    "callcenter-002"
+  ],
+  "troubleshooting": {
+    "en": [
+      "The required integration or setting is not available → confirm that it is included in your current service and user permissions before changing configuration.",
+      "The process does not work as expected → note the time, affected call or request, steps taken and exact error, then contact support."
+    ],
+    "bn": [
+      "প্রয়োজনীয় ইন্টিগ্রেশন বা সেটিং পাওয়া যাচ্ছে না → কনফিগারেশন পরিবর্তনের আগে এটি আপনার বর্তমান সেবা ও ব্যবহারকারীর অনুমতির অন্তর্ভুক্ত কি না নিশ্চিত করুন।",
+      "প্রক্রিয়াটি প্রত্যাশামতো কাজ করছে না → সময়, সংশ্লিষ্ট কল বা অনুরোধ, নেওয়া পদক্ষেপ এবং সঠিক এরর লিখে সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

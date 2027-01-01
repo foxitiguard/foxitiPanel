@@ -1,0 +1,40 @@
+{
+  "id": "sms-020",
+  "category_id": "sms",
+  "slug": "secure-sms-api-credentials-and-access",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Secure SMS API credentials and account access",
+  "title_bn": "SMS API Credential ও Account Access সুরক্ষিত রাখুন",
+  "summary_en": "Protect API keys, restrict access, rotate exposed credentials and monitor unusual sending activity.",
+  "summary_bn": "API Key সুরক্ষিত রাখুন, Access সীমিত করুন, ফাঁস হওয়া Credential পরিবর্তন করুন এবং অস্বাভাবিক Sending Activity পর্যবেক্ষণ করুন।",
+  "keywords_en": [
+    "SMS API security",
+    "API key",
+    "credential rotation",
+    "access control"
+  ],
+  "keywords_bn": [
+    "এসএমএস এপিআই নিরাপত্তা",
+    "এপিআই কী",
+    "ক্রেডেনশিয়াল পরিবর্তন",
+    "অ্যাক্সেস নিয়ন্ত্রণ"
+  ],
+  "content_en": "## Store credentials securely\nKeep API keys and passwords in server-side environment variables or an approved secrets manager. Do not place them in public code repositories, client-side scripts, shared documents or screenshots.\n\n## Limit permissions\nGive API access only to applications and staff who need it. Use separate credentials for development and production if supported. Remove access when a staff member or integration no longer requires it.\n\n## Rotate exposed keys\nIf a credential is shared accidentally or appears in logs, revoke or rotate it through the official account process. Update dependent applications and verify that the old credential no longer works.\n\n## Monitor usage\nReview message volume, destinations, time patterns and account balance for unexpected activity. Set reasonable application-side limits and alerting where possible. Report suspicious sending promptly with timestamps and sanitized request references.",
+  "content_bn": "## Credential নিরাপদে সংরক্ষণ\nAPI Key ও Password Server-side Environment Variable অথবা অনুমোদিত Secrets Manager-এ রাখুন। Public Code Repository, Client-side Script, Shared Document বা Screenshot-এ রাখবেন না।\n\n## Permission সীমিত করুন\nশুধু প্রয়োজনীয় Application ও Staff-কে API Access দিন। সমর্থিত হলে Development ও Production-এর জন্য আলাদা Credential ব্যবহার করুন। কোনো Staff বা Integration-এর আর প্রয়োজন না থাকলে Access বাতিল করুন।\n\n## ফাঁস হওয়া Key পরিবর্তন\nCredential ভুল করে শেয়ার হলে বা Log-এ দেখা গেলে Official Account Process দিয়ে Revoke বা Rotate করুন। নির্ভরশীল Application আপডেট করুন এবং পুরোনো Credential আর কাজ করছে না নিশ্চিত করুন।\n\n## ব্যবহার পর্যবেক্ষণ\nঅস্বাভাবিক Message Volume, Destination, সময়ের ধরন এবং Account Balance পরীক্ষা করুন। সম্ভব হলে Application-side Limit ও Alerting সেট করুন। সন্দেহজনক Sending দ্রুত রিপোর্ট করুন; সঙ্গে Timestamp ও সংবেদনশীল তথ্য বাদ দেওয়া Request Reference দিন।",
+  "related": [
+    "sms-011",
+    "sms-012"
+  ],
+  "troubleshooting": {
+    "en": [
+      "If the relevant option is not visible, confirm that it is included in your SMS product and account permissions.",
+      "If results remain inconsistent, contact support with the approximate time, affected request reference and sanitized details."
+    ],
+    "bn": [
+      "সংশ্লিষ্ট অপশন দেখা না গেলে আপনার SMS Product ও Account Permission-এ এটি অন্তর্ভুক্ত আছে কি না নিশ্চিত করুন।",
+      "সমস্যা থাকলে আনুমানিক সময়, সংশ্লিষ্ট Request Reference এবং সংবেদনশীল তথ্য বাদ দেওয়া বিবরণসহ সাপোর্টে যোগাযোগ করুন।"
+    ]
+  }
+}

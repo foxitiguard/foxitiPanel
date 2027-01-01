@@ -1,0 +1,21 @@
+{
+  "id": "security-001",
+  "category_id": "security",
+  "slug": "ddos-protection-on-vps",
+  "status": "published",
+  "created": "2026-12-07",
+  "updated": "2026-12-07",
+  "title_en": "Anti-DDoS protection on Foxitiguard VPS plans",
+  "title_bn": "Foxitiguard VPS প্ল্যানে Anti-DDoS প্রটেকশন",
+  "summary_en": "What is included, what it protects against and what to do if your site is under attack.",
+  "summary_bn": "কী অন্তর্ভুক্ত, কীসের বিরুদ্ধে সুরক্ষা দেয় এবং সাইট আক্রমণের মুখে কী করবেন।",
+  "keywords_en": ["DDoS", "anti-ddos", "VPS protection", "under attack", "network flood", "mitigation"],
+  "keywords_bn": ["ডিডস", "অ্যান্টি-ডিডস", "ভিপিএস প্রটেকশন", "আক্রমণের মুখে", "নেটওয়ার্ক ফ্লাড", "মিটিগেশন"],
+  "content_en": "## Included protection\nEvery Foxitiguard VPS plan includes free Anti-DDoS protection at the network edge. It filters volumetric floods so legitimate traffic can still reach your server.\n\n## What it does not replace\nApplication-level attacks (e.g. slow HTTP, vulnerability exploits) still require a properly configured firewall, updated software and, where needed, a WAF.\n\n## If you suspect an attack\n1. Check whether the site is reachable from multiple networks.\n2. Open a high-priority support ticket with timestamps and any error messages.\n3. Do not reboot repeatedly without guidance — it may not help and can prolong recovery.\n\n## Shared hosting\nShared hosting benefits from platform-level protections; extreme attacks may still require temporary null-routing or plan upgrade discussion.",
+  "content_bn": "## অন্তর্ভুক্ত প্রটেকশন\nপ্রতিটি Foxitiguard VPS প্ল্যানে নেটওয়ার্ক এজে ফ্রি Anti-DDoS প্রটেকশন আছে। এটি ভলিউমেট্রিক ফ্লাড ফিল্টার করে যাতে বৈধ ট্রাফিক সার্ভারে পৌঁছাতে পারে।\n\n## এটি কী প্রতিস্থাপন করে না\nঅ্যাপ্লিকেশন-লেভেল আক্রমণ (যেমন স্লো HTTP, ভালনারেবিলিটি এক্সপ্লয়েট) এখনও সঠিক ফায়ারওয়াল, আপডেটেড সফটওয়্যার এবং প্রয়োজনে WAF চায়।\n\n## আক্রমণ সন্দেহ হলে\n1. একাধিক নেটওয়ার্ক থেকে সাইট পৌঁছানো যাচ্ছে কিনা চেক করুন।\n2. সময় এবং এরর মেসেজসহ হাই-প্রায়োরিটি সাপোর্ট টিকিট খুলুন।\n3. গাইডেন্স ছাড়া বারবার রিবুট করবেন না — এতে উপকার নাও হতে পারে এবং রিকভারি দীর্ঘায়িত হতে পারে।\n\n## শেয়ার্ড হোস্টিং\nশেয়ার্ড হোস্টিং প্ল্যাটফর্ম-লেভেল প্রটেকশন পায়; চরম আক্রমণে সাময়িক null-routing বা প্ল্যান আপগ্রেড আলোচনা লাগতে পারে।",
+  "related": ["security-002", "hosting-001"],
+  "troubleshooting": {
+    "en": ["Site intermittent during traffic spike → open a ticket; we can check whether mitigation is engaged.", "SSH/remote access also affected → provide the approximate time of onset so network team can investigate."],
+    "bn": ["ট্রাফিক স্পাইকের সময় সাইট ইন্টারমিটেন্ট → টিকিট খুলুন; মিটিগেশন চালু আছে কিনা আমরা চেক করতে পারি।", "SSH/রিমোট অ্যাক্সেসও প্রভাবিত → শুরুর আনুমানিক সময় দিন যাতে নেটওয়ার্ক টিম তদন্ত করতে পারে।"]
+  }
+}

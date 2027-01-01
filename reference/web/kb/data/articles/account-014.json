@@ -1,0 +1,42 @@
+{
+  "id": "account-014",
+  "category_id": "account",
+  "slug": "understand-recurring-vs-one-time-charges",
+  "status": "published",
+  "created": "2026-12-08",
+  "updated": "2026-12-08",
+  "title_en": "Understand recurring and one-time charges",
+  "title_bn": "পুনরাবৃত্ত ও এককালীন চার্জ বুঝে নেওয়া",
+  "summary_en": "Learn the difference between recurring service charges and one-time fees so you can review account charges more confidently.",
+  "summary_bn": "পুনরাবৃত্ত সার্ভিস চার্জ ও এককালীন ফি-এর পার্থক্য বুঝে অ্যাকাউন্টের চার্জ সহজে পর্যালোচনা করুন।",
+  "keywords_en": [
+    "recurring charge",
+    "one-time fee",
+    "billing cycle",
+    "service charge"
+  ],
+  "keywords_bn": [
+    "পুনরাবৃত্ত চার্জ",
+    "এককালীন ফি",
+    "বিলিং সাইকেল",
+    "সার্ভিস চার্জ"
+  ],
+  "content_en": "## Two common charge types\nA recurring charge is associated with a service that renews for successive billing periods. A one-time charge is generally associated with a single order, setup task, add-on, or other non-recurring item. The exact items applicable to your account are determined by your order and invoice.\n\n## How to review a charge\n1. Open the relevant invoice or order record in the client portal.\n2. Compare the item description, quantity, service name, billing period, and amount.\n3. Check whether the item is marked as a renewal, setup, add-on, usage, or other fee.\n4. Compare it with the service confirmation or previous invoice where appropriate.\n\n## If a charge is unclear\nDo not assume that every charge repeats, or that every one-time fee is refundable. Contact billing support with the invoice number, line-item description, service ID, and a concise explanation of what seems unclear. Ask support to confirm whether the item is recurring and which period it covers.\n\n## Keep records\nRetain order confirmations and invoices for internal reconciliation. Do not send full payment-card details when asking a billing question.",
+  "content_bn": "## সাধারণত দুই ধরনের চার্জ\nপুনরাবৃত্ত চার্জ এমন সার্ভিসের সঙ্গে যুক্ত, যা পরবর্তী বিলিং সময়েও নবায়ন হয়। এককালীন চার্জ সাধারণত একটি নির্দিষ্ট অর্ডার, সেটআপের কাজ, অতিরিক্ত সুবিধা বা অন্য কোনো একবারের আইটেমের জন্য নেওয়া হয়। আপনার অ্যাকাউন্টে কোন চার্জ প্রযোজ্য তা অর্ডার ও ইনভয়েসে উল্লেখিত তথ্যের ওপর নির্ভর করে।\n\n## চার্জ কীভাবে যাচাই করবেন\n১. ক্লায়েন্ট পোর্টালে সংশ্লিষ্ট ইনভয়েস বা অর্ডার খুলুন।\n২. আইটেমের বিবরণ, পরিমাণ, সার্ভিসের নাম, বিলিং সময়কাল এবং পরিমাণ মিলিয়ে দেখুন।\n৩. আইটেমটি নবায়ন, সেটআপ, অ্যাড-অন, ব্যবহারভিত্তিক নাকি অন্য ফি হিসেবে দেখানো হয়েছে তা দেখুন।\n৪. প্রয়োজন হলে সার্ভিস নিশ্চিতকরণ বা আগের ইনভয়েসের সঙ্গে তুলনা করুন।\n\n## চার্জ পরিষ্কার না হলে\nপ্রতিটি চার্জ পুনরাবৃত্ত হবে বা প্রতিটি এককালীন ফি ফেরতযোগ্য—এমন ধরে নেবেন না। ইনভয়েস নম্বর, আইটেমের বিবরণ, সার্ভিস আইডি এবং কোন বিষয়টি অস্পষ্ট তা লিখে বিলিং সাপোর্টে যোগাযোগ করুন। চার্জটি পুনরাবৃত্ত কি না এবং কোন সময়ের জন্য তা নেওয়া হয়েছে নিশ্চিত হতে বলুন।\n\n## রেকর্ড সংরক্ষণ করুন\nঅভ্যন্তরীণ হিসাব মেলানোর জন্য অর্ডার নিশ্চিতকরণ ও ইনভয়েস সংরক্ষণ করুন। বিলিং বিষয়ে প্রশ্ন করার সময় সম্পূর্ণ পেমেন্ট কার্ডের তথ্য পাঠাবেন না।",
+  "related": [
+    "account-002",
+    "account-004"
+  ],
+  "troubleshooting": {
+    "en": [
+      "Confirm that you are using the correct client account and the latest available account information.",
+      "Keep the relevant account ID, service ID, invoice number, or transaction reference ready before contacting support.",
+      "Use an official Foxitiguard support channel and never share passwords, PINs, CVVs, or one-time verification codes."
+    ],
+    "bn": [
+      "সঠিক ক্লায়েন্ট অ্যাকাউন্ট এবং সর্বশেষ অ্যাকাউন্ট তথ্য ব্যবহার করছেন কি না নিশ্চিত করুন।",
+      "সাপোর্টে যোগাযোগের আগে সংশ্লিষ্ট অ্যাকাউন্ট আইডি, সার্ভিস আইডি, ইনভয়েস নম্বর বা ট্রানজেকশন রেফারেন্স প্রস্তুত রাখুন।",
+      "Foxitiguard-এর অফিসিয়াল সাপোর্ট চ্যানেল ব্যবহার করুন এবং পাসওয়ার্ড, PIN, CVV বা একবার ব্যবহারযোগ্য যাচাইকরণ কোড শেয়ার করবেন না।"
+    ]
+  }
+}
